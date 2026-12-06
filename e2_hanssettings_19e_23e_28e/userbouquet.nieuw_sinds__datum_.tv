@@ -1,287 +1,891 @@
-#NAME Nieuw sinds 2 oktober 2026
-#SERVICE 1:64:178:0:0:0:0:0:0:0:
-#DESCRIPTION ++kerstkanalen, fta++
+#NAME Nieuw sinds 6 november 2026
+#SERVICE 1:64:175:0:0:0:0:0:0:0:
+#DESCRIPTION ++KERSTKANALEN 2026++
+#SERVICE 1:64:176:0:0:0:0:0:0:0:
+#DESCRIPTION ++via satelliet fta++
 #SERVICE 1:0:1:d048:83e:2:11a0000:0:0:0:
 #SERVICE 1:0:1:d04d:83e:2:11a0000:0:0:0:
-#SERVICE 1:64:179:0:0:0:0:0:0:0:
-#DESCRIPTION ++kerstkanalen, code++
+#SERVICE 1:0:1:c4b0:811:2:11a0000:0:0:0:
+#SERVICE 1:64:177:0:0:0:0:0:0:0:
+#DESCRIPTION ++via, satelliet code++
 #SERVICE 1:0:16:527c:c96:3:eb0000:0:0:0:
 #SERVICE 1:0:1:152c:7e7:2:11a0000:0:0:0:
 #SERVICE 1:0:1:1cfd:7e7:2:11a0000:0:0:0:
+#SERVICE 1:64:178:0:0:0:0:0:0:0:
+#DESCRIPTION ++via streams audio/radio, zie ook Stream Kerstmuziek++
+#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//audio-streaming.joe.be/joe-christmas.aac:JOE Christmas
+#DESCRIPTION JOE Christmas
+#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//stream.libelle.be/libelle_livestream.aac:Libelle Radio
+#DESCRIPTION Libelle Radio
+#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//audio-streaming.qmusic.nl/Qmusic_nl_thema_high.aac:Q-Music - Christmas
+#DESCRIPTION Q-Music - Christmas
+#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//22343.live.streamtheworld.com/SRGSTR08.mp3:Sky Radio Christmas
+#DESCRIPTION Sky Radio Christmas
+#SERVICE 4097:0:2:52eb:c96:3:eb0000:0:0:0:https%3a//21633.live.streamtheworld.com/SKYRADIO.mp3:Sky Radio - The Christmas Station
+#DESCRIPTION Sky Radio - The Christmas Station
+#SERVICE 1:64:179:0:0:0:0:0:0:0:
+#DESCRIPTION ++via streams, video, gewoon++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//family-rakuten-tv-nl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6212-playout/master.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_year&ads.did&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.google_ad_manager_nonce&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=193.29.139.147&ads.market=nl&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.platform=web&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=16&ads.rtv_channel_id=6212&ads.rtv_channel_name=family-rakuten-tv_nl&ads.rtv_content_id=6212&ads.rtv_content_language=nl&ads.rtv_language=nl&ads.rtvid=271863&ads.streaming_id=c83d844c-8820-4bc1-8d4a-3b6b35b298e0&ads.tivo_devcountry&ads.tivo_devmakedate&ads.t:Rakuten TV Kerstmis
+#DESCRIPTION Rakuten TV Kerstmis
+#SERVICE 5001:0:1:0:0:0:0:0:0:0:https%3a//family-rakuten-tv-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6203-playout/master.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_year&ads.did&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.google_ad_manager_nonce&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=51.89.194.151&ads.market=uk&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.platform=web&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=15&ads.rtv_channel_id=6203&ads.rtv_channel_name=family-rakuten-tv_uk&ads.rtv_content_id=6203&ads.rtv_content_language=en&ads.rtv_language=en&ads.rtvid=271858&ads.streaming_id=cee7d4ef-2e38-4aef-b987-1c9a52bdea1e&ads.tivo_devcountry&ads.tivo_devmakedate&ads.ti:Rakuten TV Christmas
+#DESCRIPTION Rakuten TV Christmas
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tinyurl.com/akekxe2a:Rakuten TV Navidad
+#DESCRIPTION Rakuten TV Navidad
+#SERVICE 5001:0:1:0:0:0:0:0:0:0:https%3a//family-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6206-playout/master.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_year&ads.did&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.google_ad_manager_nonce&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=152.228.139.33&ads.market=fr&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.platform=web&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=12&ads.rtv_channel_id=6206&ads.rtv_channel_name=family-rakuten-tv_fr&ads.rtv_content_id=6206&ads.rtv_content_language=fr&ads.rtv_language=fr&ads.rtvid=271860&ads.streaming_id=e7e0f7da-2ddc-4139-b066-e320d8291a6e&ads.tivo_devcountry&ads.tivo_devmakedate&ads.t:Rakuten TV Noël
+#DESCRIPTION Rakuten TV Noël
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tinyurl.com/26bfnfxs:Rakuten TV Weinachten
+#DESCRIPTION Rakuten TV Weinachten
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S73981353/4CHSxGkb6LG4/playlist.m3u8:RTL 102.5 Very normal christmas
+#DESCRIPTION RTL 102.5 Very normal christmas
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/54947915-6504-4548-aaef-eabd451f8607/1.m3u8:Stingray Greatest Holiday Hits
+#DESCRIPTION Stingray Greatest Holiday Hits
+#SERVICE 4097:0:1:1:0:0:0:0:0:0:https%3a//lightning-now70s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-now70s-rakuten/CDN/playlist.m3u8:That’s Christmas
+#DESCRIPTION That’s Christmas
+#SERVICE 4097:0:1:587a:a0ba:ec:0:0:0:0:https%3a//jmp2.uk/stvp-CHBD3700001XS:X-MAS Mix
+#DESCRIPTION X-MAS Mix
+#SERVICE 4097:0:1:587a:a0ba:ec:0:0:0:0:https%3a//jmp2.uk/stvp-DEBD3700001YD:X-MAS Mix (#)
+#DESCRIPTION X-MAS Mix (#)
 #SERVICE 1:64:17a:0:0:0:0:0:0:0:
-#DESCRIPTION ++Engeland++
-#SERVICE 1:0:1:839:83d:2:11a0000:0:0:0:
-#SERVICE 1:64:17b:0:0:0:0:0:0:0:
-#DESCRIPTION ++Nieuws++
-#SERVICE 1:0:1:80c:449:1:c00000:0:0:0:
-#SERVICE 1:64:17c:0:0:0:0:0:0:0:
-#DESCRIPTION ++Religie++
-#SERVICE 1:0:1:18f7:3f4:1:c00000:0:0:0:
-#SERVICE 1:64:17d:0:0:0:0:0:0:0:
-#DESCRIPTION ++Frankrijk, fta++
-#SERVICE 1:0:1:2f6c:454:1:c00000:0:0:0:
-#SERVICE 1:0:1:2f6d:454:1:c00000:0:0:0:
-#SERVICE 1:64:17e:0:0:0:0:0:0:0:
-#DESCRIPTION ++Oost-Europa, Canal+ voor Slowakije en Tsjechië++
-#SERVICE 1:0:19:334c:c93:3:eb0000:0:0:0:
-#SERVICE 1:0:19:1f53:ca1:3:eb0000:0:0:0:
-#SERVICE 1:0:19:52b3:c99:3:eb0000:0:0:0:
-#SERVICE 1:0:19:3cfa:c95:3:eb0000:0:0:0:
-#SERVICE 1:64:17f:0:0:0:0:0:0:0:
-#DESCRIPTION +++VIDEO/TV-STREAMS+++
-#SERVICE 1:64:180:0:0:0:0:0:0:0:
-#DESCRIPTION ++NL regionaal en lokaal++
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn15.streampartner.nl/meervandaag/meervandaag/chunklist_w1759091008_tkdG9rZW5fZW5kdGltZT0xNzkyNjY4NzU0JnRva2VuX3N0YXJ0dGltZT0wJnRva2VuX2hhc2g9M280TUJuZUJmbHM4OFEtNnNXZzVDb3NsVmVabmdESkx3YzBnZlJvRHY3RT0=.m3u8:ZVL (Zuid-Limburg Vandaag)
-#DESCRIPTION ZVL (Zuid-Limburg Vandaag)
-#SERVICE 1:64:181:0:0:0:0:0:0:0:
-#DESCRIPTION ++Duitsland++
-#SERVICE 4097:0:1:e34:4761:ec:0:0:0:0:https%3a//jmp2.uk/stvp-DEAK0500445A:GoldStar TV
-#DESCRIPTION GoldStar TV
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00771-amg00771c5-rakuten-gb-9713.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00771-kochfilmsfast-metalrocks-rakutengb/playlist.m3u8?ads_amagi_channel_id=1063&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_extra_eids=&ads_gam_correlator=&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=&ads_inv_partner_domain=rakuten.tv&ads_ip=172.71.102.95&ads_market=nl&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_prodq=1&ads_rating=12&ads_rtv_channel_name=metal-rocks_nl&ads_rtv_content_id=7201&ads_rtv_content_language=&ads_rtvid=271863&ads_streaming_id=ea79ba8d-680f-4837-a346-895c419b6dbe&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_m:Metal.Rocks
-#DESCRIPTION Metal.Rocks
-#SERVICE 1:64:182:0:0:0:0:0:0:0:
-#DESCRIPTION ++Twitch++
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.twitch.tv/rijinstructeurjeroen:Rijinstructeur Jeroen
-#DESCRIPTION Rijinstructeur Jeroen
-#SERVICE 5002:0:1:0:c0f:fee:cccc0000:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/embed/live_stream?channel=UCU22mB0Ll2UoiA1nmYicbnw&autoplay=1:Sjtadsomroop Remunj  (Roermond)
-#DESCRIPTION Sjtadsomroop Remunj  (Roermond)
-#SERVICE 5002:0:1:0:c0f:fee:cccc0000:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//youtu.be/vFeWd6dKMU4:Sjtadsomroop Remunj  (Roermond) (#)
-#DESCRIPTION Sjtadsomroop Remunj  (Roermond) (#)
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.twitch.tv/zuidlimburgvandaag:Zuid-Limburg Vandaag
-#DESCRIPTION Zuid-Limburg Vandaag
-#SERVICE 1:64:183:0:0:0:0:0:0:0:
-#DESCRIPTION ++YouTube - muziek: 137 er bij, zoals:++
-#SERVICE 5002:0:0:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=IfCioOt0Ctc:ABBA Station
-#DESCRIPTION ABBA Station
-#SERVICE 5002:0:0:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=YfY8yIYILoc:Celine Dion%3a The Station
-#DESCRIPTION Celine Dion: The Station
-#SERVICE 5002:0:0:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=9jThwW3vWjo:Elvis Presley%3a The Station
-#DESCRIPTION Elvis Presley: The Station
-#SERVICE 5002:0:0:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=FrhnrNXtQKg:The Rolling Stones | The Station
-#DESCRIPTION The Rolling Stones | The Station
-#SERVICE 5002:0:0:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=aKJgydJ76tg:Celtic Thunder Christmas
+#DESCRIPTION ++via streams video, YouTube++++
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//youtu.be/ycGh-4W3Tls:De Grootste Kerstboom
+#DESCRIPTION De Grootste Kerstboom
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//youtu.be/pYtSxzXWO6k:Martine's Kerstdorp 2026
+#DESCRIPTION Martine's Kerstdorp 2026
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=aeN0kuZ3bn0:Open haard 24/7
+#DESCRIPTION Open haard 24/7
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=jCgAxQtoD5s:Best Christmas Songs of All Time LIVE 24/7 Christmas Music Station
+#DESCRIPTION Best Christmas Songs of All Time LIVE 24/7 Christmas Music Station
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=VdXS6tDpxUA:Bing Crosby - Holiday Station
+#DESCRIPTION Bing Crosby - Holiday Station
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=ywyNpzHye9w:Brenda Lee%3a The Holiday Station
+#DESCRIPTION Brenda Lee: The Holiday Station
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=cHV0aAfWImg:Celtic Christmas Carols, Soft Holiday Christmas Music "Winter Sleigh Ride" Open Road Folk Music
+#DESCRIPTION Celtic Christmas Carols, Soft Holiday Christmas Music "Winter Sleigh Ride" Open Road Folk Music
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=AKqQYplkdUM:Celtic Christmas Music LIVE 24/7
+#DESCRIPTION Celtic Christmas Music LIVE 24/7
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=aKJgydJ76tg:Celtic Thunder Christmas
 #DESCRIPTION Celtic Thunder Christmas
-#SERVICE 5002:0:0:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=Zjp2WhqCcbc:Christmas Music All Day 24/7 LIVE Christmas Music Station
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=Zjp2WhqCcbc:Christmas Music All Day 24/7 LIVE Christmas Music Station
 #DESCRIPTION Christmas Music All Day 24/7 LIVE Christmas Music Station
-#SERVICE 5002:0:0:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=qmOZ7JbKeR4:Classic Christmas Songs 24/7 Holiday Music
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=qmOZ7JbKeR4:Classic Christmas Songs 24/7 Holiday Music
 #DESCRIPTION Classic Christmas Songs 24/7 Holiday Music
-#SERVICE 1:64:184:0:0:0:0:0:0:0:
-#DESCRIPTION ++YouTube, Nieuws++
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=_kBTv2etAFo:Spreekbuis TV
-#DESCRIPTION Spreekbuis TV
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/embed/live_stream?channel=UCvADKEcXt_KhGFJ_9q6u56Q&autoplay=1:Spreekbuis TV (#)
-#DESCRIPTION Spreekbuis TV (#)
-#SERVICE 1:64:185:0:0:0:0:0:0:0:
-#DESCRIPTION ++Sierra Leone++
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn-cloudfront.eu-central-1.prod.ingest.aws-infra.dacast.com/live/ef01e762-2254-845e-fead-833ca55e12cd/source/index.m3u8:AYV - Channel 33
-#DESCRIPTION AYV - Channel 33
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn-cloudfront.eu-central-1.prod.ingest.aws-infra.dacast.com/live/db4d6fbe-4374-6596-a1c6-bda9a635243f/source/index.m3u8:AYV - Channel 34
-#DESCRIPTION AYV - Channel 34
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//cdn-cloudfront.eu-central-1.prod.ingest.aws-infra.dacast.com/live/80f971c6-d535-44eb-951d-24a51ec3b865/source/index.m3u8:AYV - Radio
-#DESCRIPTION AYV - Radio
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn-cloudfront.eu-central-1.prod.ingest.aws-infra.dacast.com/live/bff8bd53-ee89-2c76-6a51-95a0003f7d96/master.m3u8:Mercy TV
-#DESCRIPTION Mercy TV
-#SERVICE 1:64:186:0:0:0:0:0:0:0:
-#DESCRIPTION ++YouTube - overige landen, Zuid-Afrika++
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//youtu.be/hJP1XBjl0wg:Family Feud South Africa
-#DESCRIPTION Family Feud South Africa
-#SERVICE 1:64:187:0:0:0:0:0:0:0:
-#DESCRIPTION ++YouTube - Nieuws, algemeen++
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//youtu.be/lqf2M2lGooI:FootballcomTV
-#DESCRIPTION FootballcomTV
-#SERVICE 1:64:188:0:0:0:0:0:0:0:
-#DESCRIPTION ++YT, nieuws, marker Frankrijk++
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//youtu.be/FY4NWvJZhVc:Le Figaro TV
-#DESCRIPTION Le Figaro TV
-#SERVICE 1:64:189:0:0:0:0:0:0:0:
-#DESCRIPTION ++YouTube natuur, marker noorderlicht++ 
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//youtu.be/AvKdtZIb-6c:Aurora Alert Realtime
-#DESCRIPTION Aurora Alert Realtime
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//youtu.be/I3sa2kiEpkA:Aurora - live from ISS
-#DESCRIPTION Aurora - live from ISS
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//ffn.stream41.radiohost.de/ffn-diesdasfm_mp3-192:diesdas FM
-#DESCRIPTION diesdas FM
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//youtu.be/O52zDyxg5QI:Fairbanks, Alaska
-#DESCRIPTION Fairbanks, Alaska
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//youtu.be/vsJBqHwnK9w:Kalajoki, Finland
-#DESCRIPTION Kalajoki, Finland
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//youtu.be/ccTVAhJU5lg:Kilpisjärvi, Finland
-#DESCRIPTION Kilpisjärvi, Finland
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//youtu.be/rKfecmmzzw0:Levi, Finland
-#DESCRIPTION Levi, Finland
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//youtu.be/dnlQtDad6Dk:Sodankylä, Finland
-#DESCRIPTION Sodankylä, Finland
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//youtu.be/taeIAd5BgAI:Hólar, Iceland
-#DESCRIPTION Hólar, Iceland
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//youtu.be/wT8Zhh9MBEE:Apukka Resort Live Cam Rovaniemi, Lapland
-#DESCRIPTION Apukka Resort Live Cam Rovaniemi, Lapland
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//youtu.be/HuCjMGI8fKg:Poslo, Lapland
-#DESCRIPTION Poslo, Lapland
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//youtu.be/dyRSvHGGvA8:Pyhä-Luosto, Lapland
-#DESCRIPTION Pyhä-Luosto, Lapland
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//youtu.be/MYeOK93smBw:Cresswell, UK
-#DESCRIPTION Cresswell, UK
-#SERVICE 1:64:18a:0:0:0:0:0:0:0:
-#DESCRIPTION ++Stream Frankrijk++
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//static.lefigaro.fr/secom/tnt.m3u8:Le Figaro TV
-#DESCRIPTION Le Figaro TV
-#SERVICE 1:64:18b:0:0:0:0:0:0:0:
-#DESCRIPTION ++Zuid-Afrika++
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//livestream2.bokradio.co.za/hls/Bok5c.m3u8:BOKTV
-#DESCRIPTION BOKTV
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn.freevisiontv.co.za/sttv/smil%3actv.stream.smil/playlist.m3u8:Cape Town TV
-#DESCRIPTION Cape Town TV
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//viewmedia7219.bozztv.com/wmedia/viewmedia100/web_002/Stream/playlist.m3u8:NuView TV
-#DESCRIPTION NuView TV
-#SERVICE 1:64:18c:0:0:0:0:0:0:0:
-#DESCRIPTION +++AUDIO/RADIO-STREAMS+++
-#SERVICE 1:64:18d:0:0:0:0:0:0:0:
-#DESCRIPTION ++NL nationaal++
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//streams.peppermindmedia.com/amigoradio/hls/160k/hls.m3u8:Amigo Radio
-#DESCRIPTION Amigo Radio
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//radio.d-tales.nl/listen/dtalesradio/radio.aac:D-Tales Radio
-#DESCRIPTION D-Tales Radio
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//listen.league-fm.nl/:League-FM
-#DESCRIPTION League-FM
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//stream.radionl.fm/rnltalk:RADIONL Talk
-#DESCRIPTION RADIONL Talk
-#SERVICE 1:64:18e:0:0:0:0:0:0:0:
-#DESCRIPTION ++NL regionaal en lokaal++
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//radio.omroepmaasduinen.nl/listen/omroepmaasduinen/radio.mp3:Omroep Maasduinen (Gennep)
-#DESCRIPTION Omroep Maasduinen (Gennep)
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//server-51.stream-server.nl%3a18613/stream:SOR (Sjtadsomroop Remunj, Roermond)
-#DESCRIPTION SOR (Sjtadsomroop Remunj, Roermond)
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//audiostream.easy-point.nl/proxy/heuvelland/stream:ZLV (Zuid-Limburg Vandaag)
-#DESCRIPTION ZLV (Zuid-Limburg Vandaag)
-#SERVICE 1:64:18f:0:0:0:0:0:0:0:
-#DESCRIPTION ++NL Piratenmuziek++
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//stream-hostingenwebsite.nl/8060/stream:Varende Schipper Radio
-#DESCRIPTION Varende Schipper Radio
-#SERVICE 1:64:190:0:0:0:0:0:0:0:
-#DESCRIPTION ++België nationaal - Vlaanderen++
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//streams.peppermindmedia.com/amigoradio/hls/160k/hls.m3u8:Amigo Radio
-#DESCRIPTION Amigo Radio
-#SERVICE 1:64:191:0:0:0:0:0:0:0:
-#DESCRIPTION ++België, regionaal, Vlaanderen++
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//listen.radioking.com/radio/840856/stream/910381:iDance Radio
-#DESCRIPTION iDance Radio
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//listen.league-fm.nl/:League-FM
-#DESCRIPTION League-FM
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//carnaval.radiovictoria.be/:Radio Victoria - Victoria Carnaval Continu (tot maart 2027)
-#DESCRIPTION Radio Victoria - Victoria Carnaval Continu (tot maart 2027)
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//yoloradio-bruno.level27.eu/outside:Stadsradio Lommel
-#DESCRIPTION Stadsradio Lommel
-#SERVICE 1:64:192:0:0:0:0:0:0:0:
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=TE0FAPymQns:Cozy Christmas Lofi Music — 24/7 Radio for Relaxing and Studying
+#DESCRIPTION Cozy Christmas Lofi Music — 24/7 Radio for Relaxing and Studying
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=22AfL4S-cSI:Cozy Instrumental Christmas Music | 24/7 Holiday Station
+#DESCRIPTION Cozy Instrumental Christmas Music | 24/7 Holiday Station
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=uhLtLEodE1I:Die schönsten Weihnachtslieder 2026 Weihnachtsmusik zum Träumen Weihnachtsklassiker 24/7
+#DESCRIPTION Die schönsten Weihnachtslieder 2026 Weihnachtsmusik zum Träumen Weihnachtsklassiker 24/7
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=aX8kBbxpvRM:Disney Orchestral Christmas Ambience Jack Skellington's Winter Wonderland | Study, Relax & Focus
+#DESCRIPTION Disney Orchestral Christmas Ambience Jack Skellington's Winter Wonderland | Study, Relax & Focus
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=hnmCIjdgH4k:Disney Orchestral Christmas Ambience  Magical Castle Night Cozy Music for Study & Relaxation
+#DESCRIPTION Disney Orchestral Christmas Ambience  Magical Castle Night Cozy Music for Study & Relaxation
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=XuLeLaIIJwE:Ella Fitzgerald%3a Swinging Christmas Station
+#DESCRIPTION Ella Fitzgerald: Swinging Christmas Station
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=LOJqwJ4a9VQ:Elvis Presley%3a The Holiday Station
+#DESCRIPTION Elvis Presley: The Holiday Station
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=07S8Qox6Pc0:Festive disney christmas orchestral to rest & unwind merry christmas from disneyland main street
+#DESCRIPTION Festive disney christmas orchestral to rest & unwind merry christmas from disneyland main street
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=mKCieTImjvU:Gezellige Open Haard - Open haard met knetterende vuurgeluiden
+#DESCRIPTION Gezellige Open Haard - Open haard met knetterende vuurgeluiden
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=y6DGw-n0eFo:Holiday Film & TV Classics Station | WaterTower Music
+#DESCRIPTION Holiday Film & TV Classics Station | WaterTower Music
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//youtu.be/kszQ_pb1lU8:Fireplace Christmas Music with Piano
+#DESCRIPTION Fireplace Christmas Music with Piano
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=J7HkRSZfJCw:J-POP Christmas Music Station
+#DESCRIPTION J-POP Christmas Music Station
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=-WQJBhhLgJA:John Farnham Christmas
+#DESCRIPTION John Farnham Christmas
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=qz6J_lKJzHg:Keith & Kristyn Getty Irish Christmas Station 24/7 Nonstop Carols and Hymns for the Holidays
+#DESCRIPTION Keith & Kristyn Getty Irish Christmas Station 24/7 Nonstop Carols and Hymns for the Holidays
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=RFuhl7CP3gE:Lady A's Station
+#DESCRIPTION Lady A's Station
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=MSELPWKNnKg:Louis Armstrong - The Complete Holiday Collection
+#DESCRIPTION Louis Armstrong - The Complete Holiday Collection
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=A7LUEazGG-g:Mariah Carey%3a The Holiday Station
+#DESCRIPTION Mariah Carey: The Holiday Station
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=IDroWBcxYpY:Nat King Cole Christmas Station
+#DESCRIPTION Nat King Cole Christmas Station
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=cKyuFqgSj6k:Phil Wickham%3a The Christmas Station
+#DESCRIPTION Phil Wickham: The Christmas Station
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=bCLCFyQR6TE:Special] FEEL CHRISTMAS │ Original Christmas Songs, Sung with Piano & Strings │ Feel Classic
+#DESCRIPTION Special] FEEL CHRISTMAS │ Original Christmas Songs, Sung with Piano & Strings │ Feel Classic
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=IPQEF90ScDc:The Best of Capital's Jingle Bell Ball | Station
+#DESCRIPTION The Best of Capital's Jingle Bell Ball | Station
+#SERVICE 1:64:17b:0:0:0:0:0:0:0:
+#DESCRIPTION ++België++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//93.92.17.139%3a9981/stream/channelid/788918401:Nickelodeon Vlaanderen
+#DESCRIPTION Nickelodeon Vlaanderen
+#SERVICE 1:64:17c:0:0:0:0:0:0:0:
 #DESCRIPTION ++Duitsland++
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//regiocast.streamabc.net/regc-80s80ssynthiepop-mp3-192-6219643:80s80s Synthiepop
-#DESCRIPTION 80s80s Synthiepop
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//ffn.stream23.radiohost.de/ffn-auszeit_fm_mp3-192:Aus Zeit FM
-#DESCRIPTION Aus Zeit FM
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//ffn.stream47.radiohost.de/ffn-607080radio_mp3-192:FFN - 60/70/80
-#DESCRIPTION FFN - 60/70/80
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//ffn.stream22.radiohost.de/ffn-708090_mp3-192:FFN - 70/80/90
-#DESCRIPTION FFN - 70/80/90
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//ffn.stream47.radiohost.de/ffn-80902000_mp3-192:FFN - 80/90/2000
-#DESCRIPTION FFN - 80/90/2000
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//ffn.stream38.radiohost.de/ffn-80er_mp3-192:FFN - 80er
-#DESCRIPTION FFN - 80er
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:http%3a//stream.ffn.de/neunziger/mp3-192/;stream.nsv?ref=radioplayer:FFN - 90er
-#DESCRIPTION FFN - 90er
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//ffn.stream19.radiohost.de/ffn-ffn-2000er_mp3-192:FFN - 2000er
-#DESCRIPTION FFN - 2000er
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//ffn.stream03.radiohost.de/ffn-dance_only_mp3-192:FFN - Dance Only
-#DESCRIPTION FFN - Dance Only
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//ffn.stream22.radiohost.de/ffn-das_gelbe_vom_ei_mp3-192:FFN - Das Gelbe vom Ei
-#DESCRIPTION FFN - Das Gelbe vom Ei
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//ffn.stream21.radiohost.de/ffn-comedy_mp3-192:FFN - Frühstyx Radio
-#DESCRIPTION FFN - Frühstyx Radio
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//ffn.stream06.radiohost.de/ffn-radio_rotkaeppchen_mp3-192:Radio Rotkäppchen
-#DESCRIPTION Radio Rotkäppchen
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tinyurl.com/bdfep64y:DDR TV-Archiv
+#DESCRIPTION DDR TV-Archiv
+#SERVICE 1:64:17d:0:0:0:0:0:0:0:
+#DESCRIPTION ++Duitsland en Jeugd++
+#SERVICE 1:0:1:701:5:85:c00000:0:0:0:
+#SERVICE 1:64:17e:0:0:0:0:0:0:0:
+#DESCRIPTION ++Nieuws++
+#SERVICE 1:0:1:7a76:410:1:c00000:0:0:0:
+#SERVICE 1:64:17f:0:0:0:0:0:0:0:
+#DESCRIPTION ++Oost-Europa, Oekraïne, fta++
+#SERVICE 1:0:16:1e5a:c9e:3:eb0000:0:0:0:
+#SERVICE 1:0:16:1e5f:c9e:3:eb0000:0:0:0:
+#SERVICE 1:64:180:0:0:0:0:0:0:0:
+#DESCRIPTION ++Oost-Europa, Servië, fta++
+#SERVICE 1:0:1:4ea5:c9c:3:eb0000:0:0:0:
+#SERVICE 1:64:181:0:0:0:0:0:0:0:
+#DESCRIPTION ++Oost-Europa, Slowakije, code++
+#SERVICE 1:0:19:3c3e:c90:3:eb0000:0:0:0:
+#SERVICE 1:0:19:3c3f:c90:3:eb0000:0:0:0:
+#SERVICE 1:64:182:0:0:0:0:0:0:0:
+#DESCRIPTION ++Spaans++
+#SERVICE 1:0:1:7600:3f6:1:c00000:0:0:0:
+#SERVICE 1:64:183:0:0:0:0:0:0:0:
+#DESCRIPTION +++VIDEO/TV-STREAMS+++
+#SERVICE 1:64:184:0:0:0:0:0:0:0:
+#DESCRIPTION ++webcams radiostations++
+#SERVICE 4097:0:1:182f:c82:3:eb0000:0:0:0:https%3a//npo-tv.prd.cdn.bcms.kpn.com/bc8021e87cf3ce5bbb031612b3cb9528_1794944756/L1/e0d2e1f5/3d91713c.isml/.m3u8:FunX
+#DESCRIPTION FunX
+#SERVICE 4097:0:1:5258:c99:3:eb0000:0:0:0:https%3a//npo-tv.prd.cdn.bcms.kpn.com/7380303506b390e709178059afa2b8ab_1794836941/L1/11c4c4d0/32c91e6d.isml/.m3u8:NPO Radio 1
+#DESCRIPTION NPO Radio 1
+#SERVICE 4097:0:1:5259:c99:3:eb0000:0:0:0:https%3a//npo-tv.prd.cdn.bcms.kpn.com/7dfedb31193d30a12bda929780d24d15_1794836767/L1/ea649bff/d4f81d3f.isml/.m3u8:NPO Radio 2
+#DESCRIPTION NPO Radio 2
+#SERVICE 4097:0:1:525a:c99:3:eb0000:0:0:0:https%3a//npo-tv.prd.cdn.bcms.kpn.com/3495b8f958d233e9e05cbaa25b056c46_1794837158/L1/043fa654/d9b7a898.isml/.m3u8:NPO 3FM
+#DESCRIPTION NPO 3FM
+#SERVICE 4097:0:1:525b:c99:3:eb0000:0:0:0:https%3a//npo-tv.prd.cdn.bcms.kpn.com/405d96be544c428a09c2e7e681ac4f96_1794837252/L1/51fd3f58/1a12054a.isml/.m3u8:NPO Klassiek
+#DESCRIPTION NPO Klassiek
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//mcdn.swr.de/swr/visualradiodasding/master.m3u8:DASDING
+#DESCRIPTION DASDING
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//swrdasdingvr-hls.akamaized.net/hls/live/2018681/dasdingvr/master-1080p-5128.m3u8:DASDING (#)
+#DESCRIPTION DASDING (#)
+#SERVICE 4097:0:1:4345:300c:13e:eb0000:0:0:0:https%3a//visualradio-srf1-d.akamaized.net/out/v1/lsvs/visual-radio-srf-1/cmaf/hls-master.m3u8:Radio SRF 1
+#DESCRIPTION Radio SRF 1
+#SERVICE 4097:0:1:4347:300c:13e:eb0000:0:0:0:https%3a//visualradio-srf3-d.akamaized.net/out/v1/lsvs/visual-radio-srf-3/cmaf/hls-master.m3u8:Radio SRF 3
+#DESCRIPTION Radio SRF 3
+#SERVICE 4097:0:1:4349:300c:13e:eb0000:0:0:0:https%3a//visualradio-srf-mw-d.akamaized.net/out/v1/lsvs/visual-radio-srf-musikwelle/cmaf/hls-master.m3u8:Radio SRF Musikwelle
+#DESCRIPTION Radio SRF Musikwelle
+#SERVICE 4097:0:1:4348:300c:13e:eb0000:0:0:0:https%3a//visualradio-srf-virus-d.akamaized.net/out/v1/lsvs/visual-radio-srf-virus/cmaf/hls-master.m3u8:Radio SRF Virus
+#DESCRIPTION Radio SRF Virus
+#SERVICE 1:64:185:0:0:0:0:0:0:0:
+#DESCRIPTION ++NL webcams++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streaming.netcamviewer.nl/566/566.stream/playlist.m3u8:IJmuiden - haven
+#DESCRIPTION IJmuiden - haven
+#SERVICE 1:64:186:0:0:0:0:0:0:0:
+#DESCRIPTION ++Duitsland++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//h056.video-stream-hosting.de/easycast9-live/_definst_/mp4%3alivestream-b1/playlist.m3u8:Ballermann TV
+#DESCRIPTION Ballermann TV
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//extraapp.b-cdn.net/1080p/index.m3u8:Ex Folx Extra
+#DESCRIPTION Ex Folx Extra
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//h056.video-stream-hosting.de/easycast10-live/_definst_/mp4%3alivestreamhd12/playlist.m3u8:Schlagerparadies TV
+#DESCRIPTION Schlagerparadies TV
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//edge18.vedge.infomaniak.com/livecast/ik%3astartvlive-1/playlist.m3u8:Shiva Live TV/Star TV
+#DESCRIPTION Shiva Live TV/Star TV
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//jmp2.uk/plu-69fdad036979c4ef42dd4115.m3u8:Talk?Now!
+#DESCRIPTION Talk?Now!
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//ac-001.live.p7s1video.net/01556c8c/t_009/talk-now-hd/unencrypted-default.m3u8:Talk?Now! (#)
+#DESCRIPTION Talk?Now! (#)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//53ff3982.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9UZXJyYU1hdGVyV2lsZF9ITFM/0b8c0fb6-773f-4648-8450-ac20d15e5c71/5.m3u8:Terra Mater Wild DE
+#DESCRIPTION Terra Mater Wild DE
+#SERVICE 1:64:187:0:0:0:0:0:0:0:
+#DESCRIPTION ++documentaires, o.a.:++
+#SERVICE 4097:0:1:e07e:73d9:ec:0:0:0:0:https%3a//jmp2.uk/stvp-CH1100008WA:ARD Plus Zoo
+#DESCRIPTION ARD Plus Zoo
+#SERVICE 4097:0:1:427e:446:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8:Animaux
+#DESCRIPTION Animaux
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tinyurl.com/mrwvma9:Bon Voyage
+#DESCRIPTION Bon Voyage
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tinyurl.com/2t6n955k:Earth Touch TV
+#DESCRIPTION Earth Touch TV
+#SERVICE 4097:0:1:2011:430:1:c00000:0:0:0:https%3a//n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rmc_decouverte/live.livx/playlist.m3u8:RMC Découverte
+#DESCRIPTION RMC Découverte
+#SERVICE 4097:0:1:d1:4ee8:55f:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8:Science et Vie
+#DESCRIPTION Science et Vie
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//sofast-yupptv.vgcdn.net/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/6ca88df59e3ab52fa25103c847030675/2.m3u8:The Explorers
+#DESCRIPTION The Explorers
+#SERVICE 4097:0:1:5b3:170c:13f:cccc0000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playlist.m3u8:Toute l'histoire 
+#DESCRIPTION Toute l'histoire 
+#SERVICE 4097:0:1:58c:170c:13f:cccc0000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8:Ushuaia TV
+#DESCRIPTION Ushuaia TV
+#SERVICE 1:64:188:0:0:0:0:0:0:0:
+#DESCRIPTION ++films en series, onder andere:++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg01639-youlook-amg01639c2-lg-nl-10651.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01639-youlook-youlookfilmhits2nl-lgnl/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.dmake=[DEVICE_MAKE]:Youlook Film Hits Action
+#DESCRIPTION Youlook Film Hits Action
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg01639-youlook-amg01639c1-lg-nl-10649.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01639-youlook-youlookfilmhits1nl-lgnl/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.dmake=[DEVICE_MAKE]:Youlook Film Hits
+#DESCRIPTION Youlook Film Hits
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg01639-youlook-amg01639c7-lg-nl-10831.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01639-youlook-youlookstories-lgnl/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]:Youlook Stories
+#DESCRIPTION Youlook Stories
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg01639-youlook-amg01639c9-lg-nl-10837.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01639-youlook-youlookwesterm-lgnl/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]:Youlook Western
+#DESCRIPTION Youlook Western
+#SERVICE 1:64:189:0:0:0:0:0:0:0:
+#DESCRIPTION ++humor++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00276-amg00276c31-rakuten-gb-9769.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00276-aetelevisionnetworksfast-chaosoncanbyaesubfeed-rakutengb/playlist.m3u8?ads_amagi_channel_id=1061&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=reality&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.89.194.151&ads_market=uk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=15&ads_rtv_channel_name=chaos-on-cam_uk&ads_rtv_content_id=7255&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=9b5fb810-522a-4339-9aac-38e1e0fb79e8&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_:Chaos on Cam
+#DESCRIPTION Chaos on Cam
+#SERVICE 1:64:18a:0:0:0:0:0:0:0:
+#DESCRIPTION ++muziek++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//h056.video-stream-hosting.de/easycast9-live/_definst_/mp4%3alivestream-b1/playlist.m3u8:Ballermann TV
+#DESCRIPTION Ballermann TV
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//edge15.vedge.infomaniak.com/livecast/ik%3abblackcaribbean/playlist.m3u8:BBLACK Caribbean
+#DESCRIPTION BBLACK Caribbean
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//185.227.34.179%3a8080/disco-polo-music/index.m3u8:Disco polo music
+#DESCRIPTION Disco polo music
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//extraapp.b-cdn.net/1080p/index.m3u8:Ex Folx Extra
+#DESCRIPTION Ex Folx Extra
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.fomixmedia.nl/FomixTV/video.m3u8:FomixTV HD
+#DESCRIPTION FomixTV HD
+#SERVICE 4097:0:1:1:0:0:0:0:0:0:https%3a//tinyurl.com/3fhj4yyc:Loupe Art
+#DESCRIPTION Loupe Art
+#SERVICE 4097:0:1:f2:2c24:13e:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8:M6 Music
+#DESCRIPTION M6 Music
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tv.musig24.tv/hls/0/stream.m3u8:Musig 24
+#DESCRIPTION Musig 24
+#SERVICE 4097:0:1:1:2:4:0:0:0:0:https%3a//oneadriaapp.b-cdn.net/1080p/index.m3u8:One Adria
+#DESCRIPTION One Adria
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//raphls.persiana.live/hls/stream.m3u8:Persiana Rap
+#DESCRIPTION Persiana Rap
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//setmixhls.persiana.live/hls/stream.m3u8:Persiana SetMix
+#DESCRIPTION Persiana SetMix
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//h056.video-stream-hosting.de/easycast10-live/_definst_/mp4%3alivestreamhd12/playlist.m3u8:Schlagerparadies TV
+#DESCRIPTION Schlagerparadies TV
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-144ads-montreal/samsungtvplus/master.m3u8:Stingray Christian Hits
+#DESCRIPTION Stingray Christian Hits
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//aka-live1050.delivery.roku.com/7572d640-7373-4137-8b14-a3afff395349/t2-origin/out/v1/live.m3u8:Stingray Cityscapes
+#DESCRIPTION Stingray Cityscapes
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-109ads-montreal/samsungtvplus/master.m3u8:Stingray Country Greats
+#DESCRIPTION Stingray Country Greats
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8:Stingray DJAZZ
+#DESCRIPTION Stingray DJAZZ
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/54947915-6504-4548-aaef-eabd451f8607/1.m3u8:Stingray Greatest Holiday Hits
+#DESCRIPTION Stingray Greatest Holiday Hits
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-815ads-montreal/samsungtvplus/master.m3u8:Stingray Green Noise
+#DESCRIPTION Stingray Green Noise
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-021ads-montreal/samsungtvplus/master.m3u8:Stingray Jukebox Oldies
+#DESCRIPTION Stingray Jukebox Oldies
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-060ads-montreal/samsungtvplus/master.m3u8:Stingray le Palmares
+#DESCRIPTION Stingray le Palmares
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-014ads-montreal/samsungtvplus/master.m3u8:Stingray Nostalgie
+#DESCRIPTION Stingray Nostalgie
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-807ads-montreal/samsungtvplus/master.m3u8:Stingray Peaceful Piano
+#DESCRIPTION Stingray Peaceful Piano
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8:Stingray Rock Alternative
+#DESCRIPTION Stingray Rock Alternative
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-012ads-montreal/samsungtvplus/master.m3u8:Stingray Souvenirs
+#DESCRIPTION Stingray Souvenirs
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tinyurl.com/uxutwezb:Stingray Stargaze
+#DESCRIPTION Stingray Stargaze
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-314ads-montreal/samsungtvplus/master.m3u8:Stingray Thai Pop
+#DESCRIPTION Stingray Thai Pop
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/master.m3u8:Stingray Today's KPOP
+#DESCRIPTION Stingray Today's KPOP
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8:Stingray Today's Latin Pop
+#DESCRIPTION Stingray Today's Latin Pop
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tinyurl.com/hy4rs7hv:Stingray ZenLIFE
+#DESCRIPTION Stingray ZenLIFE
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c12-rakuten-it-3240.playouts.now.amagi.tv/playlist.m3u8:Vevo '90s & '00s Italy
+#DESCRIPTION Vevo '90s & '00s Italy
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tinyurl.com/2juedytp:Vevo Hip-Hop et RnB
+#DESCRIPTION Vevo Hip-Hop et RnB
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8:Vevo Latino
+#DESCRIPTION Vevo Latino
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c7-rakuten-de-3245.playouts.now.amagi.tv/playlist.m3u8:Vevo Pop Germany
+#DESCRIPTION Vevo Pop Germany
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c8-rakuten-it-3239.playouts.now.amagi.tv/playlist.m3u8:Vevo Pop Italy
+#DESCRIPTION Vevo Pop Italy
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c10-rakuten-es-3242.playouts.now.amagi.tv/playlist.m3u8:Vevo Pop Spain
+#DESCRIPTION Vevo Pop Spain
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c15-rakuten-it-3241.playouts.now.amagi.tv/playlist.m3u8:Vevo Schlager Pop
+#DESCRIPTION Vevo Schlager Pop
+#SERVICE 1:64:18b:0:0:0:0:0:0:0:
+#DESCRIPTION ++nieuws++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//i24newsfrench-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8:i24NEWS Franstalig
+#DESCRIPTION i24NEWS Franstalig
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//i24newsarabic-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8:i24NEWS Arabisch
+#DESCRIPTION i24NEWS Arabisch
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//i24newshebrew-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8:i24NEWS Hebreeuws
+#DESCRIPTION i24NEWS Hebreeuws
+#SERVICE 4097:0:1:2331:442:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8:LCI
+#DESCRIPTION LCI
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//newsmaxadria.mts-si.tv/newsmaxadria/tracks-v4a1/mono.ts.m3u8:Newsmax Balkans
+#DESCRIPTION Newsmax Balkans
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//jmp2.uk/plu-69fdad036979c4ef42dd4115.m3u8:Talk?Now!
+#DESCRIPTION Talk?Now!
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//ac-001.live.p7s1video.net/01556c8c/t_009/talk-now-hd/unencrypted-default.m3u8:Talk?Now! (#)
+#DESCRIPTION Talk?Now! (#)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//voa-ingest.akamaized.net/hls/live/2037660/tvmc13/playlist_1080.m3u8:VOA special events
+#DESCRIPTION VOA special events
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//voa-ingest.akamaized.net/hls/live/2033886/tvmc12/playlist_1080.m3u8:VOA Washington events
+#DESCRIPTION VOA Washington events
+#SERVICE 1:64:18c:0:0:0:0:0:0:0:
+#DESCRIPTION ++sport++
+#SERVICE 4097:0:1:6f6a:875a:ec:0:0:0:0:https%3a//jmp2.uk/stvp-ATAJ0500458A:auto motor und sport
+#DESCRIPTION auto motor und sport
+#SERVICE 4097:0:1:427c:446:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8:Automoto La Chaine
+#DESCRIPTION Automoto La Chaine
+#SERVICE 4097:0:1:6f6a:875a:ec:0:0:0:0:https%3a//jmp2.uk/stvp-IN400054UF:Automotions
+#DESCRIPTION Automotions
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streamcdnp9-018e1901ad234f04ae16388eda6778e5.msvdn.net/live/S94763187/reFXDHQfBndw/chunklist.m3u8:Bike Channel
+#DESCRIPTION Bike Channel
+#SERVICE 4097:0:1:428c:446:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8:Chasse et pêche
+#DESCRIPTION Chasse et pêche
+#SERVICE 4097:0:1:2076:432:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/l_equipe/live.livx/playlist.m3u8:L´Equipe
+#DESCRIPTION L´Equipe
+#SERVICE 4097:0:1:2bd:2bc:13e:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8:Eurosport 1
+#DESCRIPTION Eurosport 1
+#SERVICE 4097:0:1:2be:2bc:13e:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8:Eurosport 2
+#DESCRIPTION Eurosport 2
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8?ads_amagi_channel_id=872&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB17&ads_content_genre=sports&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=152.228.139.33&ads_market=fr&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=racer-international_fr&ads_rtv_content_id=5462&ads_rtv_content_language=en&ads_rtvid=271860&ads_streaming_id=ebb2ea84-4711-4e61-9d50-d7b65347c3fc&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platf:Racer International
+#DESCRIPTION Racer International
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//769a97d9.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1JlZEJ1bGxUVl9ITFM/playlist.m3u8:Red Bull TV DE
+#DESCRIPTION Red Bull TV DE
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//mumbai-edge.smartplaytv.in/Tennis2/index.m3u8:Tennis Channel 2
+#DESCRIPTION Tennis Channel 2
+#SERVICE 1:64:18d:0:0:0:0:0:0:0:
+#DESCRIPTION ++religie++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//gttv-cdn.cybercdn.live/GTTV/Live/playlist.m3u8:Glorious TV
+#DESCRIPTION Glorious TV
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tinyurl.com/yc6cphc9:JDS TV (le jour du seigneur)
+#DESCRIPTION JDS TV (le jour du seigneur)
+#SERVICE 1:64:18e:0:0:0:0:0:0:0:
+#DESCRIPTION ++webcams buitenland - DE++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streaming.netcamviewer.nl/691/691.stream/playlist.m3u8:Kaisersesch - Koblenzer Straße
+#DESCRIPTION Kaisersesch - Koblenzer Straße
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streaming.netcamviewer.nl/946/946.stream/playlist.m3u8:Münster- Aasee
+#DESCRIPTION Münster- Aasee
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streaming.netcamviewer.nl/833/833.stream/playlist.m3u8:Münster - Prinzipalmarkt
+#DESCRIPTION Münster - Prinzipalmarkt
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streaming.netcamviewer.nl/1047/default.stream/playlist.m3u8:Münster - Stadthaus 4 (Baustelle)
+#DESCRIPTION Münster - Stadthaus 4 (Baustelle)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streaming.netcamviewer.nl/887/887.stream/playlist.m3u8:Schalkenmehren
+#DESCRIPTION Schalkenmehren
+#SERVICE 1:64:18f:0:0:0:0:0:0:0:
+#DESCRIPTION ++Twitch TV - Duitsland++
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.twitch.tv/radionikita:RadioNikita
+#DESCRIPTION RadioNikita
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.twitch.tv/talknownetwork:Talk?Now!
+#DESCRIPTION Talk?Now!
+#SERVICE 1:64:190:0:0:0:0:0:0:0:
+#DESCRIPTION ++YouTube NL, t/m 6 januari 2027, De Grootste Kerstboom++
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//youtu.be/ycGh-4W3Tls:De Grootste Kerstboom
+#DESCRIPTION De Grootste Kerstboom
+#SERVICE 1:64:191:0:0:0:0:0:0:0:
+#DESCRIPTION ++YouTube - muziek, folk en relax, NIEUW++ o.a.:
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//youtu.be/mKCieTImjvU:Haardvuur - open haard met knetterende vuurgeluiden
+#DESCRIPTION Haardvuur - open haard met knetterende vuurgeluiden
+#SERVICE 1:64:192:0:0:0:0:0:0:0:
+#DESCRIPTION ++YouTube - nieuws - Turkije++
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//youtu.be/ztmY_cCtUl0:Sözcü TV
+#DESCRIPTION Sözcü TV
 #SERVICE 1:64:193:0:0:0:0:0:0:0:
-#DESCRIPTION ++UK - algemeen++
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//media-ssl.musicradio.com/ClassicFMCalm:Classic FM - Calm
-#DESCRIPTION Classic FM - Calm
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//media-ssl.musicradio.com/ClassicFMXmas:Classic FM - Christmas Classics
-#DESCRIPTION Classic FM - Christmas Classics
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:http%3a//media-sov.musicradio.com/ClassicFM-M-Movies:Classic FM - Movies
-#DESCRIPTION Classic FM - Movies
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:http%3a//media-the.musicradio.com/ClassicFM-M-Relax:Classic FM - Relax
-#DESCRIPTION Classic FM - Relax
+#DESCRIPTION ++Pluto TV Duitsland - nieuws++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//jmp2.uk/plu-69fdad036979c4ef42dd4115.m3u8:Talk?Now!
+#DESCRIPTION Talk?Now!
 #SERVICE 1:64:194:0:0:0:0:0:0:0:
-#DESCRIPTION ++UK - Engeland++
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//s5.voscast.com%3a9097/stream?_=511527:Black Cat Radio (St Neots, Huntingdonshire + Bedford)
-#DESCRIPTION Black Cat Radio (St Neots, Huntingdonshire + Bedford)
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//stream.touristradio.co.uk/hampshire:Hampshire Tourist Radio
-#DESCRIPTION Hampshire Tourist Radio
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//streaming.soniic.co.uk%3a8030/stream_hi:Horizon Radio (Bedford)
-#DESCRIPTION Horizon Radio (Bedford)
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//streaming.soniic.co.uk%3a8020/stream_hi:Horizon Radio (Milton Keynes)
-#DESCRIPTION Horizon Radio (Milton Keynes)
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//streaming.soniic.co.uk%3a8010/stream_hi:Horizon Radio (Northampton)
-#DESCRIPTION Horizon Radio (Northampton)
+#DESCRIPTION ++Rakuten TV - marker Duitsland++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//splendid-film-amasia-1-eu.rakuten.wurl.tv/playlist.m3u8:Amasia
+#DESCRIPTION Amasia
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tinyurl.com/bdfep64y:DDR TV-Archiv
+#DESCRIPTION DDR TV-Archiv
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00654-itv-amg00654c37-rakuten-de-7600.playouts.now.amagi.tv/playlist.m3u8:Graham Norton
+#DESCRIPTION Graham Norton
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//4dad3dcf.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0FSRFBsdXNLcmltaV9ITFM/playlist.m3u8:Krimi
+#DESCRIPTION Krimi
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ad2ef2da.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0FSRFBsdXNMaW5kZW5zdHJhZV9ITFM/playlist.m3u8:Lindenstrasse
+#DESCRIPTION Lindenstrasse
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//769a97d9.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1JlZEJ1bGxUVl9ITFM/playlist.m3u8:Red Bull TV DE
+#DESCRIPTION Red Bull TV DE
+#SERVICE 5001:0:1:0:0:0:0:0:0:0:https%3a//rightsboosterltd-scl-2-eu.rakuten.wurl.tv/playlist.m3u8:Strongman Champions League
+#DESCRIPTION Strongman Champions League
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883173:The FBI Files
+#DESCRIPTION The FBI Files
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8:World of Freesports
+#DESCRIPTION World of Freesports
+#SERVICE 5001:0:1:2970:130:0:0:0:0:0:https%3a//amg00771-amg00771c21-amgplt0146.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00771-amg00771c21-amgplt0146/playlist.m3u8?ads_amagi_channel_id=1153&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=213.202.208.199&ads_market=de&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=zdf-zu-hause_de&ads_rtv_content_id=8355&ads_rtv_content_language=de&ads_rtvid=271862&ads_streaming_id=71ac3c4b-533e-4102-b1ab-e511991a6725&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_:ZDF zu Hause
+#DESCRIPTION ZDF zu Hause
 #SERVICE 1:64:195:0:0:0:0:0:0:0:
-#DESCRIPTION ++Country, vele aanpassingen, zoals:++
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//n07-eu2.rcs.revma.com/h7rwanvb938uv:Country Radio
-#DESCRIPTION Country Radio
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//ais-sa8.cdnstream1.com/10296_96.aac:Legends of Country Radio
-#DESCRIPTION Legends of Country Radio
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//ais-sa8.cdnstream1.com/3668_96.aac:Opry 100 Radio
-#DESCRIPTION Opry 100 Radio
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//ais-sa8.cdnstream1.com/3667_96.aac:Route 650
-#DESCRIPTION Route 650
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//ais-sa8.cdnstream1.com/3666_96.aac:WSM Radio
-#DESCRIPTION WSM Radio
+#DESCRIPTION ++Rakuten TV UK, diversen!++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883161:Stingray Total Hits UK
+#DESCRIPTION Stingray Total Hits UK
 #SERVICE 1:64:196:0:0:0:0:0:0:0:
-#DESCRIPTION ++Kerstmuziek++
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//media-ssl.musicradio.com/ClassicFMXmas:Classic FM - Christmas Classics
-#DESCRIPTION Classic FM - Christmas Classics
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//s5.radio.co/s062090cf4/listen:The Sound of Monaco Christmas Radio
-#DESCRIPTION The Sound of Monaco Christmas Radio
+#DESCRIPTION ++Rakuten TV - Frankrijk++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg02393-amg02393c10-amgplt0165.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02393-amg02393c10-amgplt0165/playlist.m3u8?ads_amagi_channel_id=1098&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=comedy%252Centertainment&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=152.228.139.33&ads_market=fr&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=100-comedy_fr&ads_rtv_content_id=7421&ads_rtv_content_language=fr&ads_rtvid=271860&ads_streaming_id=29c47d8d-b716-4f05-84b8-bf47f4fa2b29&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads:100%25 Comedy
+#DESCRIPTION 100% Comedy
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//fast-rakuten.okast.tv/channels/67ddfddb-272d-43d1-ab80-81ec4d549099/2cb5d0ee-1b44-466b-a1e4-e7dfd6666870/master.m3u8?ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=documentary&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_did&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_market=fr&ads_network_name=RakutenTV&ads_okast_channel_id=fea38cdc-daaa-4aca-980d-33e77b64a3d3&ads_opt_out_flag=1&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=adrenaline-spica-life-fra_fr&ads_rtv_content_id=7388&ads_rtv_content_language=fr&ads_streaming_id=44b1513e-60fa-46fc-910b-93292d011899&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_ti:Adrenaline Spica Life
+#DESCRIPTION Adrenaline Spica Life
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg01796-amg01796c6-rakuten-fr-5334.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-beybladefr-rakutenfr/playlist.m3u8?ads_amagi_channel_id=954&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=action%252Canimation&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=152.228.139.33&ads_market=fr&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=10&ads_rtv_channel_name=beyblade-fr_fr&ads_rtv_content_id=6422&ads_rtv_content_language=fr&ads_rtvid=271860&ads_streaming_id=53722f82-c64a-41a9-8f84-42451fa72663&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ad:Beyblade
+#DESCRIPTION Beyblade
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg02393-awpg-amg02393c7-rakuten-fr-7686.playouts.now.amagi.tv/playlist/amg02393-awpg-cachauffeencuisine-rakutenfr/playlist.m3u8?ads_amagi_channel_id=1010&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=cooking&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=152.228.139.33&ads_market=fr&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=ca-chauffe-en-cuisine_fr&ads_rtv_content_id=6818&ads_rtv_content_language=fr&ads_rtvid=271860&ads_streaming_id=3f3460ee-a6a3-4d25-8e66-291cb00f80e6&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform:Ça Chauffe en Cuisine
+#DESCRIPTION Ça Chauffe en Cuisine
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg30706-amg30706c2-amgplt0145.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg30706-amg30706c2-amgplt0145/playlist.m3u8?ads_amagi_channel_id=1139&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=documentary&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=152.228.139.33&ads_market=fr&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=10&ads_rtv_channel_name=c-est-pas-sorcier_fr&ads_rtv_content_id=8107&ads_rtv_content_language=fr&ads_rtvid=271860&ads_streaming_id=4205bd62-8f2c-4ed3-8fca-7a0eb3ff525f&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo:C'est Pas Sorcier
+#DESCRIPTION C'est Pas Sorcier
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//zylo-cinenanar-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-zylo-cinenanar-rakuten/CDN/master.m3u8?ads_amagi_channel_id=792&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=action&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=152.228.139.33&ads_market=fr&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=12&ads_rtv_channel_name=cine-nanar_fr&ads_rtv_content_id=3890&ads_rtv_content_language=fr&ads_rtvid=271860&ads_streaming_id=86e994f9-73a8-4150-a8bd-a5fc373fa61d&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_ty:Ciné Nanar
+#DESCRIPTION Ciné Nanar
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dragon-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-ace-2-playout/master.m3u8?ads.ace_channel_id=2&ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_year&ads.did&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.google_ad_manager_nonce&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=152.228.139.33&ads.market=fr&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.platform=web&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=12&ads.rtv_channel_name=dragon-tv_fr&ads.rtv_content_id=2&ads.rtv_content_language=fr&ads.rtv_language=fr&ads.rtvid=271860&ads.streaming_id=087e8aed-bee4-4974-963d-459018f01e5f&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platfor:Dragon TV
+#DESCRIPTION Dragon TV
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg01796-amg01796c2-rakuten-uk-3887.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-drivetv-rakutenuk/playlist.m3u8?ads_amagi_channel_id=930&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB17%252CIAB1&ads_content_genre=sports%252Chobbies&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=152.228.139.33&ads_market=fr&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=drive-tv_fr&ads_rtv_content_id=6121&ads_rtv_content_language=fr&ads_rtvid=271860&ads_streaming_id=5dfb4055-4f8a-4427-bbbf-64db6f4b0a44&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads:Drive TV
+#DESCRIPTION Drive TV
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//euronews-live-fra-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6564-restreaming/bitok/eyJzdGlkIjoiN2Q3ZDBlNmYtYTNlNy00NTU1LWJkODgtNGRhZDVhMDUyN2EwIiwibWt0IjoiZnIiLCJjaCI6NjU2NCwicHRmIjo1fQ%253D%253D/live/eds/euronews-fr/26032/euronews-fr.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_livestream=1&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_year&ads.did&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.google_ad_manager_nonce&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=152.228.139.33&ads.market=fr&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.platform=web&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=12&ads.rtv_channel_id=6564&ads.rtv_channel_name=euronews-live-fra_fr&ads.rtv_content_id=6564&ads.rtv_conten:Euronews FR
+#DESCRIPTION Euronews FR
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg02362-amg02362c1-amgplt0165.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02362-amg02362c1-amgplt0165/playlist.m3u8?ads_amagi_channel_id=1064&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=hobbies%252Chome-garden%252Coutdoors&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=152.228.139.33&ads_market=fr&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=la-maison-france-5_fr&ads_rtv_content_id=7244&ads_rtv_content_language=fr&ads_rtvid=271860&ads_streaming_id=729bd1d0-9c32-4bb2-993a-8f8486d07ee1&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_t:La Maison France 5
+#DESCRIPTION La Maison France 5
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg02393-awpg-amg02393c2-rakuten-uk-2464.playouts.now.amagi.tv/playlist/amg02393-awpg-lemeilleurdarthur-rakutenuk/playlist.m3u8?ads_amagi_channel_id=905&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=152.228.139.33&ads_market=fr&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=12&ads_rtv_channel_name=le-meilleur-d-arthur_fr&ads_rtv_content_id=5828&ads_rtv_content_language=fr&ads_rtvid=271860&ads_streaming_id=23a8bd3a-2fb5-4f03-b93b-53313a7f7332&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_plat:Le Meilleur d'Arthur
+#DESCRIPTION Le Meilleur d'Arthur
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg02393-awpg-amg02393c6-rakuten-uk-2460.playouts.now.amagi.tv/playlist/amg02393-awpg-lessecretsdenosregions-rakutenuk/playlist.m3u8?ads_amagi_channel_id=901&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=entertainment%252Ccooking%252Chome-garden&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=152.228.139.33&ads_market=fr&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=12&ads_rtv_channel_name=les-secrets-de-nos-regions_fr&ads_rtv_content_id=5825&ads_rtv_content_language=fr&ads_rtvid=271860&ads_streaming_id=f5478ec8-2e1e-4764-87c1-9b6925c74c45&ads_tivo_devcountry&ads_tivo_devm:Les Secrets de Nos Régions
+#DESCRIPTION Les Secrets de Nos Régions
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//playout.pegasus.funkechannels.de/api/v1/platforms/019fd0f8-ec27-7740-a8fc-e1f1d28a9e6e/platformChannels/01a0007c-42d5-7204-838b-042a6e345384/master.m3u8?ads%253Aamznbrmid&ads%253Aamznregion&ads%253Aamznslots&ads%253Aapp_bundle=&ads%253Aapp_store_url=rakuten.tv&ads%253Aapp_version&ads%253Abrand_name&ads%253Acontent_categories=IAB17&ads%253Acontent_classification=0&ads%253Acontent_genre=sports&ads%253Acontent_livestream=0&ads%253Adevice_type=web&ads%253Adevice_year&ads%253Afunke_channel_id=RAKB0033&ads%253Agam_correlator&ads%253Agoogle_ad_manager_nonce&ads%253Aifa_type&ads%253Ainv_partner_domain=rakuten.tv&ads%253Alanguage=fr&ads%253Amarket=fr&ads%253Anetwork_name=RakutenTV&ads%253Aos_language&ads%253Aplacement=1&ads%253Aplayer_height&ads%253Aplayer_width&ads%253Apod_type=playerpage_midroll&ads%253Aprodq=1&ads%253Artv_channel_name=motorracing-french-feed_fr&ads%253Artv_content_id=4253&ads%253Astreaming_id=b2591e76-5aa3-4098-b599-a8b46ec8b975&ads%253Atcf&ads%253Ativo_devcountry&ads%253Ativo_devmakedate&ads%253Ativo_mvpd&ads%253Ativo_platform&ads%253Ativo_usid&ads%253Ativo_uxl:Motor Racing
+#DESCRIPTION Motor Racing
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg02393-awpg-amg02393c1-rakuten-uk-2461.playouts.now.amagi.tv/playlist/amg02393-awpg-quiveutgagnerdesmillions-rakutenuk/playlist.m3u8?ads_amagi_channel_id=902&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=152.228.139.33&ads_market=fr&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=12&ads_rtv_channel_name=qui-veut-gagner-des-millions_fr&ads_rtv_content_id=5826&ads_rtv_content_language=fr&ads_rtvid=271860&ads_streaming_id=144a9078-a769-459a-b77a-83e1d1edca9f&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvp:Qui Veut Gagner des Millions?
+#DESCRIPTION Qui Veut Gagner des Millions?
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//alarm-for-cobra-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6477-playout/master.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_year&ads.did&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.google_ad_manager_nonce&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=152.228.139.33&ads.market=fr&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.platform=web&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=16&ads.rtv_channel_id=6477&ads.rtv_channel_name=alarm-for-cobra-rakuten-tv_fr&ads.rtv_content_id=6477&ads.rtv_content_language=fr&ads.rtv_language=fr&ads.rtvid=271860&ads.streaming_id=5e5cef0f-c3ac-411e-aee5-c85307a4a969&ads.tivo_devcountry&ads.tivo:Rakuten TV Alerte Cobra
+#DESCRIPTION Rakuten TV Alerte Cobra
+#SERVICE 5001:0:1:0:0:0:0:0:0:0:https%3a//action-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6068-playout/master.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_year&ads.did&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.google_ad_manager_nonce&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=152.228.139.33&ads.market=fr&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.platform=web&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=16&ads.rtv_channel_id=6068&ads.rtv_channel_name=action-rakuten-tv_fr&ads.rtv_content_id=6068&ads.rtv_content_language=fr&ads.rtv_language=fr&ads.rtvid=271860&ads.streaming_id=fd8f4f15-4163-4329-a715-95c156c78f19&ads.tivo_devcountry&ads.tivo_devmakedate&ads.t:Rakuten TV Films d'Action
+#DESCRIPTION Rakuten TV Films d'Action
+#SERVICE 5001:0:1:0:0:0:0:0:0:0:https%3a//comedy-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6183-playout/master.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_year&ads.did&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.google_ad_manager_nonce&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=152.228.139.33&ads.market=fr&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.platform=web&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=16&ads.rtv_channel_id=6183&ads.rtv_channel_name=comedy-rakuten-tv_fr&ads.rtv_content_id=6183&ads.rtv_content_language=fr&ads.rtv_language=fr&ads.rtvid=271860&ads.streaming_id=2cda97c6-6324-44fa-9d74-7ee59db4bda8&ads.tivo_devcountry&ads.tivo_devmakedate&ads.t:Rakuten TV Films Comédies
+#DESCRIPTION Rakuten TV Films Comédies
+#SERVICE 5001:0:1:0:0:0:0:0:0:0:https%3a//crime-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6214-playout/master.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_year&ads.did&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.google_ad_manager_nonce&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=152.228.139.33&ads.market=fr&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.platform=web&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=16&ads.rtv_channel_id=6214&ads.rtv_channel_name=crime-rakuten-tv_fr&ads.rtv_content_id=6214&ads.rtv_content_language=fr&ads.rtv_language=fr&ads.rtvid=271860&ads.streaming_id=83b4ad7a-5a6d-43af-80e3-d5bb825ba048&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tiv:Rakuten TV Films Crime
+#DESCRIPTION Rakuten TV Films Crime
+#SERVICE 5001:0:1:0:0:0:0:0:0:0:https%3a//family-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6206-playout/master.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_year&ads.did&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.google_ad_manager_nonce&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=152.228.139.33&ads.market=fr&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.platform=web&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=12&ads.rtv_channel_id=6206&ads.rtv_channel_name=family-rakuten-tv_fr&ads.rtv_content_id=6206&ads.rtv_content_language=fr&ads.rtv_language=fr&ads.rtvid=271860&ads.streaming_id=e7e0f7da-2ddc-4139-b066-e320d8291a6e&ads.tivo_devcountry&ads.tivo_devmakedate&ads.t:Rakuten TV Noël
+#DESCRIPTION Rakuten TV Noël
+#SERVICE 5001:0:1:0:0:0:0:0:0:0:https%3a//pingu-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-7634-playout/master.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_year&ads.did&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.google_ad_manager_nonce&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=152.228.139.33&ads.market=fr&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.platform=web&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=0&ads.rtv_channel_id=7634&ads.rtv_channel_name=pingu-rakuten-tv_fr&ads.rtv_content_id=7634&ads.rtv_content_language=fr&ads.rtv_language=fr&ads.rtvid=271860&ads.streaming_id=25badf3a-9d8f-4bc4-a695-42a4697e6188&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo:Rakuten TV Pingu
+#DESCRIPTION Rakuten TV Pingu
+#SERVICE 5001:0:1:0:0:0:0:0:0:0:https%3a//sci-fi-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-7161-playout/master.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_year&ads.did&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.google_ad_manager_nonce&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=152.228.139.33&ads.market=fr&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.platform=web&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=16&ads.rtv_channel_id=7161&ads.rtv_channel_name=sci-fi-rakuten-tv_fr&ads.rtv_content_id=7161&ads.rtv_content_language=fr&ads.rtv_language=fr&ads.rtvid=271860&ads.streaming_id=34649f73-c6ed-48a1-bf86-2b4b99b23cf0&ads.tivo_devcountry&ads.tivo_devmakedate&ads.t:Rakuten TV Sci-Fi
+#DESCRIPTION Rakuten TV Sci-Fi
+#SERVICE 5001:0:1:0:0:0:0:0:0:0:https%3a//thriller-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6479-playout/master.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_year&ads.did&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.google_ad_manager_nonce&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=152.228.139.33&ads.market=fr&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.platform=web&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=16&ads.rtv_channel_id=6479&ads.rtv_channel_name=thriller-rakuten-tv_fr&ads.rtv_content_id=6479&ads.rtv_content_language=fr&ads.rtv_language=fr&ads.rtvid=271860&ads.streaming_id=4a300864-bc55-47e3-91fc-1c6ce4d7454e&ads.tivo_devcountry&ads.tivo_devmakedate&a:Rakuten TV Thrillers
+#DESCRIPTION Rakuten TV Thrillers
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//5da8648ad154478c8d45cd6a4c3c7784.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/RakutenTV-eu_TelevisaTelenovelas/playlist.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_categories=IAB1&ads.content_genre=soap-opera&ads.content_livestream=0&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_type=web&ads.device_year&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=152.228.139.33&ads.market=fr&ads.network_name=RakutenTV&ads.nonce&ads.os_language&ads.placement=1&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=12&ads.rtv_channel_name=televisa-telenovelas_fr&ads.rtv_content_id=4316&ads.rtv_content_language=fr&ads.rtvid=271860&ads.streaming_id=15c92ee7-58b8-4f66-861b-3cf2d0092d1b&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ad:Televisa%3a Les riches pleurent aussi
+#DESCRIPTION Televisa: Les riches pleurent aussi
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//44cd3c95.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWZyX1RlcnJhTWF0ZXJXSUxERlJfSExT/playlist.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_categories=IAB1&ads.content_genre=documentary%252Canimals%252Coutdoors&ads.content_livestream=0&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_type=web&ads.device_year&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=152.228.139.33&ads.market=fr&ads.network_name=RakutenTV&ads.nonce&ads.os_language&ads.placement=1&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=0&ads.rtv_channel_name=terra-mater-wild-fr_fr&ads.rtv_content_id=8251&ads.rtv_content_language=fr&ads.rtvid=271860&ads.streaming_id=fffaa41a-c9b2-4876-b60a-2682f63eb27e&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_u:Terra Mater WILD
+#DESCRIPTION Terra Mater WILD
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00654-itv-amg00654c32-rakuten-fr-6134.playouts.now.amagi.tv/playlist/amg00654-itvstudiosfast-unvillagesfrancais-rakutenfr/playlist.m3u8?ads_amagi_channel_id=984&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=drama%252Chistory&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=152.228.139.33&ads_market=fr&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=un-village-francais_fr&ads_rtv_content_id=6716&ads_rtv_content_language=fr&ads_rtvid=271860&ads_streaming_id=f04bac37-5da6-41bf-b9fc-afbcca84a331&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ad:Un Village Français
+#DESCRIPTION Un Village Français
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c14-rakuten-fr-3244.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevohiphopandrbfr-rakutenfr/playlist.m3u8?ads_amagi_channel_id=916&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=152.228.139.33&ads_market=fr&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=16&ads_rtv_channel_name=vevo-hip-hop-r-b-fr_fr&ads_rtv_content_id=5974&ads_rtv_content_language=fr&ads_rtvid=271860&ads_streaming_id=38174fa6-487f-48fa-92a0-2468798fc1ef&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_pla:Vevo Hip-Hop & R&B
+#DESCRIPTION Vevo Hip-Hop & R&B
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8?ads_amagi_channel_id=920&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=152.228.139.33&ads_market=fr&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=16&ads_rtv_channel_name=vevo-pop-fr_fr&ads_rtv_content_id=5973&ads_rtv_content_language=fr&ads_rtvid=271860&ads_streaming_id=67e4c6f9-09b1-4296-80b6-0927d4ab9ecf&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_us:Vevo Pop
+#DESCRIPTION Vevo Pop
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg01796-amg01796c3-rakuten-uk-2555.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-wasabii-rakutenuk/playlist.m3u8?ads_amagi_channel_id=906&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=animation&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=152.228.139.33&ads_market=fr&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=wasabi_fr&ads_rtv_content_id=5842&ads_rtv_content_language=fr&ads_rtvid=271860&ads_streaming_id=174a6ef4-6b00-4419-b328-4c7ded0bf63e&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_ti:Wasabi
+#DESCRIPTION Wasabi
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//fastmedia-yaquelaverite-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-fastmedia-yaquelaverite-rakuten/CDN/playlist.m3u8?ads_amagi_channel_id=820&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=documentary%252Centertainment&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=152.228.139.33&ads_market=fr&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=12&ads_rtv_channel_name=la-verite-fast-media_fr&ads_rtv_content_id=4380&ads_rtv_content_language=fr&ads_rtvid=271860&ads_streaming_id=ee2a28ca-4133-4aba-b5c6-c3fc08883330&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tiv:Y A Que La Vérité Qui Compte La Chaîne
+#DESCRIPTION Y A Que La Vérité Qui Compte La Chaîne
 #SERVICE 1:64:197:0:0:0:0:0:0:0:
-#DESCRIPTION ++Botswana++
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//stream-280.surfernetwork.com/16ve08sfy4zuv:Duma FM
-#DESCRIPTION Duma FM
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//iceant.antfarm.co.za/yarona:Yarona FM
-#DESCRIPTION Yarona FM
+#DESCRIPTION ++LG++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.ads.ottera.tv/playlist.m3u8?network_id=16155&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_nl&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]:LG 1
+#DESCRIPTION LG 1
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.ads.ottera.tv/playlist.m3u8?network_id=16156&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_nl&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]:LG 1 +1
+#DESCRIPTION LG 1 +1
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.ads.ottera.tv/playlist.m3u8?network_id=10957&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_uk&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]:LG 1 (UK)
+#DESCRIPTION LG 1 (UK)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.ads.ottera.tv/playlist.m3u8?network_id=11874&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_uk&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]:LG 1 +1 (UK)
+#DESCRIPTION LG 1 +1 (UK)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.ads.ottera.tv/playlist.m3u8?network_id=15465&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_uk&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]:LG 1%3a Film (UK)
+#DESCRIPTION LG 1: Film (UK)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.ads.ottera.tv/playlist.m3u8?network_id=13959&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_uk&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]:LG 1%3a Spotlight (UK)
+#DESCRIPTION LG 1: Spotlight (UK)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.ads.ottera.tv/playlist.m3u8?network_id=10969&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_de&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]:LG 1 (DE)
+#DESCRIPTION LG 1 (DE)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.ads.ottera.tv/playlist.m3u8?network_id=11875&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_de&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]:LG 1 +1 (DE)
+#DESCRIPTION LG 1 +1 (DE)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.ads.ottera.tv/playlist.m3u8?network_id=13952&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_de&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]:LG 1%3a Film (DE)
+#DESCRIPTION LG 1: Film (DE)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.ads.ottera.tv/playlist.m3u8?network_id=13960&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_de&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]:LG 1%3a Spotlight (DE)
+#DESCRIPTION LG 1: Spotlight (DE)
 #SERVICE 1:64:198:0:0:0:0:0:0:0:
-#DESCRIPTION ++Frankrijk++
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//stream.libertefm.fr/libertefm.192.mp3:Liberté FM
-#DESCRIPTION Liberté FM
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//icecast.radiofrance.fr/monpetitfranceinter-midfi.mp3:Mon petit France Inter
-#DESCRIPTION Mon petit France Inter
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//streaming.nrjaudio.fm/ougfkxrb92oc?origine=fluxradios&aw_0_1st.station=NOSTALGIE-60-70:Nostalgie - 60 70
-#DESCRIPTION Nostalgie - 60 70
+#DESCRIPTION ++Samsung TV Plus DE++
+#SERVICE 4097:0:1:ca30:6069:ec:0:0:0:0:https%3a//jmp2.uk/stvp-DE4300001HK:ARD Plus Krimi
+#DESCRIPTION ARD Plus Krimi
+#SERVICE 4097:0:1:ca30:6069:ec:0:0:0:0:https%3a//jmp2.uk/stvp-AT11000093N:ARD Plus Sturm der Liebe
+#DESCRIPTION ARD Plus Sturm der Liebe
+#SERVICE 4097:0:1:e07e:73d9:ec:0:0:0:0:https%3a//jmp2.uk/stvp-CH1100008WA:ARD Plus Zoo
+#DESCRIPTION ARD Plus Zoo
+#SERVICE 4097:0:1:6f6a:875a:ec:0:0:0:0:https%3a//jmp2.uk/stvp-ATAJ0500458A:auto motor und sport
+#DESCRIPTION auto motor und sport
+#SERVICE 4097:0:1:6f6a:875a:ec:0:0:0:0:https%3a//jmp2.uk/stvp-IN400054UF:Automotions
+#DESCRIPTION Automotions
+#SERVICE 4097:0:1:cf30:dcf5:ec:0:0:0:0:https%3a//jmp2.uk/stvp-CABD1200040JI:Baby Einstein (USA)
+#DESCRIPTION Baby Einstein (USA)
+#SERVICE 4097:0:1:2533:eda1:ec:0:0:0:0:https%3a//jmp2.uk/stvp-ATBA2200008XN:Tennis Channel
+#DESCRIPTION Tennis Channel
+#SERVICE 4097:0:1:2533:eda1:ec:0:0:0:0:https%3a//jmp2.uk/stvp-FR1300004LY:Tennis+
+#DESCRIPTION Tennis+
+#SERVICE 4097:0:1:eba1:9f9c:ec:0:0:0:0:https%3a//jmp2.uk/stvp-DE4400005PI:Vier Frauen & ein Todesfall
+#DESCRIPTION Vier Frauen & ein Todesfall
+#SERVICE 4097:0:1:587a:a0ba:ec:0:0:0:0:https%3a//jmp2.uk/stvp-CHBD3700001XS:X-MAS Mix
+#DESCRIPTION X-MAS Mix
+#SERVICE 4097:0:1:587a:a0ba:ec:0:0:0:0:https%3a//jmp2.uk/stvp-DEBD3700001YD:X-MAS Mix (#)
+#DESCRIPTION X-MAS Mix (#)
 #SERVICE 1:64:199:0:0:0:0:0:0:0:
-#DESCRIPTION ++Luxemburg++
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//n12-eu.rcs.revma.com/rfwscbz9tepwv:L'essentiel 2
-#DESCRIPTION L'essentiel 2
+#DESCRIPTION ++Afrika algemeen++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cloud.streamingconnect.tv/hls/rasdtv2/rasdtv.m3u8:RASD
+#DESCRIPTION RASD
 #SERVICE 1:64:19a:0:0:0:0:0:0:0:
-#DESCRIPTION ++Monaco++
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//s4.radio.co/s5dc9ad21c/listen:The Sound of Monaco
-#DESCRIPTION The Sound of Monaco
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//s5.radio.co/s062090cf4/listen:The Sound of Monaco Christmas Radio
-#DESCRIPTION The Sound of Monaco Christmas Radio
+#DESCRIPTION ++Bahama's++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn-edge1.streamcomedia.com/abr_tngr969fm/abr-tngr969fm_streams/playlist.m3u8:Guardian Talk Radio
+#DESCRIPTION Guardian Talk Radio
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn3.wowza.com/5/dFA0TmRpeFdNVXhT/NetUp/ILTV.stream/playlist.m3u8:Island Luck TV
+#DESCRIPTION Island Luck TV
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//zns-edge1.streamcomedia.cloud/abr_parliamentarychannel/ott_streams/playlist.m3u8:The Parliamentary Channel
+#DESCRIPTION The Parliamentary Channel
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//zns-edge1.streamcomedia.cloud/znstv13/zns1080p_stream/playlist.m3u8:ZNS-TV
+#DESCRIPTION ZNS-TV
 #SERVICE 1:64:19b:0:0:0:0:0:0:0:
-#DESCRIPTION ++Namibië++
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//cast6.asurahosting.com/proxy/thenamib/fm.acc:Desert FM
-#DESCRIPTION Desert FM
+#DESCRIPTION ++Bosnië-Herzegovina++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream2.rtvbn.tv%3a8080/live_1935/bnstream/index.m3u8:BN TV
+#DESCRIPTION BN TV
 #SERVICE 1:64:19c:0:0:0:0:0:0:0:
-#DESCRIPTION ++Tsjechië++
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//icecast7.play.cz/bikersradiodoupe128.mp3:Bikers Radio Doupe
-#DESCRIPTION Bikers Radio Doupe
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//rozhlas.stream/brno_high.aac:Český rozhlas Brno
-#DESCRIPTION Český rozhlas Brno
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//icecast9.play.cz/americana-192.mp3:Radio Americana
-#DESCRIPTION Radio Americana
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//stream.sepia.sk%3a8000/ceskyimpuls128.mp3:Rádio Český Impuls
-#DESCRIPTION Rádio Český Impuls
+#DESCRIPTION ++Brazilië++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d25usgadhphvwi.cloudfront.net/hls/main.m3u8:CNN Brasil
+#DESCRIPTION CNN Brasil
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//170.83.49.66%3a8083/MUSICBOXBRASILHD/index.m3u8:Music Box
+#DESCRIPTION Music Box
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//186.219.52.187/record_news/index.m3u8:RecordNews
+#DESCRIPTION RecordNews
 #SERVICE 1:64:19d:0:0:0:0:0:0:0:
-#DESCRIPTION ++Zuid-Afrika++
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//edge.iono.fm/xice/296_medium.aac:Kosmos FM
-#DESCRIPTION Kosmos FM
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//stream-176.surfernetwork.com/ehzctev98nkuv:Time FM SA
-#DESCRIPTION Time FM SA
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//sv2.famcast.co.za%3a8733/stream:UCR FM
-#DESCRIPTION UCR FM
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//streaming.fabrik.fm/yfm/echocast/audio/low/index.m3u8:YFM
-#DESCRIPTION YFM
+#DESCRIPTION ++Bulgarije++
+#SERVICE 5002:0:1:8:2580:d5:cccc0000:0:0:0:https%3a//tv.city.bg/play/tshls/citytv/index.m3u8:City TV
+#DESCRIPTION City TV
+#SERVICE 1:64:19e:0:0:0:0:0:0:0:
+#DESCRIPTION ++Canada++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//a-cdn.klowdtv.com/live2/fight_720p/chunks.m3u8:Fight Network
+#DESCRIPTION Fight Network
+#SERVICE 1:64:19f:0:0:0:0:0:0:0:
+#DESCRIPTION ++Ecuador++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8:Ecuador TV
+#DESCRIPTION Ecuador TV
+#SERVICE 1:64:1a0:0:0:0:0:0:0:0:
+#DESCRIPTION ++Frankrijk++
+#SERVICE 4097:0:1:428f:446:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8:6ter
+#DESCRIPTION 6ter
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8:Action
+#DESCRIPTION Action
+#SERVICE 4097:0:1:427e:446:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8:Animaux
+#DESCRIPTION Animaux
+#SERVICE 4097:0:1:427c:446:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8:Automoto La Chaine
+#DESCRIPTION Automoto La Chaine
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//edge15.vedge.infomaniak.com/livecast/ik%3abblackcaribbean/playlist.m3u8:BBLACK Caribbean
+#DESCRIPTION BBLACK Caribbean
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live-cdn-bfmtvals-euw1.bfmtv.bct.nextradiotv.com/m5/media.m3u8:BFM Alsace
+#DESCRIPTION BFM Alsace
+#SERVICE 4097:0:1:428c:446:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8:Chasse et pêche
+#DESCRIPTION Chasse et pêche
+#SERVICE 4097:0:1:22d4:434:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8:Comedy Central
+#DESCRIPTION Comedy Central
+#SERVICE 4097:0:1:2335:442:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8:CStar
+#DESCRIPTION CStar
+#SERVICE 4097:0:1:5b1:170c:13f:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playlist.m3u8:Crime District
+#DESCRIPTION Crime District
+#SERVICE 4097:0:1:2bd:2bc:13e:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8:Eurosport 1
+#DESCRIPTION Eurosport 1
+#SERVICE 4097:0:1:2be:2bc:13e:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8:Eurosport 2
+#DESCRIPTION Eurosport 2
+#SERVICE 4097:0:1:516:2e7c:13f:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8:France 2
+#DESCRIPTION France 2
+#SERVICE 4097:0:1:522:2e7c:13f:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8:France 4
+#DESCRIPTION France 4
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.m3u8:franceinfo%3a
+#DESCRIPTION franceinfo:
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//edge20.vedge.infomaniak.com/livecast/ik%3afusiontv/manifest.m3u8:Fushion TV
+#DESCRIPTION Fushion TV
+#SERVICE 4097:0:1:0:0:0:c00000:0:0:0:http%3a//tv.streambox.fr/live/testlivestream/testlivestream/49.m3u8:Golf+
+#DESCRIPTION Golf+
+#SERVICE 4097:0:1:58a:170c:13f:c00000:0:0:0:http%3a//99.27.51.147%3a8080/Gulli/index.m3u8:Gulli
+#DESCRIPTION Gulli
+#SERVICE 4097:0:1:2076:432:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/l_equipe/live.livx/playlist.m3u8:L´Equipe
+#DESCRIPTION L´Equipe
+#SERVICE 4097:0:1:2331:442:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8:LCI
+#DESCRIPTION LCI
+#SERVICE 4097:0:1:f2:2c24:13e:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8:M6 Music
+#DESCRIPTION M6 Music
+#SERVICE 4097:0:1:0:0:0:c00000:0:0:0:https%3a//schoener-fernsehen.com/sf_proxy.php?u=aHR0cDovLzE5My4yNTQuMjQ1LjE2Mi9NQ00vdHJhY2tzLXYxYTEvbW9uby50cy5tM3U4:MCM Top
+#DESCRIPTION MCM Top
+#SERVICE 4097:0:1:22c5:434:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8:MTV
+#DESCRIPTION MTV
+#SERVICE 4097:0:1:22de:434:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/novo_19/live.livx/playlist.m3u8:Novo 19
+#DESCRIPTION Novo 19
+#SERVICE 4097:0:1:232c:442:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8:Paris Première
+#DESCRIPTION Paris Première
+#SERVICE 4097:0:1:2011:430:1:c00000:0:0:0:https%3a//n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rmc_decouverte/live.livx/playlist.m3u8:RMC Découverte
+#DESCRIPTION RMC Découverte
+#SERVICE 4097:0:1:2f6d:454:1:c00000:0:0:0:https%3a//n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cherie_25/live.livx/playlist.m3u8:RMC Life
+#DESCRIPTION RMC Life
+#SERVICE 4097:0:1:2075:432:1:c00000:0:0:0:https%3a//d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8:RMC Story
+#DESCRIPTION RMC Story
+#SERVICE 4097:0:1:428b:446:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl_9/live.livx/playlist.m3u8:RTL9
+#DESCRIPTION RTL9
+#SERVICE 4097:0:1:d1:4ee8:55f:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8:Science et Vie
+#DESCRIPTION Science et Vie
+#SERVICE 4097:0:1:258c:448:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8:Serie Club
+#DESCRIPTION Serie Club
+#SERVICE 4097:0:1:271a:44c:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8:Téva
+#DESCRIPTION Téva
+#SERVICE 4097:0:1:4291:446:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8:TF1 Séries Films
+#DESCRIPTION TF1 Séries Films
+#SERVICE 4097:0:1:2014:430:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8:TFX
+#DESCRIPTION TFX
+#SERVICE 4097:0:1:2015:430:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8:TMC
+#DESCRIPTION TMC
+#SERVICE 4097:0:1:5b3:170c:13f:cccc0000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playlist.m3u8:Toute l'histoire 
+#DESCRIPTION Toute l'histoire 
+#SERVICE 4097:0:1:58c:170c:13f:cccc0000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8:Ushuaia TV
+#DESCRIPTION Ushuaia TV
+#SERVICE 4097:0:1:2458:440:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8:W9
+#DESCRIPTION W9
+#SERVICE 1:64:1a1:0:0:0:0:0:0:0:
+#DESCRIPTION ++Hongarije++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//88.212.7.14/live/duna_world_hun/index.m3u8:Duna World
+#DESCRIPTION Duna World
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//141.94.193.53/M1_HD/index.m3u8:M1
+#DESCRIPTION M1
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//88.212.7.14/live/m2_hun/index.m3u8:M2
+#DESCRIPTION M2
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//88.212.7.14/live/uatlmvixrr/index.m3u8:M4
+#DESCRIPTION M4
+#SERVICE 1:64:1a2:0:0:0:0:0:0:0:
+#DESCRIPTION ++Indonesië++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//restreamer.indonusa.id%3a8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8:The Indonesia Channel
+#DESCRIPTION The Indonesia Channel
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8:TVRi World 
+#DESCRIPTION TVRi World 
+#SERVICE 1:64:1a3:0:0:0:0:0:0:0:
+#DESCRIPTION ++Irak++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//imn-live.esite-lab.com/hls/iraqia-news.m3u8:Al Iraqia news 
+#DESCRIPTION Al Iraqia news 
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8:Al Iraqia sport
+#DESCRIPTION Al Iraqia sport
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8:MBC Iraq
+#DESCRIPTION MBC Iraq
+#SERVICE 1:64:1a4:0:0:0:0:0:0:0:
+#DESCRIPTION ++Iran++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ncdn.telewebion.ir/omid/live/playlist.m3u8:IRIB Monid
+#DESCRIPTION IRIB Monid
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ncdn.telewebion.ir/mostanad/live/playlist.m3u8:IRIB Mostanad
+#DESCRIPTION IRIB Mostanad
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//chinahls.persiana.live/hls/stream.m3u8:Persiana China
+#DESCRIPTION Persiana China
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//podhls.persiana.live/hls/stream.m3u8:Persiana Podcast
+#DESCRIPTION Persiana Podcast
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//realhls.persiana.live/hls/stream.m3u8:Persiana Reality
+#DESCRIPTION Persiana Reality
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//raphls.persiana.live/hls/stream.m3u8:Persiana Rap
+#DESCRIPTION Persiana Rap
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//setmixhls.persiana.live/hls/stream.m3u8:Persiana SetMix
+#DESCRIPTION Persiana SetMix
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ptravelhls.persiana.live/hls/stream.m3u8:Persiana Travel
+#DESCRIPTION Persiana Travel
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//voyhls.persiana.live/hls/stream.m3u8:Persiana Voyage
+#DESCRIPTION Persiana Voyage
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live4.presstv.ir/live/mp4%3apresstvfr/playlist.m3u8:Press TV
+#DESCRIPTION Press TV
+#SERVICE 1:64:1a5:0:0:0:0:0:0:0:
+#DESCRIPTION ++Israël++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//i24newsfrench-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8:i24NEWS Franstalig
+#DESCRIPTION i24NEWS Franstalig
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//i24newsarabic-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8:i24NEWS Arabisch
+#DESCRIPTION i24NEWS Arabisch
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//i24newshebrew-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8:i24NEWS Hebreeuws
+#DESCRIPTION i24NEWS Hebreeuws
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//contact.gostreaming.tv/Con-11/index.m3u8:Channel 9
+#DESCRIPTION Channel 9
+#SERVICE 1:64:1a6:0:0:0:0:0:0:0:
+#DESCRIPTION ++Italië++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streamcdnp9-018e1901ad234f04ae16388eda6778e5.msvdn.net/live/S94763187/reFXDHQfBndw/chunklist.m3u8:Bike Channel
+#DESCRIPTION Bike Channel
+#SERVICE 4097:0:1:207:3070:13e:820000:0:0:0:https%3a//video-ar.radioradicale.it/diretta/camera2/playlist.m3u8:Camera dei Deputati
+#DESCRIPTION Camera dei Deputati
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8:Canale 5
+#DESCRIPTION Canale 5
+#SERVICE 4097:0:1:57:8800:217c:cccc0000:0:0:0:http%3a//wms.shared.streamshow.it%3a80/canale7/canale7/playlist.m3u8:Canale 7
+#DESCRIPTION Canale 7
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u8:Italia 1
+#DESCRIPTION Italia 1
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8:Lazio Style Channel 
+#DESCRIPTION Lazio Style Channel 
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//5a1178b42cc03.streamlock.net/MATCHMUSIC/MATCHMUSIC/chunklist_w1724200542.m3u8:Match Music
+#DESCRIPTION Match Music
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d3k8wzt41aflvx.cloudfront.net/MediasetEU/Live.m3u8:Mediaset Italia
+#DESCRIPTION Mediaset Italia
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//origin-004.b-cdn.net/sportitalia/silive24_abr/origin/silive24_1080p/chunks.m3u8:Primavera TV
+#DESCRIPTION Primavera TV
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master-3500.m3u8:Radio 24
+#DESCRIPTION Radio 24
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//primaset.servizistreaming.it/hls/streamingcanale2.m3u8:Radio NTR 264
+#DESCRIPTION Radio NTR 264
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rete_4/live.livx/playlist.m3u8:Rete 4
+#DESCRIPTION Rete 4
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S73981353/4CHSxGkb6LG4/playlist.m3u8:RTL 102.5 Very normal christmas
+#DESCRIPTION RTL 102.5 Very normal christmas
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//102.129.186.182%3a81/tv8/index.m3u8:TV8
+#DESCRIPTION TV8
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//64b16f23efbee.streamlock.net/zerounotvmusic/zerounotvmusic/playlist.m3u8:Zerouno TV Music
+#DESCRIPTION Zerouno TV Music
+#SERVICE 1:64:1a7:0:0:0:0:0:0:0:
+#DESCRIPTION ++Kroatië++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.cmctv.hr%3a49998/kit/live.m3u8:HRT Klape
+#DESCRIPTION HRT Klape
+#SERVICE 1:64:1a8:0:0:0:0:0:0:0:
+#DESCRIPTION ++Myanmar (Birma)++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tv.rafusoft.com/api/public/proxy/seg?url=https%253A%252F%252Fmrtvott.com%252F05a7b8eed31541918cd251b7d03cdc64---%252Fcache%252FMITV%252Fm3u8%252Fcache_MITV_m3u8_hls_m3u8_MITV-TS-H.m3u8:MITV
+#DESCRIPTION MITV
+#SERVICE 1:64:1a9:0:0:0:0:0:0:0:
+#DESCRIPTION ++Oostenrijk++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//play.redbull.com/streams/v1/stv/nature/fmp4/master.m3u8:Bergwelten
+#DESCRIPTION Bergwelten
+#SERVICE 4097:0:1:1330:3ef:1:c00000:0:0:0:https%3a//schoener-fernsehen.com/sf_proxy.php?sid=518734:ORF 2
+#DESCRIPTION ORF 2
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//play.redbull.com/streams/v1/stv/science/fmp4/master.m3u8:Wissen
+#DESCRIPTION Wissen
+#SERVICE 1:64:1aa:0:0:0:0:0:0:0:
+#DESCRIPTION ++Polen++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//185.227.34.179%3a8080/disco-polo-music/index.m3u8:Disco Polo Music
+#DESCRIPTION Disco Polo Music
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//schoener-fernsehen.com/sf_proxy.php?u=aHR0cDovLzE4NS4yMjcuMzQuMTc5OjgwODAvZGlzY28tcG9sby1tdXNpYy90cmFja3MtdjNhMS9tb25vLm0zdTg:Disco Polo Music (#)
+#DESCRIPTION Disco Polo Music (#)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//185.227.34.179%3a8080/tvp-rozrywka/index.m3u8:TVP Rozrywka
+#DESCRIPTION TVP Rozrywka
+#SERVICE 1:64:1ab:0:0:0:0:0:0:0:
+#DESCRIPTION ++Qatar++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live.kwikmotion.com/qbusinesslive/qbusiness.smil/qbusinesspublish/qbusiness_source/chunks.m3u8:QBC
+#DESCRIPTION QBC
+#SERVICE 1:64:1ac:0:0:0:0:0:0:0:
+#DESCRIPTION ++Roemenië+=
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//hls02ns.antenaplay.ro/hls/b1-tv-hd/index.m3u8:B1
+#DESCRIPTION B1
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//rpprod.hbbtv.cdn.cra.cz%3a8080/hbbTV/cme-ro-prox/live_fullhd:Pro - Arena
+#DESCRIPTION Pro - Arena
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//rpprod.hbbtv.cdn.cra.cz%3a8080/hbbTV/cme-ro-procinema/live_fullhd:Pro - Cinema 
+#DESCRIPTION Pro - Cinema 
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//rpprod.hbbtv.cdn.cra.cz%3a8080/hbbTV/cme-ro-protv/live_fullhd:Pro TV
+#DESCRIPTION Pro TV
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//rpprod.hbbtv.cdn.cra.cz%3a8080/hbbTV/cme-ro-protv-international/live_fullhd:Pro TV Internațional
+#DESCRIPTION Pro TV Internațional
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//hls01ns.antenaplay.ro/hls/romania-tv-sd/index.m3u8:România TV
+#DESCRIPTION România TV
+#SERVICE 1:64:1ad:0:0:0:0:0:0:0:
+#DESCRIPTION ++Rusland++
+#SERVICE 4097:0:1:1:0:0:0:0:0:0:http%3a//rtmp.one.by%3a2200:1 Mus
+#DESCRIPTION 1 Mus
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live-11cinema.cdnvideo.net/11cinemanet/11cinemanet/playlist.m3u8:8TV
+#DESCRIPTION 8TV
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream8.cinerama.uz/1231/tracks-v1a1/mono.m3u8:Da Vinci
+#DESCRIPTION Da Vinci
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8:RT Doc
+#DESCRIPTION RT Doc
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//songtv.hls.iptvdc.com/web-russia/hd/playlist.m3u8:Song TV
+#DESCRIPTION Song TV
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//wl.tvrain.tv/transcode/ngrp%3ases_all/chunklist_b6692000.m3u8:TV Rain
+#DESCRIPTION TV Rain
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//hls.goodgame.ru/hls/180805-video.m3u8:VIVA
+#DESCRIPTION VIVA
+#SERVICE 1:64:1ae:0:0:0:0:0:0:0:
+#DESCRIPTION ++Saoedi-Arabië++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8:MBC 1
+#DESCRIPTION MBC 1
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8:MBC Masr
+#DESCRIPTION MBC Masr
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8:MBC Masr2
+#DESCRIPTION MBC Masr2
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8:MBC Masr Drama
+#DESCRIPTION MBC Masr Drama
+#SERVICE 1:64:1af:0:0:0:0:0:0:0:
+#DESCRIPTION ++Servië++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//schoener-fernsehen.com/sf_proxy.php?u=aHR0cDovLzEzNS4xMjUuMjM4LjIwOjgwODAvbWVtZnMvNmMwNmIzMjMtYTdkYi00NDNhLWE3NWYtYjc0NWRhNmNhMzA4X291dHB1dF8wLm0zdTg_c2Vzc2lvbj1GcVFBNzRyOEc4S3NjQXJLSnYyZ0tT:Duga Plus 
+#DESCRIPTION Duga Plus 
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//newsmaxadria.mts-si.tv/newsmaxadria/tracks-v4a1/mono.ts.m3u8:Newsmax Balkans
+#DESCRIPTION Newsmax Balkans
+#SERVICE 1:64:1b0:0:0:0:0:0:0:0:
+#DESCRIPTION ++Slovenië++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//extraapp.b-cdn.net/1080p/index.m3u8:Ex Folx Extra
+#DESCRIPTION Ex Folx Extra
+#SERVICE 1:64:1b1:0:0:0:0:0:0:0:
+#DESCRIPTION ++Spanje++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//janus.xpbroadcasting.com%3a8443/hls/popworld.m3u8:PopWorld TV
+#DESCRIPTION PopWorld TV
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-21u4g5cjglv02/sm.m3u8:Sol Música
+#DESCRIPTION Sol Música
+#SERVICE 1:64:1b2:0:0:0:0:0:0:0:
+#DESCRIPTION ++Taiwan++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//fastly.live.brightcove.com/6385235869112/ap-northeast-1/6282251407001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiaWU4OWZvLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjI4MjI1MTQwNzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MjgyMjUxNDA3MDAxIl0sImp0aSI6IjYzODUyMzU4NjkxMTIifQ.4c-V1Ks3nBx9nRljtn5-jCNP_nLuWBbk-pw9BFWZfMQ/chunklist_hls1080p.m3u8:Taiwan plus
+#DESCRIPTION Taiwan plus
+#SERVICE 1:64:1b3:0:0:0:0:0:0:0:
+#DESCRIPTION ++Tsjechië++
+#SERVICE 4097:0:1:1f41:ca1:3:c00000:0:0:0:http%3a//88.212.15.50/live/test_ct1_25p/playlist.m3u8:ČT1
+#DESCRIPTION ČT1
+#SERVICE 4097:0:1:1f43:c97:3:c00000:0:0:0:http%3a//88.212.15.50/live/test_ct2_25p/playlist.m3u8:ČT2
+#DESCRIPTION ČT2
+#SERVICE 4097:0:1:1f45:ca1:3:c00000:0:0:0:http%3a//88.212.15.50/live/ct_art_avc_25p/playlist.m3u8:ČT Déčko
+#DESCRIPTION ČT Déčko
+#SERVICE 4097:0:1:1f44:ca1:3:c00000:0:0:0:http%3a//88.212.15.50/live/test_ctsport_25p/playlist.m3u8:ČT Sport
+#DESCRIPTION ČT Sport
+#SERVICE 4097:0:1:0:0:0:eb0000:0:0:0:http%3a//88.212.15.50/live/mb_dance/index.m3u8:Music Box Dance
+#DESCRIPTION Music Box Dance
+#SERVICE 4097:0:1:0:0:0:eb0000:0:0:0:http%3a//88.212.15.50/live/mb_hits/index.m3u8:Music Box Hits
+#DESCRIPTION Music Box Hits
+#SERVICE 4097:0:1:0:0:0:eb0000:0:0:0:http%3a//88.212.15.50/live/mb_sexy/index.m3u8:Music Box Sexy
+#DESCRIPTION Music Box Sexy
+#SERVICE 4097:0:1:456:0:0:0:0:0:0:https%3a//stream-13.mazana.tv/slagroriginal.m3u8s:Šlágr 1
+#DESCRIPTION Šlágr 1
+#SERVICE 4097:0:1:456:0:0:0:0:0:0:https%3a//stream-23.mazana.tv/slagrmuzika.m3u8s:Šlágr 2
+#DESCRIPTION Šlágr 2
+#SERVICE 4097:0:1:456:0:0:0:0:0:0:https%3a//stream-17.mazana.tv/slagrpremium.m3u8s:Šlágr Premium
+#DESCRIPTION Šlágr Premium
+#SERVICE 1:64:1b4:0:0:0:0:0:0:0:
+#DESCRIPTION ++USA Latin++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//n1ottesorkatv.akamaized.net/hls/live/2113795/Live_1/index.m3u8:Newsmax en espanol 
+#DESCRIPTION Newsmax en espanol 
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//45.173.231.22%3a8000/play/a01h/index.m3u8:Telemundo internacional 
+#DESCRIPTION Telemundo internacional 
+#SERVICE 1:64:1b5:0:0:0:0:0:0:0:
+#DESCRIPTION ++Yemen++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//video.yementdy.tv/hls/yementoday.m3u8:Yemen Today
+#DESCRIPTION Yemen Today
+#SERVICE 1:64:1b6:0:0:0:0:0:0:0:
+#DESCRIPTION ++Zwitserland++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tv.musig24.tv/hls/0/stream.m3u8:Musig24
+#DESCRIPTION Musig24
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/rts_un/live.livx/playlist.m3u8:RTS 1
+#DESCRIPTION RTS 1
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//rtsinfo-d.akamaized.net/out/v1/lsvs/rts-info/cmaf/hls-index.m3u8:RTS info
+#DESCRIPTION RTS info
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/srf_info/live.livx/playlist.m3u8:SRF Info
+#DESCRIPTION SRF Info
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//edge15.vedge.infomaniak.com/livecast/ik%3atvdecouverte/manifest.m3u8:TV Découverte (Neuchâtel)
+#DESCRIPTION TV Découverte (Neuchâtel)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8:TVM3
+#DESCRIPTION TVM3
+#SERVICE 1:64:1b7:0:0:0:0:0:0:0:
+#DESCRIPTION +++AUDIO/RADIO-STREAMS+++
+#SERVICE 1:64:1b8:0:0:0:0:0:0:0:
+#DESCRIPTION ++NL regionaal en lokaal++
+#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//25633.live.streamtheworld.com/2THEBEAT.mp3:2%3aTheBeat
+#DESCRIPTION 2:TheBeat
+#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//solid48.streamupsolutions.com/proxy/swfmpflg/stream:2%3aTheBeatGold
+#DESCRIPTION 2:TheBeatGold
+#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//stream02.itego.nl/kbc-high:KBC Radio (Ede)
+#DESCRIPTION KBC Radio (Ede)
+#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//redbeemedia.streamabc.net/redbm-dommelland-mp3-192-6287407:Omroep Dommelland (Boxtel en regio)
+#DESCRIPTION Omroep Dommelland (Boxtel en regio)
+#SERVICE 1:64:1b9:0:0:0:0:0:0:0:
+#DESCRIPTION ++België nationaal - Vlaanderen++
+#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//audio-streaming.joe.be/joe-christmas.aac:JOE Christmas
+#DESCRIPTION JOE Christmas
+#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//stream.libelle.be/libelle_livestream.aac:Libelle Radio
+#DESCRIPTION Libelle Radio
+#SERVICE 1:64:1ba:0:0:0:0:0:0:0:
+#DESCRIPTION ++België, regionaal, Vlaanderen++
+#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//clubfmserver.be/candie.mp3:Candie
+#DESCRIPTION Candie
+#SERVICE 1:64:1bb:0:0:0:0:0:0:0:
+#DESCRIPTION ++Duitsland++
+#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//edge84.streamonkey.net/koelschradio-karneval/stream/mp3:Kölsch Radio - 100%25 Karneval
+#DESCRIPTION Kölsch Radio - 100% Karneval
+#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//koelsch-radio.streamabc.net/139_jatpzodpsie_qik9-mp3-192-9205646:Kölsch Radio - Kölsch Rock
+#DESCRIPTION Kölsch Radio - Kölsch Rock
+#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//s13.streamingcloud.online%3a34138/digitalradio.mp3:Radio MusicStar
+#DESCRIPTION Radio MusicStar
+#SERVICE 1:64:1bc:0:0:0:0:0:0:0:
+#DESCRIPTION ++UK - Engeland++
+#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//listen-kmfm.sharp-stream.com/kmfmdab.mp3:kmfm Kent
+#DESCRIPTION kmfm Kent
+#SERVICE 1:64:1bd:0:0:0:0:0:0:0:
+#DESCRIPTION ++Frankrijk++
+#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//icecast.mcradio.fr/stream?t=1796047758651-2:Sancy FM (Puy-de-Dôme à Besse-et-Saint-Anastaise)
+#DESCRIPTION Sancy FM (Puy-de-Dôme à Besse-et-Saint-Anastaise)
+#SERVICE 1:64:1be:0:0:0:0:0:0:0:
+#DESCRIPTION ++Zwitserland++
+#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//akkinifm-unicast2u.radioca.st/stream:Akkini FM - Swiss Tamil Radio
+#DESCRIPTION Akkini FM - Swiss Tamil Radio

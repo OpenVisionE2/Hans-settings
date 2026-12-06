@@ -1,8 +1,10 @@
 #NAME Stream Muziek
-#SERVICE 1:64:2a3:0:0:0:0:0:0:0:
+#SERVICE 1:64:2d3:0:0:0:0:0:0:0:
 #DESCRIPTION ++NL en B++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dash3.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8:360TuneBox
 #DESCRIPTION 360TuneBox
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.fomixmedia.nl/FomixTV/video.m3u8:FomixTV HD
+#DESCRIPTION FomixTV HD
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//mistserv4.videostreams.nl/hls/camfactor/1_2/index.m3u8:GLXY TV
 #DESCRIPTION GLXY TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//intergalactic.tv/live/cbstv/playlist.m3u8:Intergalactic FM - CBS TV (muziek - Den-Haag)
@@ -25,15 +27,15 @@
 #DESCRIPTION Studio100 Hits
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tmf-nl-nl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-yourchannels-10-restreaming/bitok/eyJzdGlkIjoiMjdhOGVjOGYtMjQyNS00M2YxLTlmYjctY2I4ZmUyNzA2NDU1IiwibWt0IjoibmwiLCJjaCI6IjEwIiwicHRmIjo1fQ%253D%253D/mpgmedia/TMF/TMF_NL/TMF_NL.m3u8:TMF
 #DESCRIPTION TMF
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tmf-nl-nl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-yourchannels-10-restreaming/bitok/eyJzdGlkIjoiMzUzNGNiZTAtNWY4MS00ZmU4LWE1NGYtYjgyMjJmMTM3ZmZjIiwibWt0IjoibmwiLCJjaCI6IjEwIiwicHRmIjo1fQ%253D%253D/mpgmedia/TMF/TMF_NL/TMF_NL.m3u8?ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version=&ads.brand_name=&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make=&ads.device_model=&ads.device_year=&ads.did=&ads.env=prod&ads.extra_eids=&ads.gam_correlator=&ads.gdpr_consent=&ads.google_ad_manager_nonce=&ads.ifa_type=&ads.inv_partner_domain=rakuten.tv&ads.ip=172.71.102.95&ads.market=nl&ads.network_name=RakutenTV&ads.os_language=&ads.placement=1&ads.platform=web&ads.player_height=&ads.player_width=&ads.pod_type=playerpage_midroll&ads.ppid=&ads.prodq=1&ads.rating=12&ads.rtv_channel_name=tmf-nl_nl&ads.rtv_content_id=10&ads.rtv_content_language=nl&ads.rtv_language=nl&ad:TMF
-#DESCRIPTION TMF
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tinyurl.com/3a7pd5w8:TMF (#)
+#DESCRIPTION TMF (#)
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//tv01.cdn.snkmedia.nl/tukkertv/1080p.m3u8:Tukker TV
 #DESCRIPTION Tukker TV
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//tv01.cdn.snkmedia.nl/tukkertv/master.m3u8#Referer=https%3a//tukker.tv/embed?autoplay=1:Tukker TV
-#DESCRIPTION Tukker TV
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//tv01.cdn.snkmedia.nl/tukkertv/master.m3u8#Referer=https%3a//tukker.tv/embed?autoplay=1:Tukker TV (#)
+#DESCRIPTION Tukker TV (#)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//video.audiostreamen.nl%3a3837/stream/play.m3u8:XXX Radio TV
 #DESCRIPTION XXX Radio TV
-#SERVICE 1:64:2a4:0:0:0:0:0:0:0:
+#SERVICE 1:64:2d4:0:0:0:0:0:0:0:
 #DESCRIPTION ++Dance TV++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8:Dance TV
 #DESCRIPTION Dance TV
@@ -59,16 +61,20 @@
 #DESCRIPTION Dance TV - MNML
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//m2b2.worldcast.tv%3a7443/dancetelevisionthree/2/dancetelevisionthree.m3u8:Dance TV - Techno Warehouse
 #DESCRIPTION Dance TV - Techno Warehouse
-#SERVICE 1:64:2a5:0:0:0:0:0:0:0:
+#SERVICE 1:64:2d5:0:0:0:0:0:0:0:
 #DESCRIPTION ++via Rakuten TV++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//studio100-hits-nl-nl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-yourchannels-11-restreaming/bitok/eyJzdGlkIjoiMWZlOGQxY2ItODAzMi00ZjZiLTllYTEtNzExMGM1MTVjMzg3IiwibWt0IjoibmwiLCJjaCI6IjExIiwicHRmIjo1fQ%253D%253D/mpgmedia/Studio100Hits/Studio100Hits_NL/Studio100Hits_NL.m3u8:Studio100 Hits
 #DESCRIPTION Studio100 Hits
-#SERVICE 1:64:2a6:0:0:0:0:0:0:0:
+#SERVICE 1:64:2d6:0:0:0:0:0:0:0:
 #DESCRIPTION ++algemeen++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//iptv.prosto.tv/ch141/tracks-v1a1/mono.m3u8?live=1&ip=178.136.40.86&id=921233&secret=9szoe89y&21yo=0&e=1783319761&st=iVNWplSFICoBBURsjIVTwQ:360TuneBox
 #DESCRIPTION 360TuneBox
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//stream.mcquack.net/276/index.m3u8:Mezzo Live
-#DESCRIPTION Mezzo Live
+#SERVICE 4097:0:1:1:0:0:0:0:0:0:https%3a//playout.pegasus.funkechannels.de/api/v1/platforms/019fd0f8-ec27-7740-a8fc-e1f1d28a9e6e/platformChannels/01a05921-4a55-7b50-bd5d-7d7ff153d59b/master.m3u8?ads%253Aamznbrmid&ads%253Aamznregion&ads%253Aamznslots&ads%253Aapp_bundle=&ads%253Aapp_store_url=rakuten.tv&ads%253Aapp_version&ads%253Abrand_name&ads%253Acontent_categories=IAB1&ads%253Acontent_classification=6&ads%253Acontent_genre=entertainment&ads%253Acontent_livestream=0&ads%253Adevice_type=web&ads%253Adevice_year&ads%253Afunke_channel_id=RAKB0001&ads%253Agam_correlator&ads%253Agoogle_ad_manager_nonce&ads%253Aifa_type&ads%253Ainv_partner_domain=rakuten.tv&ads%253Alanguage&ads%253Amarket=nl&ads%253Anetwork_name=RakutenTV&ads%253Aos_language&ads%253Aplacement=1&ads%253Aplayer_height&ads%253Aplayer_width&ads%253Apod_type=playerpage_midroll&ads%253Aprodq=1&ads%253Artv_channel_name=deluxe-lounge-hd_nl&ads%253Artv_content_id=4217&ads%253Astreaming_id=f12301f6-5e72-4ec8-9f14-4f42cdd32bcb&ads%253Atcf&ads%253Ativo_devcountry&ads%253Ativo_devmakedate&ads%253Ativo_mvpd&ads%253Ativo_platform&ads%253Ativo_usid&ads%253Ativo_uxloc&a:Deluxe Lounge HD
+#DESCRIPTION Deluxe Lounge HD
+#SERVICE 4097:0:1:1:0:0:0:0:0:0:https%3a//tinyurl.com/3fhj4yyc:Loupe Art
+#DESCRIPTION Loupe Art
+#SERVICE 5002:0:1:5982:61ed:ed83:1010101:0:0:0:https%3a//qwest-jazz-lg.amagi.tv/playlist.m3u8#sapp_flv2mpeg4=1&sapp_progressive=1&sapp_live_ts=1:Qwest Jazz
+#DESCRIPTION Qwest Jazz
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//stream.mediawork.cz/retrotv/retrotvHQ1/chunklist_w669357231.m3u8:Retro Music
 #DESCRIPTION Retro Music
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lightning-now70s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-now70s-rakuten/CDN/playlist.m3u8?ads_amagi_channel_id=869&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=com.rakutentv.web&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=0&ads_device_make=chrome&ads_device_model=GENERIC&ads_device_type=web&ads_device_year=1970&ads_env=prod&ads_extra_eids=&ads_gam_correlator=283910008697892&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=ppid&ads_inv_partner_domain=rakuten.tv&ads_ip=185.164.139.44&ads_market=uk&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=1080&ads_player_width=1920&ads_pod_type=playerpage_midroll&ads_ppid=e3dd2658-e93a-4cee-9d4b-27200826a904&ads_prodq=1&ads_rating=0&ads_rtv_content_id=5245&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=1d0534c2-1770-4d4d-9328-1ae510f3a77c&ads_tivo_devcountry=&a:That's 70s
@@ -77,19 +83,15 @@
 #DESCRIPTION That's 80s
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s00s-rakutengb/playlist.m3u8?ads_amagi_channel_id=1033&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=com.rakutentv.web&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=0&ads_device_make=chrome&ads_device_model=GENERIC&ads_device_type=web&ads_device_year=1970&ads_env=prod&ads_extra_eids=&ads_gam_correlator=283910008697892&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=ppid&ads_inv_partner_domain=rakuten.tv&ads_ip=185.164.139.44&ads_market=uk&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=1080&ads_player_width=1920&ads_pod_type=playerpage_midroll&ads_ppid=e3dd2658-e93a-4cee-9d4b-27200826a904&ads_prodq=1&ads_rating=0&ads_rtv_content_id=6988&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=61988cb8-1cb3-4906-9c47-7cc8947fcfca&ads_ti:That's 90s00s
 #DESCRIPTION That's 90s00s
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//jmp2.uk/plu-69ef55c3b80e144b55d74e36.m3u8:That's 90s00s (#)
+#DESCRIPTION That's 90s00s (#)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lightning-now90s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-now90s-rakuten/CDN/playlist.m3u8?ads_amagi_channel_id=870&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=com.rakutentv.web&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=0&ads_device_make=chrome&ads_device_model=GENERIC&ads_device_type=web&ads_device_year=1970&ads_env=prod&ads_extra_eids=&ads_gam_correlator=283910008697892&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=ppid&ads_inv_partner_domain=rakuten.tv&ads_ip=185.164.139.44&ads_market=uk&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=1080&ads_player_width=1920&ads_pod_type=playerpage_midroll&ads_ppid=e3dd2658-e93a-4cee-9d4b-27200826a904&ads_prodq=1&ads_rating=0&ads_rtv_content_id=5282&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=c9679dae-d22b-460c-9d84-f2b0f33ab427&ads_tivo_devcountry=&a:That's Rock
 #DESCRIPTION That's Rock
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//de1se01.v2beat.live/playlist.m3u8?fluxustv.m3u8:V2BEAT TV
 #DESCRIPTION V2BEAT TV
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopuk-rakutenuk/playlist.m3u8?ads_amagi_channel_id=922&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=com.rakutentv.web&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=0&ads_device_make=chrome&ads_device_model=GENERIC&ads_device_type=web&ads_device_year=1970&ads_env=prod&ads_extra_eids=&ads_gam_correlator=283910008697892&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=ppid&ads_inv_partner_domain=rakuten.tv&ads_ip=185.164.139.44&ads_market=uk&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=1080&ads_player_width=1920&ads_pod_type=playerpage_midroll&ads_ppid=e3dd2658-e93a-4cee-9d4b-27200826a904&ads_prodq=1&ads_rating=15&ads_rtv_content_id=5978&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=e5b1d516-e6d3-4022-a533-93dd202345f0&ads_ti:VEVO
-#DESCRIPTION VEVO
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c26-rakuten-uk-3236.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevohiphopandrnbuk-rakutenuk/playlist.m3u8?ads_amagi_channel_id=924&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=com.rakutentv.web&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=0&ads_device_make=chrome&ads_device_model=GENERIC&ads_device_type=web&ads_device_year=1970&ads_env=prod&ads_extra_eids=&ads_gam_correlator=283910008697892&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=ppid&ads_inv_partner_domain=rakuten.tv&ads_ip=185.164.139.44&ads_market=uk&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=1080&ads_player_width=1920&ads_pod_type=playerpage_midroll&ads_ppid=e3dd2658-e93a-4cee-9d4b-27200826a904&ads_prodq=1&ads_rating=15&ads_rtv_content_id=5977&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=4409c7dd-9091-4e20-8414-5b6bfee0b:VEVO - Hip-Hop & R&B
-#DESCRIPTION VEVO - Hip-Hop & R&B
 #SERVICE 4097:0:1:75:0:0:0:0:0:0:https%3a//janus.xpbroadcasting.com%3a8443/hls/xptv1.m3u8:XPTV 1
 #DESCRIPTION XPTV 1
-#SERVICE 4097:0:1:77:0:0:0:0:0:0:https%3a//janus.xpbroadcasting.com%3a8443/hls/xptv2.m3u8:XPTV 2
-#DESCRIPTION XPTV 2
-#SERVICE 1:64:2a7:0:0:0:0:0:0:0:
+#SERVICE 1:64:2d7:0:0:0:0:0:0:0:
 #DESCRIPTION ++iHeart++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dbrb49pjoymg4.cloudfront.net/10001/9995100/hls/hls.m3u8?ads.xumo_channelId=9995100:iHeart90s
 #DESCRIPTION iHeart90s
@@ -99,7 +101,7 @@
 #DESCRIPTION iHeartCountry
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dbrb49pjoymg4.cloudfront.net/10001/9995103/hls/hls.m3u8?ads.xumo_channelId=9995103:iHeart Hip Hop Beats
 #DESCRIPTION iHeart Hip Hop Beats
-#SERVICE 1:64:2a8:0:0:0:0:0:0:0:
+#SERVICE 1:64:2d8:0:0:0:0:0:0:0:
 #DESCRIPTION ++Stingray++
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8:Stingray Alternative
 #DESCRIPTION Stingray Alternative
@@ -107,18 +109,24 @@
 #DESCRIPTION Stingray Chansons
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-mc0050ads-paris/xumo-rakuten/4f9d5398-7f15-3d4e-aadd-2e6adc3df872/1664015/manifest.m3u8:Stingray Chansons (#)
 #DESCRIPTION Stingray Chansons (#)
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/49de743a-5a60-4f89-bb59-9d3ff5a24e13/1.m3u8:Stingray Chansons (FR, soms VPN nodig)
-#DESCRIPTION Stingray Chansons (FR, soms VPN nodig)
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-144ads-montreal/samsungtvplus/master.m3u8:Stingray Christian Hits
+#DESCRIPTION Stingray Christian Hits
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//aka-live1050.delivery.roku.com/7572d640-7373-4137-8b14-a3afff395349/t2-origin/out/v1/live.m3u8:Stingray Cityscapes
+#DESCRIPTION Stingray Cityscapes
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8:Stingray Classic Rock
 #DESCRIPTION Stingray Classic Rock
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dbrb49pjoymg4.cloudfront.net/10001/99991119/hls/master.m3u8?ads.xumo_channelId=99991119:Stingray Classic Rock (#)
 #DESCRIPTION Stingray Classic Rock (#)
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8:Stingray Classica
 #DESCRIPTION Stingray Classica
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-109ads-montreal/samsungtvplus/master.m3u8:Stingray Country Greats
+#DESCRIPTION Stingray Country Greats
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//aka-live1050.delivery.roku.com/372c813e-1fb9-41d4-a4d0-5fbd803659c5/t2-origin/out/v1/live.m3u8:Stingray Cozy Café
 #DESCRIPTION Stingray Cozy Café
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-109ads-montreal/samsungtvplus/master.m3u8:Stingray Country Greats
 #DESCRIPTION Stingray Country Greats
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8:Stingray DJAZZ
+#DESCRIPTION Stingray DJAZZ
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8:Stingray Easy Listening
 #DESCRIPTION Stingray Easy Listening
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-219ads-montreal/samsungtvplus/master.m3u8:Stingray Época Dorada Del Cine Mexicano
@@ -145,6 +153,12 @@
 #DESCRIPTION Stingray Greatest Hits (UK?)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dbrb49pjoymg4.cloudfront.net/10001/99991120/hls/master.m3u8?ads.xumo_channelId=99991120:Stingray Greatest Hits (USA)
 #DESCRIPTION Stingray Greatest Hits (USA)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/54947915-6504-4548-aaef-eabd451f8607/1.m3u8:Stingray Greatest Holiday Hits
+#DESCRIPTION Stingray Greatest Holiday Hits
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tinyurl.com/nh9m5kej:Stingray Greatest Holiday Hits (#)
+#DESCRIPTION Stingray Greatest Holiday Hits (#)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-815ads-montreal/samsungtvplus/master.m3u8:Stingray Green Noise
+#DESCRIPTION Stingray Green Noise
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-133ads-montreal/samsungtvplus/master.m3u8:Stingray Hip-Hop/R&B
 #DESCRIPTION Stingray Hip-Hop/R&B
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8:Stingray Hit List
@@ -159,10 +173,14 @@
 #DESCRIPTION Stingray Hot Country (#)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-311ads-montreal/samsungtvplus/master.m3u8:Stingray Italo Disco
 #DESCRIPTION Stingray Italo Disco
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-021ads-montreal/samsungtvplus/master.m3u8:Stingray Jukebox Oldies
+#DESCRIPTION Stingray Jukebox Oldies
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.ads.ottera.tv/playlist.m3u8?network_id=4630&avod=1&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1YNN&did=32de1c574abe5a94324280c29042b309&ifa_type=dpid&app_bundle=false&app_store_url=https%3a//private.ottera.tv/devices&app_domain=cmsapi-ott-hisense-vmvpd.ottera.tv&app_name=hisensevmvpd&custom_targeting=html5&custom_4=hisense_syndication&player_height=720&player_width=1280&content_channel=hisensevmvpd&content_dist_name=hisense_syndication&device_make=&device_model=&device_os=html5&preferred_language=EN&consent=1&gdpr=0&custom_12=0&custom_15=en&custom_16=EN&custom_17=fr&country=us&country_region=&postal_code=&gender=not_specified&yob=0&page=1&page_size=1000&livestream=1&custom_param_0=&custom_param_1=tv&custom_param_2=&custom_param_3=&custom_param_4=hisense_syndication&custom_param_5=html5&ssai_enabled=[SSAI_ENABLED]&gdpr=[GDPR]&consent=[CONSENT]&us_privacy=[US_PRIVACY]&app_name=[APP_NAME]&app_bundle=[APP_BUNDLE]&app_store_url=[ENCODED_APP_STORE:Stingray Karaoke
 #DESCRIPTION Stingray Karaoke
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8:Stingray Latin Pop
 #DESCRIPTION Stingray Latin Pop
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-060ads-montreal/samsungtvplus/master.m3u8:Stingray le Palmares
+#DESCRIPTION Stingray le Palmares
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8:Stingray Movie Music
 #DESCRIPTION Stingray Movie Music
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-204ads-montreal/samsungtvplus/master.m3u8:Stingray MPB
@@ -171,24 +189,28 @@
 #DESCRIPTION Stingray Naturescape
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dbrb49pjoymg4.cloudfront.net/10001/99991252/hls/master.m3u8?ads.xumo_channelId=99991252:Stingray Naturescape (Xumo)
 #DESCRIPTION Stingray Naturescape (Xumo)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-014ads-montreal/samsungtvplus/master.m3u8:Stingray Nostalgie
+#DESCRIPTION Stingray Nostalgie
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8:Stingray Nothin' but '90s
 #DESCRIPTION Stingray Nothin' but '90s
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-807ads-montreal/samsungtvplus/master.m3u8:Stingray Peaceful Piano
+#DESCRIPTION Stingray Peaceful Piano
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883158:Stingray PiratenHits
 #DESCRIPTION Stingray PiratenHits
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8:Stingray Pop Adult
 #DESCRIPTION Stingray Pop Adult
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-218ads-montreal/samsungtvplus/master.m3u8:Stingray Pop Mexicano 80s
 #DESCRIPTION Stingray Pop Mexicano 80s
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads._fw_app_bundle=&ads._fw_app_store_url=rakuten.tv&ads._fw_content_category=IAB1&ads._fw_content_genre=entertainment&ads._fw_content_language=en&ads._fw_content_rating=tv-g&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_devicetype=3-connected_tv&ads._fw_gdpr=1&ads._fw_gdpr_consent=&ads._fw_is_lat=1&ads._ifa_type=&ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.appName=RakutenTV&ads.app_version=&ads.brand_name=&ads.caid=QelloConcertsbyStingray&ads.content_livestream=0&ads.csid=zeus_eu_qelloconcertsbystingray_ssai&ads.extra_eids=&ads.gam_correlator=&ads.google_ad_manager_nonce=&ads.inv_partner_domain=rakuten.tv&ads.network_name=RakutenTV&ads.os_language=&ads.placement=1&ads.prodq=1&ads.rakuten_content_type=live_channels&ads.rakuten_device_type=web&ads.rakuten_device_year=&ads.rakuten_env=prod&ads.rakuten_market=nl&ads.rakuten_pod_type=playerpage_midroll&ads.rakuten_rtv_content_id=95:Stingray Qello Concerts
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8:Stingray Qello Concerts
 #DESCRIPTION Stingray Qello Concerts
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8:Stingray Qello Concerts - ander kanaal
-#DESCRIPTION Stingray Qello Concerts - ander kanaal
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-176ads-montreal/samsungtvplus/master.m3u8:Stingray Reggeaton
 #DESCRIPTION Stingray Reggeaton
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8:Stingray Remember the 80's
 #DESCRIPTION Stingray Remember the 80's
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dbrb49pjoymg4.cloudfront.net/10001/99991742/hls/master.m3u8?ads.xumo_channelId=99991742:Stingray Remember the 80's (#)
 #DESCRIPTION Stingray Remember the 80's (#)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8:Stingray Rock Alternative
+#DESCRIPTION Stingray Rock Alternative
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8:Stingray Romance Latino
 #DESCRIPTION Stingray Romance Latino
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883159:Stingray Schlager
@@ -203,15 +225,29 @@
 #DESCRIPTION Stingray Soul Storm
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dbrb49pjoymg4.cloudfront.net/10001/99991121/hls/master.m3u8?ads.xumo_channelId=99991121:Stingray Soul Storm (#)
 #DESCRIPTION Stingray Soul Storm (#)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-012ads-montreal/samsungtvplus/master.m3u8:Stingray Souvenirs
+#DESCRIPTION Stingray Souvenirs
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tinyurl.com/uxutwezb:Stingray Stargaze
+#DESCRIPTION Stingray Stargaze
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-314ads-montreal/samsungtvplus/master.m3u8:Stingray Thai Pop
+#DESCRIPTION Stingray Thai Pop
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8:Stingray The Spa
 #DESCRIPTION Stingray The Spa
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-185ads-montreal/samsungtvplus/master.m3u8:Stingray TikTok Radio
 #DESCRIPTION Stingray TikTok Radio
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-185ads-montreal/samsungtvplus/master.m3u8:Stingray TikTok Radio
 #DESCRIPTION Stingray TikTok Radio
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/master.m3u8:Stingray Today's KPOP
+#DESCRIPTION Stingray Today's KPOP
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8:Stingray Today's Latin Pop
+#DESCRIPTION Stingray Today's Latin Pop
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883161:Stingray Total Hits UK
+#DESCRIPTION Stingray Total Hits UK
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-232ads-montreal/samsungtvplus/master.m3u8:Stingray Y2K
 #DESCRIPTION Stingray Y2K
-#SERVICE 1:64:2a9:0:0:0:0:0:0:0:
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tinyurl.com/hy4rs7hv:Stingray ZenLIFE
+#DESCRIPTION Stingray ZenLIFE
+#SERVICE 1:64:2d9:0:0:0:0:0:0:0:
 #DESCRIPTION ++Vantage++
 #SERVICE 4097:0:1:8e:1644:13e:dddd0000:0:0:0:https%3a//hls.vantagetv.ee/vclassic_stream/main_stream.m3u8:Vantage Classic
 #DESCRIPTION Vantage Classic
@@ -221,12 +257,38 @@
 #DESCRIPTION Vantage Music
 #SERVICE 4097:0:1:8d:1644:13e:dddd0000:0:0:0:https%3a//hls.vantagetv.ee/vrock_stream/main_stream.m3u8:Vantage Rock
 #DESCRIPTION Vantage Rock
-#SERVICE 1:64:2aa:0:0:0:0:0:0:0:
+#SERVICE 1:64:2da:0:0:0:0:0:0:0:
+#DESCRIPTION ++VEVO++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopuk-rakutenuk/playlist.m3u8?ads_amagi_channel_id=922&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=com.rakutentv.web&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=0&ads_device_make=chrome&ads_device_model=GENERIC&ads_device_type=web&ads_device_year=1970&ads_env=prod&ads_extra_eids=&ads_gam_correlator=283910008697892&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=ppid&ads_inv_partner_domain=rakuten.tv&ads_ip=185.164.139.44&ads_market=uk&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=1080&ads_player_width=1920&ads_pod_type=playerpage_midroll&ads_ppid=e3dd2658-e93a-4cee-9d4b-27200826a904&ads_prodq=1&ads_rating=15&ads_rtv_content_id=5978&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=e5b1d516-e6d3-4022-a533-93dd202345f0&ads_ti:VEVO
+#DESCRIPTION VEVO
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c12-rakuten-it-3240.playouts.now.amagi.tv/playlist.m3u8:Vevo '90s & '00s Italy
+#DESCRIPTION Vevo '90s & '00s Italy
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c26-rakuten-uk-3236.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevohiphopandrnbuk-rakutenuk/playlist.m3u8?ads_amagi_channel_id=924&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=com.rakutentv.web&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=0&ads_device_make=chrome&ads_device_model=GENERIC&ads_device_type=web&ads_device_year=1970&ads_env=prod&ads_extra_eids=&ads_gam_correlator=283910008697892&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=ppid&ads_inv_partner_domain=rakuten.tv&ads_ip=185.164.139.44&ads_market=uk&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=1080&ads_player_width=1920&ads_pod_type=playerpage_midroll&ads_ppid=e3dd2658-e93a-4cee-9d4b-27200826a904&ads_prodq=1&ads_rating=15&ads_rtv_content_id=5977&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=4409c7dd-9091-4e20-8414-5b6bfee0b:Vevo Hip-Hop & R&B
+#DESCRIPTION Vevo Hip-Hop & R&B
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c26-rakuten-uk-3236.playouts.now.amagi.tv/playlist.m3u8:Vevo Hip-Hop & R&B (#)
+#DESCRIPTION Vevo Hip-Hop & R&B (#)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c14-rakuten-fr-3244.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevohiphopandrbfr-rakutenfr/playlist.m3u8:Vevo Hip-Hop et RnB
+#DESCRIPTION Vevo Hip-Hop et RnB
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tinyurl.com/2juedytp:Vevo Hip-Hop et RnB
+#DESCRIPTION Vevo Hip-Hop et RnB
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8:Vevo Latino
+#DESCRIPTION Vevo Latino
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8?ads_amagi_channel_id=920&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=152.228.139.33&ads_market=fr&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=16&ads_rtv_channel_name=vevo-pop-fr_fr&ads_rtv_content_id=5973&ads_rtv_content_language=fr&ads_rtvid=271860&ads_streaming_id=67e4c6f9-09b1-4296-80b6-0927d4ab9ecf&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_us:Vevo Pop
+#DESCRIPTION Vevo Pop
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv/playlist.m3u8:Vevo Pop (#)
+#DESCRIPTION Vevo Pop (#)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c7-rakuten-de-3245.playouts.now.amagi.tv/playlist.m3u8:Vevo Pop Germany
+#DESCRIPTION Vevo Pop Germany
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c8-rakuten-it-3239.playouts.now.amagi.tv/playlist.m3u8:Vevo Pop Italy
+#DESCRIPTION Vevo Pop Italy
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c15-rakuten-it-3241.playouts.now.amagi.tv/playlist.m3u8:Vevo Schlager Pop
+#DESCRIPTION Vevo Schlager Pop
+#SERVICE 1:64:2db:0:0:0:0:0:0:0:
 #DESCRIPTION ++XITE-kanalen++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//xite-rakuten.amagi.tv/playlist.m3u8:XITE
+#DESCRIPTION XITE
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn-ue1-prod.tsv2.amagi.tv/linear/xiteaaaaa-xite-samsung-de/playlist.m3u8?ads.did=%257BPSID%257D&ads.dnt=%257BTARGETOPT%257D&ads.app_domain=%257BAPP_DOMAIN%257D&ads.app_name=%257BAPP_NAME%257D&ads.tc_string=%257BTC_STRING%257D:XITE
 #DESCRIPTION XITE
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//xite-rakuten.amagi.tv/playlist.m3u8:XITE (#)
-#DESCRIPTION XITE (#)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn-ue1-prod.tsv2.amagi.tv/linear/xiteaaaaa-xite-samsung-de/playlist.m3u8:XITE Duitsland
 #DESCRIPTION XITE Duitsland
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/65a6d90d3af63d0008278747/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2d3734-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=8bd874df-f3ba-42c0-9817-010f1a51da47:XITE Gospel
@@ -235,25 +297,41 @@
 #DESCRIPTION XITE Hits
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/623a1b5188ecdc0007c9ef5a/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2d3735-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=f428e683-63a3-4e04-a7ac-126caa2fda54:XITE Rock x Metal
 #DESCRIPTION XITE Rock x Metal
-#SERVICE 1:64:2ab:0:0:0:0:0:0:0:
+#SERVICE 1:64:2dc:0:0:0:0:0:0:0:
 #DESCRIPTION ++Latin++
 #SERVICE 5002:0:2:0:0:0:0:0:0:0:https%3a//cloud01.mipaneltv.xyz/asondesalsa/asondesalsa/chunklist_w1024123339.m3u8:A Son de Salsa TV (Panama)
 #DESCRIPTION A Son de Salsa TV (Panama)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//edge15.vedge.infomaniak.com/livecast/ik%3abblackcaribbean/playlist.m3u8:BBLACK Caribbean
+#DESCRIPTION BBLACK Caribbean
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cur.watch/api/get_stream/vam/basilachill/mystream.m3u8 :VAM Vid's & More
 #DESCRIPTION VAM Vid's & More
-#SERVICE 1:64:2ac:0:0:0:0:0:0:0:
+#SERVICE 1:64:2dd:0:0:0:0:0:0:0:
 #DESCRIPTION ++Parzisch++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//hls.navahang.live/hls/stream.m3u8:Navahang TV
 #DESCRIPTION Navahang TV
-#SERVICE 1:64:2ad:0:0:0:0:0:0:0:
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//musichls.persiana.live/hls/stream.m3u8:Persiana Music
+#DESCRIPTION Persiana Music
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//noshls.persiana.live/hls/stream.m3u8:Persiana Nostalgia
+#DESCRIPTION Persiana Nostalgia
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//raphls.persiana.live/hls/stream.m3u8:Persiana Rap
+#DESCRIPTION Persiana Rap
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//setmixhls.persiana.live/hls/stream.m3u8:Persiana SetMix
+#DESCRIPTION Persiana SetMix
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//sonhls.persiana.live/hls/stream.m3u8:Persiana Sonnati
+#DESCRIPTION Persiana Sonnati
+#SERVICE 1:64:2de:0:0:0:0:0:0:0:
 #DESCRIPTION ++Afrika algemeen++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.ecable.tv/afrobeats/index.m3u8:Afrobeats (muziek, Afrika algemeen)
 #DESCRIPTION Afrobeats (muziek, Afrika algemeen)
-#SERVICE 1:64:2ae:0:0:0:0:0:0:0:
+#SERVICE 1:64:2df:0:0:0:0:0:0:0:
 #DESCRIPTION ++Antillen++
 #SERVICE 4097:0:1:131:2:4:0:0:0:0:http%3a//hls.tmacaraibes.com/live/index.m3u8:TMA - Television Musicale Antillaise (muziek - Antillen)
 #DESCRIPTION TMA - Television Musicale Antillaise (muziek - Antillen)
-#SERVICE 1:64:2af:0:0:0:0:0:0:0:
+#SERVICE 1:64:2e0:0:0:0:0:0:0:0:
+#DESCRIPTION ++Balkan++
+#SERVICE 4097:0:1:1:2:4:0:0:0:0:https%3a//oneadriaapp.b-cdn.net/1080p/index.m3u8:One Adria
+#DESCRIPTION One Adria
+#SERVICE 1:64:2e1:0:0:0:0:0:0:0:
 #DESCRIPTION ++Belarus (Wit-Rusland)++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//hz1.teleport.cc/HLS/HD.m3u8:1Mus
 #DESCRIPTION 1Mus
@@ -265,38 +343,50 @@
 #DESCRIPTION 1 Music 3
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//hz1.teleport.cc/HLS/SD.m3u8:FirstMusicChannelBielorrusia
 #DESCRIPTION FirstMusicChannelBielorrusia
-#SERVICE 1:64:2b0:0:0:0:0:0:0:0:
+#SERVICE 1:64:2e2:0:0:0:0:0:0:0:
 #DESCRIPTION ++Brazilië++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//170.83.49.66%3a8083/MUSICBOXBRASILHD/index.m3u8:Music Box
+#DESCRIPTION Music Box
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//5cf4a2c2512a2.streamlock.net/tvmax/tvmax/playlist.m3u8:TV MAX
 #DESCRIPTION TV MAX
-#SERVICE 1:64:2b1:0:0:0:0:0:0:0:
+#SERVICE 1:64:2e3:0:0:0:0:0:0:0:
+#DESCRIPTION ++Bulgarije++
+#SERVICE 4097:0:1:8:2580:d5:cccc0000:0:0:0:https%3a//tv.city.bg/play/tshls/citytv/index.m3u8:City TV
+#DESCRIPTION City TV
+#SERVICE 1:64:2e4:0:0:0:0:0:0:0:
 #DESCRIPTION ++Canada++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00353-amg00353c54-rakuten-gb-8880.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-heartlandenglish-rakutengb/playlist.m3u8?ads_amagi_channel_id=1049&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB1&ads_content_genre=drama&ads_content_livestream=0&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_extra_eids=&ads_gam_correlator=&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=&ads_inv_partner_domain=rakuten.tv&ads_ip=172.71.102.95&ads_market=nl&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_prodq=1&ads_rating=12&ads_rtv_channel_name=heartland_nl&ads_rtv_content_id=7689&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=8058145f-77c3-47f0-9cce-5c43975380f0&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_ti:Heartland
 #DESCRIPTION Heartland
-#SERVICE 1:64:2b2:0:0:0:0:0:0:0:
+#SERVICE 1:64:2e5:0:0:0:0:0:0:0:
 #DESCRIPTION ++Colombia++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//movil.ejeserver.com/live/masmusica.m3u8:MasMusica FM
 #DESCRIPTION MasMusica FM
-#SERVICE 1:64:2b3:0:0:0:0:0:0:0:
+#SERVICE 1:64:2e6:0:0:0:0:0:0:0:
 #DESCRIPTION ++Costa Rica++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//k3.usastreams.com/CableLatino/88stereo/playlist.m3u8:88 Stereo
 #DESCRIPTION 88 Stereo
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8:Vintage Music
 #DESCRIPTION Vintage Music
-#SERVICE 1:64:2b4:0:0:0:0:0:0:0:
+#SERVICE 1:64:2e7:0:0:0:0:0:0:0:
 #DESCRIPTION ++Curaçao++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streammix.alsolnet.com/hyperadio/live/playlist.m3u8:Hype Visual Radio (Curaçao)
 #DESCRIPTION Hype Visual Radio (Curaçao)
-#SERVICE 1:64:2b5:0:0:0:0:0:0:0:
+#SERVICE 1:64:2e8:0:0:0:0:0:0:0:
 #DESCRIPTION ++Duitsland++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//h056.video-stream-hosting.de/easycast9-live/_definst_/mp4%3alivestream-b1/playlist.m3u8:Ballermann TV
+#DESCRIPTION Ballermann TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d46c0ebf9ef94053848fdd7b1f2f6b90.mediatailor.eu-central-1.amazonaws.com/v1/master/81bfcafb76f9c947b24574657a9ce7fe14ad75c0/live-prod/95d6544c-4164-11ec-9c7c-2cf753b8a203/0/master.m3u8?uid=%257BPSID%257D&optout=%257BTARGETOPT%257D&country=DE&vendor=samsung:Deluxe Music - Deutsche Pop
 #DESCRIPTION Deluxe Music - Deutsche Pop
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//jmp2.uk/stvp-CHAJ0500413A:Deluxe Music - Lounge
 #DESCRIPTION Deluxe Music - Lounge
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//jmp2.uk/stvp-CHAJ0500413A:Deluxe Music - Lounge (#)
+#DESCRIPTION Deluxe Music - Lounge (#)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8:Deluxe Music - Dance
 #DESCRIPTION Deluxe Music - Dance
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8:Deluxe Music - Rap
 #DESCRIPTION Deluxe Music - Rap
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//extraapp.b-cdn.net/1080p/index.m3u8:Ex Folx Extra
+#DESCRIPTION Ex Folx Extra
 #SERVICE 4097:0:1:e34:4761:ec:0:0:0:0:https%3a//jmp2.uk/stvp-DEAK0500445A:GoldStar TV
 #DESCRIPTION GoldStar TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8:Kronehit (Oostenrijk)
@@ -311,9 +401,15 @@
 #DESCRIPTION nice Mix TV (muziek - Duitsland)
 #SERVICE 4097:0:1:34:2:6:0:0:0:0:https%3a//rrr.sz.xlcdn.com/?account=nice-broadcast-media-gmbh&file=zumglueckberlinerLIVE&type=live&service=wowza&output=playlist.m3u8:nice Zum Glück Berliner TV (muziek - Duitsland)
 #DESCRIPTION nice Zum Glück Berliner TV (muziek - Duitsland)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//h056.video-stream-hosting.de/easycast10-live/_definst_/mp4%3alivestreamhd12/playlist.m3u8:Schlagerparadies TV
+#DESCRIPTION Schlagerparadies TV
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c7-rakuten-de-3245.playouts.now.amagi.tv/playlist.m3u8:Vevo Pop
+#DESCRIPTION Vevo Pop
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c15-rakuten-it-3241.playouts.now.amagi.tv/playlist.m3u8:Vevo Schlager Pop
+#DESCRIPTION Vevo Schlager Pop
 #SERVICE 4097:0:1:4cfc:81c:600:ffff0000:0:0:0:https%3a//xite-rakuten.amagi.tv/playlist.m3u8:XITE HD
 #DESCRIPTION XITE HD
-#SERVICE 1:64:2b6:0:0:0:0:0:0:0:
+#SERVICE 1:64:2e9:0:0:0:0:0:0:0:
 #DESCRIPTION ++Engeland++
 #SERVICE 4097:0:1:29:2:4:0:0:0:0:https%3a//jmp2.uk/stvp-GBBC900003B2:Now 80s
 #DESCRIPTION Now 80s
@@ -321,26 +417,36 @@
 #DESCRIPTION That's 70s
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s00s-rakutengb/playlist.m3u8:That's 90s&00s
 #DESCRIPTION That's 90s&00s
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//jmp2.uk/plu-69ef5682980899a9edf1a884.m3u8:That's Rock
+#DESCRIPTION That's Rock
 #SERVICE 4097:0:1:c7:0:0:0:0:0:0:https%3a//amg01243-xitenetworksint-hitsuk-samsunguk-mvovq.amagi.tv/playlist/amg01243-xitenetworksint-hitsuk-samsunguk/playlist.m3u8:XITE Hits UK
 #DESCRIPTION XITE Hits UK
-#SERVICE 1:64:2b7:0:0:0:0:0:0:0:
+#SERVICE 1:64:2ea:0:0:0:0:0:0:0:
 #DESCRIPTION ++Finland++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streamer.radiotaajuus.fi/memfs/47f113bf-04ea-493b-a9d4-52945fd9db31.m3u8:JRTV Järviradio
 #DESCRIPTION JRTV Järviradio
-#SERVICE 1:64:2b8:0:0:0:0:0:0:0:
+#SERVICE 1:64:2eb:0:0:0:0:0:0:0:
 #DESCRIPTION ++Frankrijk++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//livevideo.vedge.infomaniak.com/livecast/ik%3abblackafrica/manifest.m3u8:BBLACK Africa
+#DESCRIPTION BBLACK Africa
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//edge15.vedge.infomaniak.com/livecast/ik%3abblackcaribbean/playlist.m3u8:BBLACK Caribbean
+#DESCRIPTION BBLACK Caribbean
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//livevideo.vedge.infomaniak.com/livecast/ik%3abblackcaribbean/manifest.m3u8:BBLACK Caribbean (#)
+#DESCRIPTION BBLACK Caribbean (#)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dbmtv.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8:DBM
 #DESCRIPTION DBM
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//edge18.vedge.infomaniak.com/livecast/ik%3ageneration-tv/chunklist_.m3u8:Generations TV
 #DESCRIPTION Generations TV
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//live.creacast.com/littoralfm-ch1/stream/playlist.m3u8:Littoral FM
 #DESCRIPTION Littoral FM
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//stream.mcquack.net/276/index.m3u8:Mezzo Live
-#DESCRIPTION Mezzo Live
+#SERVICE 4097:0:1:f2:2c24:13e:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8:M6 Music
+#DESCRIPTION M6 Music
+#SERVICE 4097:0:1:0:0:0:c00000:0:0:0:https%3a//schoener-fernsehen.com/sf_proxy.php?u=aHR0cDovLzE5My4yNTQuMjQ1LjE2Mi9NQ00vdHJhY2tzLXYxYTEvbW9uby50cy5tM3U4:MCM Top
+#DESCRIPTION MCM Top
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8:Melody
+#DESCRIPTION Melody
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//vdo2.pro-fhi.net%3a3207/stream/play.m3u8:P2M TV
 #DESCRIPTION P2M TV
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//qwestjazz-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-qwestjazz-rakuten/CDN/master.m3u8?ads_amagi_channel_id=711&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_extra_eids=&ads_gam_correlator=&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=&ads_inv_partner_domain=rakuten.tv&ads_ip=172.71.102.95&ads_market=nl&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=qwest-tv_nl&ads_rtv_content_id=2240&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=55fcc14b-6d03-4548-839b-2b25d201b126&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_ux:Qwest TV
-#DESCRIPTION Qwest TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn-ue1-prod.tsv2.amagi.tv/linear/qwestAAAA-qwestjazz-uk-samsungtv/playlist.m3u8:Qwest TV Jazz & Beyond
 #DESCRIPTION Qwest TV Jazz & Beyond
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//lotus.stingray.com/manifest/ose-010ads-montreal/samsungtvplus/master.m3u8:Stingray Franco Country
@@ -387,13 +493,17 @@
 #DESCRIPTION Trace Urban
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg01131-tracetv-traceurban-klowdtv-utiqd.amagi.tv/playlist/amg01131-tracetv-traceurban-klowdtv/playlist.m3u8:Trace Urban (#)
 #DESCRIPTION Trace Urban (#)
-#SERVICE 1:64:2b9:0:0:0:0:0:0:0:
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c14-rakuten-fr-3244.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevohiphopandrbfr-rakutenfr/playlist.m3u8?ads_amagi_channel_id=916&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=152.228.139.33&ads_market=fr&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=16&ads_rtv_channel_name=vevo-hip-hop-r-b-fr_fr&ads_rtv_content_id=5974&ads_rtv_content_language=fr&ads_rtvid=271860&ads_streaming_id=38174fa6-487f-48fa-92a0-2468798fc1ef&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_pla:Vevo Hip-Hop & R&B
+#DESCRIPTION Vevo Hip-Hop & R&B
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8?ads_amagi_channel_id=920&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=152.228.139.33&ads_market=fr&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=16&ads_rtv_channel_name=vevo-pop-fr_fr&ads_rtv_content_id=5973&ads_rtv_content_language=fr&ads_rtvid=271860&ads_streaming_id=67e4c6f9-09b1-4296-80b6-0927d4ab9ecf&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_us:Vevo Pop
+#DESCRIPTION Vevo Pop
+#SERVICE 1:64:2ec:0:0:0:0:0:0:0:
 #DESCRIPTION ++Honduras++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//59d39900ebfb8.streamlock.net/top102/top102/playlist.m3u8:La Top 102.9
 #DESCRIPTION La Top 102.9
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//59d39900ebfb8.streamlock.net/top107/top107/playlist.m3u8:La Top 107.7
 #DESCRIPTION La Top 107.7
-#SERVICE 1:64:2ba:0:0:0:0:0:0:0:
+#SERVICE 1:64:2ed:0:0:0:0:0:0:0:
 #DESCRIPTION ++Hongarije++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8:Dance TV
 #DESCRIPTION Dance TV
@@ -401,10 +511,12 @@
 #DESCRIPTION Music Channel
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//oxygenmusic.hu%3a2443/hls/oxygenmusic.m3u8:Oxygen Music
 #DESCRIPTION Oxygen Music
-#SERVICE 1:64:2bb:0:0:0:0:0:0:0:
+#SERVICE 1:64:2ee:0:0:0:0:0:0:0:
 #DESCRIPTION ++India++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live20.bozztv.com/giatv/giatv-jattvibe/jattvibe/playlist.m3u8:Jattvibe TV
 #DESCRIPTION Jattvibe TV
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streams.tangotv.in/MUSICINDIA/ORIGIN/tracks-v1a1/mono.m3u8:Music India
+#DESCRIPTION Music India
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streamcdnb4-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S51100361/0Fb4R3k82b5Z/playlist_video.m3u8:RTL 102.5 Disco
 #DESCRIPTION RTL 102.5 Disco
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streamcdnb2-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/2lyQRIAAGgRR/playlist_video.m3u8 :RTL 102.5 Traffic
@@ -413,11 +525,11 @@
 #DESCRIPTION RTL 102.5 Social TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//cdn25.live247stream.com/steelbirdmusic/tv/playlist.m3u8:Steelbird Music (muziek - India)
 #DESCRIPTION Steelbird Music (muziek - India)
-#SERVICE 1:64:2bc:0:0:0:0:0:0:0:
+#SERVICE 1:64:2ef:0:0:0:0:0:0:0:
 #DESCRIPTION ++Iran++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//hls.navahang.live/hls/stream.m3u8:Navahang TV
 #DESCRIPTION Navahang TV
-#SERVICE 1:64:2bd:0:0:0:0:0:0:0:
+#SERVICE 1:64:2f0:0:0:0:0:0:0:0:
 #DESCRIPTION ++Italië++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streamsrv2.nets-sr.com%3a19360/4youtv/4youtv.m3u8:4 You Tv
 #DESCRIPTION 4 You Tv
@@ -425,10 +537,14 @@
 #DESCRIPTION 70-80 TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream2.xdevel.com/video0s975817-1183/stream/playlist.m3u8:FM ITALIA
 #DESCRIPTION FM ITALIA
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//5a1178b42cc03.streamlock.net/MATCHMUSIC/MATCHMUSIC/chunklist_w1724200542.m3u8:Match Music
+#DESCRIPTION Match Music
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//178.33.224.197%3a1935/ondaradioweb/ondaradioweb/playlist.m3u8:Onda Web Radio
 #DESCRIPTION Onda Web Radio
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.mariatvcdn.com/telemistrettaradio/900bfcc0f9012ea272584fd5ff5281b8.sdp/playlist.m3u8:Radio 3M InBlu
 #DESCRIPTION Radio 3M InBlu
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master-3500.m3u8:Radio 24
+#DESCRIPTION Radio 24
 #SERVICE 4097:0:1:9:969:8888:0:0:0:0:http%3a//wms.shared.streamshow.it%3a80/canale51/canale51/playlist.m3u8:Radio 51 TV
 #DESCRIPTION Radio 51 TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//58d921499d3d3.streamlock.net/RadioBelllaemonellaTV/livestream/playlist.m3u8:Radio Bella & Monella TV
@@ -457,6 +573,8 @@
 #DESCRIPTION Radio Immagine TV (Lazio)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//585b674743bbb.streamlock.net/9054/9054/playlist.m3u8:Radio Italia Cina TV (Chinees-Italiaans)
 #DESCRIPTION Radio Italia Cina TV (Chinees-Italiaans)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00745-radioitailaspa-radioitalia-rakuten-sucsc.amagi.tv/hls/amagi_hls_data_rakutenAA-radioitalia-rakuten/CDN/master.m3u8:Radio Italia Trend
+#DESCRIPTION Radio Italia Trend
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//64b16f23efbee.streamlock.net/radiojukeboxtv/radiojukeboxtv/playlist.m3u8:Radio Jukebox TV
 #DESCRIPTION Radio Jukebox TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//router.xdevel.com/video0s975360-67/stream/playlist_dvr.m3u8:Radio Libertà
@@ -475,6 +593,8 @@
 #DESCRIPTION Radio Norba TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream12.xdevel.com/video0s975885-2349/stream/playlist_dvr.m3u8:Radio Norba TV (#)
 #DESCRIPTION Radio Norba TV (#)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//primaset.servizistreaming.it/hls/streamingcanale2.m3u8:Radio NTR 264
+#DESCRIPTION Radio NTR 264
 #SERVICE 4097:0:1:41:0:0:0:0:0:0:https%3a//56b50ada2d659.streamlock.net/RN1TV/livestream/playlist.m3u8:Radio Number One TV
 #DESCRIPTION Radio Number One TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//58d921499d3d3.streamlock.net/RadioPadova/livestream/playlist.m3u8:Radio Padova TV
@@ -515,6 +635,8 @@
 #DESCRIPTION RTL 102.5 Zeta
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streamcdng14-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S82929343/cAcsSu4Wecc5/chunklist_b5256000.m3u8:RTL 102.5 + Plus
 #DESCRIPTION RTL 102.5 + Plus
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S73981353/4CHSxGkb6LG4/playlist.m3u8:RTL 102.5 Very normal christmas
+#DESCRIPTION RTL 102.5 Very normal christmas
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//host1.momentotv.live%3a29443/sexfactor/sexfactor/manifest.mpd:Sex Factor TV
 #DESCRIPTION Sex Factor TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream1.aswifi.it/stereo5/live/index.m3u8:Stereo 5 TV
@@ -529,43 +651,63 @@
 #DESCRIPTION Stingray - Smooth Jazz
 #SERVICE 4097:0:1:e:649:9999:0:0:0:0:https%3a//cdn16.streamshow.it/cloud-studio100/studio100/chunklist.m3u8:Studio 100
 #DESCRIPTION Studio 100
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c12-rakuten-it-3240.playouts.now.amagi.tv/playlist.m3u8:Vevo '90s & '00s Italy
+#DESCRIPTION Vevo '90s & '00s Italy
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c8-rakuten-it-3239.playouts.now.amagi.tv/playlist.m3u8:Vevo Pop Italy
+#DESCRIPTION Vevo Pop Italy
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//5f22d76e220e1.streamlock.net/vintageradiotv/vintageradiotv/playlist.m3u8:Vintage Radio TV
 #DESCRIPTION Vintage Radio TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live02-col.msr.cdn.mediaset.net/live/ch-ew/ew-clr.isml/index.m3u8:Virgin Radio TV
 #DESCRIPTION Virgin Radio TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//wms.shared.streamshow.it%3a1935/visualradio/visualradio/live.m3u8:Visual Radio
 #DESCRIPTION Visual Radio
-#SERVICE 1:64:2be:0:0:0:0:0:0:0:
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//64b16f23efbee.streamlock.net/zerounotvmusic/zerounotvmusic/playlist.m3u8:Zerouno TV Music
+#DESCRIPTION Zerouno TV Music
+#SERVICE 1:64:2f1:0:0:0:0:0:0:0:
 #DESCRIPTION ++Kosovo++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//ip.opoja.tv%3a1935/tvopoja/tvopoja/playlist.m3u8 :Kosovo OPOJA (muziek - Kosovo)
 #DESCRIPTION Kosovo OPOJA (muziek - Kosovo)
-#SERVICE 1:64:2bf:0:0:0:0:0:0:0:
+#SERVICE 1:64:2f2:0:0:0:0:0:0:0:
+#DESCRIPTION ++Kroatië++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.cmctv.hr%3a49998/kit/live.m3u8:HRT Klape
+#DESCRIPTION HRT Klape
+#SERVICE 1:64:2f3:0:0:0:0:0:0:0:
 #DESCRIPTION ++Letland++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streamer5.tvdom.tv/in/tvdom/tracks-v1a1/index.m3u8:1 Baltic Music (Letland)
 #DESCRIPTION 1 Baltic Music (Letland)
 #SERVICE 4097:0:1:40:2:6:0:0:0:0:http%3a//m-1.data.lt/m-1/smil%3am-1.smil/playlist.m3u8:Radio M-1 Visual Radio (muziek - Litouwen)
 #DESCRIPTION Radio M-1 Visual Radio (muziek - Litouwen)
-#SERVICE 1:64:2c0:0:0:0:0:0:0:0:
+#SERVICE 1:64:2f4:0:0:0:0:0:0:0:
 #DESCRIPTION ++Litouwen++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//m-1.data.lt/m-1/smil%3am-1.smil/playlist.m3u8:Radio M-1 (LIT)  (Web Radio)
 #DESCRIPTION Radio M-1 (LIT)  (Web Radio)
-#SERVICE 1:64:2c1:0:0:0:0:0:0:0:
+#SERVICE 1:64:2f5:0:0:0:0:0:0:0:
 #DESCRIPTION ++Noord-Macedonië++
 #SERVICE 4097:0:1:18:0:0:186:0:0:0:http%3a//eu.live.skyfolk.mk/live.m3u8:Sky Folk (muziek - Noord-Macedonië)
 #DESCRIPTION Sky Folk (muziek - Noord-Macedonië)
-#SERVICE 1:64:2c2:0:0:0:0:0:0:0:
+#SERVICE 1:64:2f6:0:0:0:0:0:0:0:
 #DESCRIPTION ++Oostenrijk++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8:Krone HIT TV 
 #DESCRIPTION Krone HIT TV 
-#SERVICE 1:64:2c3:0:0:0:0:0:0:0:
+#SERVICE 1:64:2f7:0:0:0:0:0:0:0:
+#DESCRIPTION ++Polen++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//185.227.34.179%3a8080/disco-polo-music/index.m3u8:Disco Polo Music
+#DESCRIPTION Disco Polo Music
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//schoener-fernsehen.com/sf_proxy.php?u=aHR0cDovLzE4NS4yMjcuMzQuMTc5OjgwODAvZGlzY28tcG9sby1tdXNpYy90cmFja3MtdjNhMS9tb25vLm0zdTg:Disco Polo Music (#)
+#DESCRIPTION Disco Polo Music (#)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream14.polskieradio.pl/pr4_video/video_pr4.stream/playlist.m3u8:Radio Czworka
+#DESCRIPTION Radio Czworka
+#SERVICE 1:64:2f8:0:0:0:0:0:0:0:
 #DESCRIPTION ++Portugal++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//185.227.34.179%3a8080/disco-polo-music/index.m3u8:Disco polo music
+#DESCRIPTION Disco polo music
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//tv.ticosmedia.com%3a1935/COLOSAL/COLOSAL/playlist.m3u8:Colosal TV
 #DESCRIPTION Colosal TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//w2.manasat.com/kmusic/kmusic.smil/playlist.m3u8:Kuriakos Music
 #DESCRIPTION Kuriakos Music
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8:On FM Portugal
 #DESCRIPTION On FM Portugal
-#SERVICE 1:64:2c4:0:0:0:0:0:0:0:
+#SERVICE 1:64:2f9:0:0:0:0:0:0:0:
 #DESCRIPTION ++Roemenië++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8:Magic TV
 #DESCRIPTION Magic TV
@@ -573,8 +715,10 @@
 #DESCRIPTION Realitatea Star
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live.tele7music.ro/hls/stream/index.m3u8:Tele 7 Music
 #DESCRIPTION Tele 7 Music
-#SERVICE 1:64:2c5:0:0:0:0:0:0:0:
+#SERVICE 1:64:2fa:0:0:0:0:0:0:0:
 #DESCRIPTION ++Rusland + Wit-Rusland++
+#SERVICE 4097:0:1:1:0:0:0:0:0:0:http%3a//rtmp.one.by%3a2200:1 Mus
+#DESCRIPTION 1 Mus
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//rtmp.one.by%3a1300:HD ONE Music
 #DESCRIPTION HD ONE Music
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//rtmp.one.by%3a2300:HD ONE RU Music (1080p)
@@ -583,10 +727,12 @@
 #DESCRIPTION First Music Channel (muziek - Wit-Rusland)
 #SERVICE 4097:0:1:33:2:4:0:0:0:0:http%3a//rtmp.one.by%3a1300:First Music Channel HD (muziek -  Wit-Rusland)
 #DESCRIPTION First Music Channel HD (muziek -  Wit-Rusland)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//api.alpaca.t62a.com/hls/9104/stream0.m3u8:Jamarka TV
+#DESCRIPTION Jamarka TV
 #SERVICE 4097:0:1:412:0:0:0:0:0:0:http%3a//rtmp.one.by%3a1300:One.by HD (1080p)
 #DESCRIPTION One.by HD (1080p)
-#SERVICE 4097:0:1:416:0:0:0:0:0:0:http%3a//rtmp.one.by%3a2200:One.by Россия (720p)
-#DESCRIPTION One.by Россия (720p)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//songtv.hls.iptvdc.com/web-russia/hd/playlist.m3u8:Song TV
+#DESCRIPTION Song TV
 #SERVICE 4097:0:1:39:2:6:0:0:0:0:https%3a//live-stranafm.cdnvideo.ru/stranafm/smil%3astranafm.smil/playlist.m3u8:Strana FM TV (muziek - Rusland)
 #DESCRIPTION Strana FM TV (muziek - Rusland)
 #SERVICE 4097:0:1:1:0:0:0:0:0:0:http%3a//rtmp.one.by%3a1200:Первый Музыкальный BY (Russisch)
@@ -595,22 +741,40 @@
 #DESCRIPTION Первый Музыкальный RU BY (Russisch)
 #SERVICE 4097:0:1:1:0:0:0:0:0:0:http%3a//live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8:Страна FM TV (Russisch)
 #DESCRIPTION Страна FM TV (Russisch)
-#SERVICE 1:64:2c6:0:0:0:0:0:0:0:
+#SERVICE 1:64:2fb:0:0:0:0:0:0:0:
+#DESCRIPTION ++Servië++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//schoener-fernsehen.com/sf_proxy.php?u=aHR0cDovLzEzNS4xMjUuMjM4LjIwOjgwODAvbWVtZnMvNmMwNmIzMjMtYTdkYi00NDNhLWE3NWYtYjc0NWRhNmNhMzA4X291dHB1dF8wLm0zdTg_c2Vzc2lvbj1GcVFBNzRyOEc4S3NjQXJLSnYyZ0tT:Duga Plus 
+#DESCRIPTION Duga Plus 
+#SERVICE 1:64:2fc:0:0:0:0:0:0:0:
 #DESCRIPTION ++Slovenië++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//folxsloapp.b-cdn.net/1080p/index.m3u8:Folx Slovenija
 #DESCRIPTION Folx Slovenija
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//radio.serv.si/VeseljakGolicaTV/tracks-v1a1/mono.m3u8:TV Veseljak Golica
 #DESCRIPTION TV Veseljak Golica
-#SERVICE 1:64:2c7:0:0:0:0:0:0:0:
+#SERVICE 1:64:2fd:0:0:0:0:0:0:0:
 #DESCRIPTION ++Slowakije++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//lb.streaming.sk/senzi/stream/chunklist_w186513238.m3u8:Senzi TV
 #DESCRIPTION Senzi TV
-#SERVICE 1:64:2c8:0:0:0:0:0:0:0:
+#SERVICE 1:64:2fe:0:0:0:0:0:0:0:
 #DESCRIPTION ++Spanje++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//janus.xpbroadcasting.com%3a8443/hls/popworld.m3u8:PopWorld TV
+#DESCRIPTION PopWorld TV
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-21u4g5cjglv02/sm.m3u8:Sol Música
+#DESCRIPTION Sol Música
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cloud.tvomix.com/TVOMIX/index.m3u8:TVMIX
 #DESCRIPTION TVMIX
-#SERVICE 1:64:2c9:0:0:0:0:0:0:0:
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8:Vevo Latino
+#DESCRIPTION Vevo Latino
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c10-rakuten-es-3242.playouts.now.amagi.tv/playlist.m3u8:Vevo Pop Spain
+#DESCRIPTION Vevo Pop Spain
+#SERVICE 1:64:2ff:0:0:0:0:0:0:0:
 #DESCRIPTION ++Tsjechië++
+#SERVICE 4097:0:1:0:0:0:eb0000:0:0:0:http%3a//88.212.15.50/live/mb_dance/index.m3u8:Music Box Dance
+#DESCRIPTION Music Box Dance
+#SERVICE 4097:0:1:0:0:0:eb0000:0:0:0:http%3a//88.212.15.50/live/mb_hits/index.m3u8:Music Box Hits
+#DESCRIPTION Music Box Hits
+#SERVICE 4097:0:1:0:0:0:eb0000:0:0:0:http%3a//88.212.15.50/live/mb_sexy/index.m3u8:Music Box Sexy
+#DESCRIPTION Music Box Sexy
 #SERVICE 4097:0:1:1451:c98:3:eb0000:0:0:0:https%3a//ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko.stream.1.smil/master.m3u8:Ocko TV
 #DESCRIPTION Ocko TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dash2.antik.sk/live/test_ocko_black/playlist.m3u8:Ocko Black
@@ -627,7 +791,13 @@
 #DESCRIPTION Ocko Star
 #SERVICE 4097:0:1:456:0:0:0:0:0:0:http%3a//stream.mediawork.cz/retrotv/smil%3aretrotv2.smil/playlist.m3u8:Retro Music Television
 #DESCRIPTION Retro Music Television
-#SERVICE 1:64:2ca:0:0:0:0:0:0:0:
+#SERVICE 4097:0:1:456:0:0:0:0:0:0:https%3a//stream-13.mazana.tv/slagroriginal.m3u8s:Šlágr 1
+#DESCRIPTION Šlágr 1
+#SERVICE 4097:0:1:456:0:0:0:0:0:0:https%3a//stream-23.mazana.tv/slagrmuzika.m3u8s:Šlágr 2
+#DESCRIPTION Šlágr 2
+#SERVICE 4097:0:1:456:0:0:0:0:0:0:https%3a//stream-17.mazana.tv/slagrpremium.m3u8s:Šlágr Premium
+#DESCRIPTION Šlágr Premium
+#SERVICE 1:64:300:0:0:0:0:0:0:0:
 #DESCRIPTION ++Turkije++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//media.finest.tv/hls/live.m3u8:Finest TV
 #DESCRIPTION Finest TV
@@ -655,18 +825,20 @@
 #DESCRIPTION Power Türk Taptaze
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//tv-trtmuzik.medya.trt.com.tr/master.m3u8:TRT Müzik
 #DESCRIPTION TRT Müzik
-#SERVICE 1:64:2cb:0:0:0:0:0:0:0:
+#SERVICE 1:64:301:0:0:0:0:0:0:0:
 #DESCRIPTION ++USA++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//30a-tv.com/feeds/mwaretv/30atvmusic.m3u8:30ATV Music Video Channel  
 #DESCRIPTION 30ATV Music Video Channel  
-#SERVICE 1:64:2cc:0:0:0:0:0:0:0:
+#SERVICE 1:64:302:0:0:0:0:0:0:0:
 #DESCRIPTION ++Venezuela++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streamlov.alsolnet.com/lapuracrema/live/playlist.m3u8:LaPuraCrema Television
 #DESCRIPTION LaPuraCrema Television
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdnbarinas.tvzamora.com/showven/index.m3u8:ShowVen TV
 #DESCRIPTION ShowVen TV
-#SERVICE 1:64:2cd:0:0:0:0:0:0:0:
+#SERVICE 1:64:303:0:0:0:0:0:0:0:
 #DESCRIPTION ++Zwitserland++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tv.musig24.tv/hls/0/stream.m3u8:Musig24
+#DESCRIPTION Musig24
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//585b674743bbb.streamlock.net/9030/9030/playlist.m3u8:Radio DISCOunt
 #DESCRIPTION Radio DISCOunt
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8:TVM 3

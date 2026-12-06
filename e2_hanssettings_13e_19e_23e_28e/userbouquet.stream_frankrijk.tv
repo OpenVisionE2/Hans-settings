@@ -1,11 +1,15 @@
 #NAME Stream Frankrijk (FR)
-#SERVICE 1:64:5e3:0:0:0:0:0:0:0:
+#SERVICE 1:64:65d:0:0:0:0:0:0:0:
 #DESCRIPTION ++hoofdzenders++
-#SERVICE 4097:0:1:2460:440:1:0:0:0:0:http%3a//151.80.18.177%3a86/TF1_HD/index.m3u8:TF 1
+#SERVICE 4097:0:1:2460:440:1:cccc0000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8:TF 1
 #DESCRIPTION TF 1
-#SERVICE 4097:0:1:245d:440:1:c00000:0:0:0:http%3a//151.80.18.177%3a86/France_3_HD/index.m3u8:France 3
+#SERVICE 4097:0:1:516:2e7c:13f:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8:France 2
+#DESCRIPTION France 2
+#SERVICE 4097:0:1:517:2e7c:13f:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8:France 3
 #DESCRIPTION France 3
-#SERVICE 4097:0:1:2330:442:1:0:0:0:0:http%3a//151.80.18.177%3a86/France_5_HD/index.m3u8:France 5
+#SERVICE 4097:0:1:522:2e7c:13f:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8:France 4
+#DESCRIPTION France 4
+#SERVICE 4097:0:1:519:2e7c:13f:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8:France 5
 #DESCRIPTION France 5
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_5000.m3u8:France 24 Arabic
 #DESCRIPTION France 24 Arabic
@@ -21,26 +25,50 @@
 #DESCRIPTION France 24 FAST English
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dash4.antik.sk/live/test_france24_france/playlist.m3u8:France 24 French (#)
 #DESCRIPTION France 24 French (#)
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//5421175365ea3.streamlock.net/live/smil%3aswitch.smil/playlist.m3u8:Francophonie24
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//flux01.tvfrancophonie.org/loop/3/index.m3u8:Francophonie24
 #DESCRIPTION Francophonie24
+#SERVICE 4097:0:1:428f:446:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8:6ter
+#DESCRIPTION 6ter
+#SERVICE 4097:0:1:2457:440:1:c00000:0:0:0:https%3a//n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8:M6
+#DESCRIPTION M6
+#SERVICE 4097:0:1:22de:434:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/novo_19/live.livx/playlist.m3u8:Novo 19
+#DESCRIPTION Novo 19
+#SERVICE 4097:0:1:232c:442:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8:Paris Première
+#DESCRIPTION Paris Première
+#SERVICE 4097:0:1:2f6d:454:1:c00000:0:0:0:https%3a//n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cherie_25/live.livx/playlist.m3u8:RMC Life
+#DESCRIPTION RMC Life
+#SERVICE 4097:0:1:2075:432:1:c00000:0:0:0:https%3a//d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8:RMC Story
+#DESCRIPTION RMC Story
+#SERVICE 4097:0:1:428b:446:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl_9/live.livx/playlist.m3u8:RTL9
+#DESCRIPTION RTL9
+#SERVICE 4097:0:1:271a:44c:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8:Téva
+#DESCRIPTION Téva
+#SERVICE 4097:0:1:2014:430:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8:TFX
+#DESCRIPTION TFX
+#SERVICE 4097:0:1:2015:430:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8:TMC
+#DESCRIPTION TMC
+#SERVICE 4097:0:1:2458:440:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8:W9
+#DESCRIPTION W9
+#SERVICE 1:64:65e:0:0:0:0:0:0:0:
+#DESCRIPTION ++overige hoofdzenders++
 #SERVICE 4097:0:1:5ac:170c:13f:c00000:0:0:0:http%3a//151.80.18.177%3a86/AB1/index.m3u8:AB 1
 #DESCRIPTION AB 1
-#SERVICE 4097:0:1:2457:440:1:0:0:0:0:http%3a//151.80.18.177%3a86/M6_HD/index.m3u8:M6
-#DESCRIPTION M6
-#SERVICE 1:64:5e4:0:0:0:0:0:0:0:
-#DESCRIPTION ++overige hoofdzenders++
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/canalplus/cstar-dm.m3u8:C Star
-#DESCRIPTION C Star
+#SERVICE 4097:0:1:2335:442:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8:CStar
+#DESCRIPTION CStar
+#SERVICE 4097:0:1:2335:442:1:c00000:0:0:0:https%3a//raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/canalplus/cstar-dm.m3u8:CStar (#)
+#DESCRIPTION CStar (#)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/t18/t18-dm.m3u8:T18
 #DESCRIPTION T18
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d17g2p9a7he1mu.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-b4dzadk8a25ad/tv5ch.m3u8:TV5Monde+ Chefs
 #DESCRIPTION TV5Monde+ Chefs
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d1qvkge2x4ev90.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8q6p9i1t9dw2k/tvfvo.m3u8:TV5Monde+ Voyage
 #DESCRIPTION TV5Monde+ Voyage
-#SERVICE 1:64:5e5:0:0:0:0:0:0:0:
+#SERVICE 1:64:65f:0:0:0:0:0:0:0:
 #DESCRIPTION ++regionaal++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//edge13.vedge.infomaniak.com/livecast/ik%3aadhtv/manifest.m3u8:Alpe d
 #DESCRIPTION Alpe d
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live-cdn-bfmtvals-euw1.bfmtv.bct.nextradiotv.com/m5/media.m3u8:BFM Alsace
+#DESCRIPTION BFM Alsace
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream2.mandarine.media/brionnaistv/brionnaistv/playlist.m3u8:Brionnais TV
 #DESCRIPTION Brionnais TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//vdo2.pro-fhi.net%3a3628/live/uppodsfqlive.m3u8:Cannes Lerins TV
@@ -67,8 +95,16 @@
 #DESCRIPTION Vosges TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live.azenagroup.com/zenith/index.ll.m3u8:zenith
 #DESCRIPTION zenith
-#SERVICE 1:64:5e6:0:0:0:0:0:0:0:
+#SERVICE 1:64:660:0:0:0:0:0:0:0:
+#DESCRIPTION ++Martinique++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//edge20.vedge.infomaniak.com/livecast/ik%3afusiontv/manifest.m3u8:Fushion TV
+#DESCRIPTION Fushion TV
+#SERVICE 1:64:661:0:0:0:0:0:0:0:
 #DESCRIPTION ++films en series++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8:Action
+#DESCRIPTION Action
+#SERVICE 4097:0:1:5b1:170c:13f:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playlist.m3u8:Crime District
+#DESCRIPTION Crime District
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=679f4ca612ad02f884066115&AV_CONTENT_LANGUAGE=fr&AV_CONTENT_GENRE=female drama&AV_CONTENT_CAT=IAB1-3&AV_CONTENT_RATING=PG-13&AV_CLIENT_SECTION=zylo_emotionl&content_channel_name=emotionl&content_livestrea:Emotion'L
 #DESCRIPTION Emotion'L
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=67d17c86009f4e10dd041ee9&AV_CONTENT_LANGUAGE=fr&AV_CONTENT_GENRE=True Crime&AV_CONTENT_CAT=IAB1-8&AV_CONTENT_RATING=PG-13&AV_CLIENT_SECTION=zylo_intocrime&content_channel_name=intocrime&content_livestrea:Into Crime
@@ -77,12 +113,20 @@
 #DESCRIPTION Le meilleur de la TV réalité
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=686d28d30a4b80a73a00bc44&AV_CONTENT_LANGUAGE=fr&AV_CONTENT_GENRE=entertainment&AV_CONTENT_CAT=IAB1-6&AV_CONTENT_RATING=TV-G&AV_CLIENT_SECTION=satisfaction_les_anges&content_channel_name=les_anges&content_l:Les Anges
 #DESCRIPTION Les Anges
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//41.205.93.154/SYFY/index.m3u8:SciFi
+#SERVICE 4097:0:1:22c5:434:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8:MTV
+#DESCRIPTION MTV
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//192.99.186.30/stream/250/index.m3u8:SciFi
 #DESCRIPTION SciFi
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=67d18c7a44cf05164e09235a&AV_CONTENT_LANGUAGE=fr&AV_CONTENT_GENRE=Horror & Thriller&AV_CONTENT_CAT=IAB1-13&AV_CONTENT_RATING=R&AV_CLIENT_SECTION=zylo_screamin&content_channel_name=screamin&content_liv:Scream'IN+
 #DESCRIPTION Scream'IN+
+#SERVICE 4097:0:1:258c:448:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8:Serie Club
+#DESCRIPTION Serie Club
+#SERVICE 4097:0:1:4291:446:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8:TF1 Séries Films
+#DESCRIPTION TF1 Séries Films
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_CONTENT_RATING=R&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=67cedb1f8bd648f5360cafd9&AV_CONTENT_LANGUAGE=fr&AV_CONTENT_GENERE=Entertainment&AV_CONTENT_CAT=IAB1&AV_CONTENT_RATING=TV-G&AV_CLIENT_SECTION=trailers_lovetv&content_channel_name=Trailer:Trailers-FR
 #DESCRIPTION Trailers-FR
+#SERVICE 4097:0:1:5b0:170c:13f:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/tv_breizh/live.livx/playlist.m3u8:TV Breizh
+#DESCRIPTION TV Breizh
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=6853a56a2977c952d505cbaf&AV_CONTENT_LANGUAGE=fr&AV_CONTENT_GENRE=Entertainment&AV_CONTENT_CAT=IAB1&AV_CONTENT_RATING=TV-G&AV_CLIENT_SECTION=ITV_Studios_Global_Un_Village_Français&content_channel_name=:Un Village Français
 #DESCRIPTION Un Village Français
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//99.27.51.147/CineClassic/index.m3u8:Unknown
@@ -97,15 +141,29 @@
 #DESCRIPTION Zylo Fréquence Novelas
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8:Zylo screamIN
 #DESCRIPTION Zylo screamIN
-#SERVICE 1:64:5e7:0:0:0:0:0:0:0:
+#SERVICE 1:64:662:0:0:0:0:0:0:0:
+#DESCRIPTION ++humor++
+#SERVICE 4097:0:1:22d4:434:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8:Comedy Central
+#DESCRIPTION Comedy Central
+#SERVICE 1:64:663:0:0:0:0:0:0:0:
 #DESCRIPTION ++muziek++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//livevideo.vedge.infomaniak.com/livecast/ik%3abblackafrica/manifest.m3u8:BBLACK Africa
+#DESCRIPTION BBLACK Africa
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//edge15.vedge.infomaniak.com/livecast/ik%3abblackcaribbean/playlist.m3u8:BBLACK Caribbean
+#DESCRIPTION BBLACK Caribbean
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//livevideo.vedge.infomaniak.com/livecast/ik%3abblackcaribbean/manifest.m3u8:BBLACK Caribbean (#)
+#DESCRIPTION BBLACK Caribbean (#)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dbmtv.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8:DBM
 #DESCRIPTION DBM
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//edge18.vedge.infomaniak.com/livecast/ik%3ageneration-tv/chunklist_.m3u8:Generations TV
 #DESCRIPTION Generations TV
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//live.creacast.com/littoralfm-ch1/stream/playlist.m3u8:Littoral FM
-#DESCRIPTION Littoral FM
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//stream.mcquack.net/276/index.m3u8:Mezzo Live
+#SERVICE 4097:0:1:f2:2c24:13e:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8:M6 Music
+#DESCRIPTION M6 Music
+#SERVICE 4097:0:1:0:0:0:c00000:0:0:0:https%3a//schoener-fernsehen.com/sf_proxy.php?u=aHR0cDovLzE5My4yNTQuMjQ1LjE2Mi9NQ00vdHJhY2tzLXYxYTEvbW9uby50cy5tM3U4:MCM Top
+#DESCRIPTION MCM Top
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8:Melody
+#DESCRIPTION Melody
+#SERVICE 4097:0:1:2718:44c:1:c00000:0:0:0:http%3a//stream.mcquack.net/276/index.m3u8:Mezzo Live
 #DESCRIPTION Mezzo Live
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//vdo2.pro-fhi.net%3a3207/stream/play.m3u8:P2M TV
 #DESCRIPTION P2M TV
@@ -155,23 +213,55 @@
 #DESCRIPTION Trace Urban
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg01131-tracetv-traceurban-klowdtv-utiqd.amagi.tv/playlist/amg01131-tracetv-traceurban-klowdtv/playlist.m3u8:Trace Urban (#)
 #DESCRIPTION Trace Urban (#)
-#SERVICE 1:64:5e8:0:0:0:0:0:0:0:
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tinyurl.com/2juedytp:Vevo Hip-Hop et RnB
+#DESCRIPTION Vevo Hip-Hop et RnB
+#SERVICE 1:64:664:0:0:0:0:0:0:0:
 #DESCRIPTION ++sport++
+#SERVICE 4097:0:1:427c:446:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8:Automoto La Chaine
+#DESCRIPTION Automoto La Chaine
+#SERVICE 4097:0:1:428c:446:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8:Chasse et pêche
+#DESCRIPTION Chasse et pêche
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=68c11f123c6f519c2a076477&AV_CONTENT_LANGUAGE=fr&AV_CONTENT_GENRE=entertainment&AV_CONTENT_CAT=IAB1&AV_CONTENT_RATING=G&AV_CLIENT_SECTION=FAST_Media_GmbH_Drive TV&content_channel_name=Drive TV&content_l:drivetv
 #DESCRIPTION drivetv
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8:Equidia
 #DESCRIPTION Equidia
+#SERVICE 4097:0:1:2076:432:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/l_equipe/live.livx/playlist.m3u8:L´Equipe
+#DESCRIPTION L´Equipe
+#SERVICE 4097:0:1:2bd:2bc:13e:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8:Eurosport 1
+#DESCRIPTION Eurosport 1
+#SERVICE 4097:0:1:2be:2bc:13e:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8:Eurosport 2
+#DESCRIPTION Eurosport 2
+#SERVICE 4097:0:1:0:0:0:c00000:0:0:0:http%3a//tv.streambox.fr/live/testlivestream/testlivestream/49.m3u8:Golf+
+#DESCRIPTION Golf+
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//fighthls.persiana.live/hls/stream.m3u8:Persiana Fight
 #DESCRIPTION Persiana Fight
-#SERVICE 1:64:5e9:0:0:0:0:0:0:0:
+#SERVICE 1:64:665:0:0:0:0:0:0:0:
 #DESCRIPTION ++documentaires++
+#SERVICE 4097:0:1:427e:446:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8:Animaux
+#DESCRIPTION Animaux
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//192.99.186.30/stream/68/index.m3u8:Discovery
+#DESCRIPTION Discovery
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=68c11f5476c3dd9a0e07e8e5&AV_CONTENT_LANGUAGE=fr&AV_CONTENT_GENRE=entertainment&AV_CONTENT_CAT=IAB1&AV_CONTENT_RATING=G&AV_CLIENT_SECTION=FAST_Media_GmbH_Enquetes De Choc&content_channel_name=Enquetes:Enquêtes de choc
 #DESCRIPTION Enquêtes de choc
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//192.99.186.30/stream/81/index.m3u8:Investigation discovery 
+#DESCRIPTION Investigation discovery 
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//jmp2.uk/stvp-FRBD300000170:INA Ardivision
+#DESCRIPTION INA Ardivision
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_CONTENT_RATING=R&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=67cee0498ec484ac8206ffc5&AV_CONTENT_LANGUAGE=fr&AV_CONTENT_GENERE=Entertainment&AV_CONTENT_CAT=IAB1&AV_CONTENT_RATING=TV-G&AV_CLIENT_SECTION=lovecrimeandhistory_lovetv&content_channel_n:love crime&History France
 #DESCRIPTION love crime&History France
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_CONTENT_RATING=R&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=67cedd8470e1f285a70c7d98&AV_CONTENT_LANGUAGE=fr&AV_CONTENT_GENERE=Entertainment&AV_CONTENT_CAT=IAB1&AV_CONTENT_RATING=TV-G&AV_CLIENT_SECTION=lovetheplanet_lovetv&content_channel_name=Lo:Love the planet-FR
 #DESCRIPTION Love the planet-FR
-#SERVICE 1:64:5ea:0:0:0:0:0:0:0:
+#SERVICE 4097:0:1:2011:430:1:c00000:0:0:0:https%3a//n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rmc_decouverte/live.livx/playlist.m3u8:RMC Découverte
+#DESCRIPTION RMC Découverte
+#SERVICE 4097:0:1:d1:4ee8:55f:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8:Science et Vie
+#DESCRIPTION Science et Vie
+#SERVICE 4097:0:1:5b3:170c:13f:cccc0000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playlist.m3u8:Toute l'histoire 
+#DESCRIPTION Toute l'histoire 
+#SERVICE 4097:0:1:4282:446:1:cccc0000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u8:Toute l'histoire (#)
+#DESCRIPTION Toute l'histoire (#)
+#SERVICE 4097:0:1:58c:170c:13f:cccc0000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8:Ushuaia TV
+#DESCRIPTION Ushuaia TV
+#SERVICE 1:64:666:0:0:0:0:0:0:0:
 #DESCRIPTION ++nieuws++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live-20minutestv.digiteka.com/1961167769/index.m3u8:20 Minutes TV Ile-de-France
 #DESCRIPTION 20 Minutes TV Ile-de-France
@@ -193,6 +283,10 @@
 #DESCRIPTION Europe 1 TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=67f522bde68e3bcdc008c089&AV_CONTENT_LANGUAGE=en&AV_CONTENT_GENRE=news&AV_CONTENT_CAT=IAB12&AV_CONTENT_RATING=PG-13&AV_CLIENT_SECTION=france24&content_channel_name=france24&content_livestream=1&ads.vidaa_ad:France 24
 #DESCRIPTION France 24
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.m3u8:franceinfo%3a
+#DESCRIPTION franceinfo:
+#SERVICE 4097:0:1:2331:442:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8:LCI
+#DESCRIPTION LCI
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//static.lefigaro.fr/secom/tnt.m3u8:Le Figaro TV
 #DESCRIPTION Le Figaro TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//figarotv-live.freecaster.com/live/freecaster/figarotv.m3u8:Le Figaro
@@ -203,10 +297,12 @@
 #DESCRIPTION TV5 Monde Info
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d161b1o6wfc5a3.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3u7sgewc3l8ri/tvfm.m3u8:TV5Monde Info
 #DESCRIPTION TV5Monde Info
-#SERVICE 1:64:5eb:0:0:0:0:0:0:0:
+#SERVICE 1:64:667:0:0:0:0:0:0:0:
 #DESCRIPTION ++jeugd++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=68c11dd1a1a545d3f609d386&AV_CONTENT_LANGUAGE=fr&AV_CONTENT_GENRE=entertainment&AV_CONTENT_CAT=IAB1&AV_CONTENT_RATING=G&AV_CLIENT_SECTION=FAST_Media_GmbH_Beyblade&content_channel_name=Beyblade France&c:Beyblade
 #DESCRIPTION Beyblade
+#SERVICE 4097:0:1:58a:170c:13f:c00000:0:0:0:http%3a//99.27.51.147%3a8080/Gulli/index.m3u8:Gulli
+#DESCRIPTION Gulli
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//151.80.18.177%3a86/Nickelodeon_FR/index.m3u8:Nickelodeon
 #DESCRIPTION Nickelodeon
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//151.80.18.177%3a86/Nickelodeon_Junior/index.m3u8:Nickelodeon Junior
@@ -215,7 +311,7 @@
 #DESCRIPTION TiJi
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=68c1214d2d7f220db6066726&AV_CONTENT_LANGUAGE=fr&AV_CONTENT_GENRE=entertainment&AV_CONTENT_CAT=IAB1&AV_CONTENT_RATING=G&AV_CLIENT_SECTION=FAST_Media_GmbH_Yu-Gi-Oh&content_channel_name=Yu-Gi-Oh! Franc:YuGiOh
 #DESCRIPTION YuGiOh
-#SERVICE 1:64:5ec:0:0:0:0:0:0:0:
+#SERVICE 1:64:668:0:0:0:0:0:0:0:
 #DESCRIPTION ++lifestyle & trends++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn-ue1-prod.tsv2.amagi.tv/linear/amg01546-ftv-fashiontv-xiaomi/playlist.m3u8:Fashion TV Europe
 #DESCRIPTION Fashion TV Europe
@@ -227,7 +323,7 @@
 #DESCRIPTION Handicap TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8:TV5MONDE Chefs
 #DESCRIPTION TV5MONDE Chefs
-#SERVICE 1:64:5ed:0:0:0:0:0:0:0:
+#SERVICE 1:64:669:0:0:0:0:0:0:0:
 #DESCRIPTION ++quiz++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//rakutenaa-fastmedia-motuslachaine-rakuten-547u3.amagi.tv/playlist/rakutenAA-fastmedia-motuslachaine-rakuten/playlist.m3u8:Motus La Chaine
 #DESCRIPTION Motus La Chaine
@@ -235,13 +331,15 @@
 #DESCRIPTION Qui Veut Gagner des Millions
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=68c120e0bca283c9440fe4b5&AV_CONTENT_LANGUAGE=fr&AV_CONTENT_GENRE=entertainment&AV_CONTENT_CAT=IAB1&AV_CONTENT_RATING=G&AV_CLIENT_SECTION=FAST_Media_GmbH_Y'a Que la veritè qui compte&conten:Y a que la verite qui compte la chaine
 #DESCRIPTION Y a que la verite qui compte la chaine
-#SERVICE 1:64:5ee:0:0:0:0:0:0:0:
+#SERVICE 1:64:66a:0:0:0:0:0:0:0:
 #DESCRIPTION ++religie++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn.katapy.io/cache/stream/katapytv/dieu/playlist.m3u8:Dieu TV
 #DESCRIPTION Dieu TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//evandis.streamakaci.tv/str_evandis_evandis/str_evandis_multi/playlist.m3u8:Evandis Gospel TV
 #DESCRIPTION Evandis Gospel TV
-#SERVICE 1:64:5ef:0:0:0:0:0:0:0:
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tinyurl.com/yc6cphc9:JDS TV (le jour du seigneur)
+#DESCRIPTION JDS TV (le jour du seigneur)
+#SERVICE 1:64:66b:0:0:0:0:0:0:0:
 #DESCRIPTION ++overige++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=686d29b981f71c8da10b4b2a&AV_CONTENT_LANGUAGE=fr&AV_CONTENT_GENRE=entertainment&AV_CONTENT_CAT=IAB1-6&AV_CONTENT_RATING=TV-G&AV_CLIENT_SECTION=satisfaction_familles_en_scene&content_channel_name=familles_en:Familles En Scene
 #DESCRIPTION Familles En Scene

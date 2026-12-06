@@ -1,15 +1,15 @@
 #NAME Stream Italië (IT)
-#SERVICE 1:64:608:0:0:0:0:0:0:0:
+#SERVICE 1:64:69c:0:0:0:0:0:0:0:
 #DESCRIPTION ++nationaal++
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dash2.antik.sk/live/test_rai_uno_tizen/playlist.m3u8:RAI 1
+#SERVICE 4097:0:1:d49:1450:13e:cccc0000:0:0:0:https%3a//dash2.antik.sk/live/test_rai_uno_tizen/playlist.m3u8:RAI 1
 #DESCRIPTION RAI 1
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d3k8wzt41aflvx.cloudfront.net/RAI1/Live.m3u8:RAI 1 (#)
+#SERVICE 4097:0:1:d49:1450:13e:cccc0000:0:0:0:https%3a//d3k8wzt41aflvx.cloudfront.net/RAI1/Live.m3u8:RAI 1 (#)
 #DESCRIPTION RAI 1 (#)
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d3k8wzt41aflvx.cloudfront.net/RAI2/Live.m3u8:RAI 2
+#SERVICE 4097:0:1:d4a:1450:13e:cccc0000:0:0:0:https%3a//d3k8wzt41aflvx.cloudfront.net/RAI2/Live.m3u8:RAI 2
 #DESCRIPTION RAI 2
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dash2.antik.sk/live/test_rai_tre_tizen/playlist.m3u8:RAI 3
+#SERVICE 4097:0:1:d4b:1450:13e:cccc0000:0:0:0:https%3a//dash2.antik.sk/live/test_rai_tre_tizen/playlist.m3u8:RAI 3
 #DESCRIPTION RAI 3
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d3k8wzt41aflvx.cloudfront.net/RAI3/Live.m3u8:RAI 3 (#)
+#SERVICE 4097:0:1:0:0:0:cccc0000:0:0:0:https%3a//d3k8wzt41aflvx.cloudfront.net/RAI3/Live.m3u8:RAI 3 (#)
 #DESCRIPTION RAI 3 (#)
 #SERVICE 4097:0:1:d4b:1450:13e:820000:0:0:0:http%3a//wzstreaming.rai.it/TVlive/smil%3aliveStream.smil/chunklist_w558549246_b1428000_slita.m3u8:Rai 3 Südtirol
 #DESCRIPTION Rai 3 Südtirol
@@ -21,11 +21,15 @@
 #DESCRIPTION Rai Italia Nord America
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d3k8wzt41aflvx.cloudfront.net/RAISA/Live.m3u8:Rai Italia Sud America
 #DESCRIPTION Rai Italia Sud America
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ovp-live.akamaized.net/ac115_live/canale1.smil/playlist.m3u8:Canale Italia
+#SERVICE 4097:0:1:7a:4b0:110:cccc0000:0:0:0:https%3a//n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8:Canale 5
+#DESCRIPTION Canale 5
+#SERVICE 4097:0:1:57:8800:217c:cccc0000:0:0:0:http%3a//wms.shared.streamshow.it%3a80/canale7/canale7/playlist.m3u8:Canale 7
+#DESCRIPTION Canale 7
+#SERVICE 4097:0:1:1364:33f4:13e:cccc0000:0:0:0:https%3a//ovp-live.akamaized.net/ac115_live/canale1.smil/playlist.m3u8:Canale Italia
 #DESCRIPTION Canale Italia
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//video-ar.radioradicale.it/diretta/camera2/playlist.m3u8:Camera dei Deputati (via RR
 #DESCRIPTION Camera dei Deputati (via RR
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8:DMAX
+#SERVICE 4097:0:1:3b62:12c:13e:cccc0000:0:0:0:https%3a//streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8:DMAX
 #DESCRIPTION DMAX
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//5f22d76e220e1.streamlock.net/eurotv/eurotv/playlist.m3u8:Euro TV
 #DESCRIPTION Euro TV
@@ -33,21 +37,25 @@
 #DESCRIPTION Fascino TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//nrvideo1.newradio.it%3a1936/awrgaebshj/awrgaebshj/playlist.m3u8:Globo TV
 #DESCRIPTION Globo TV
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//59d7d6f47d7fc.streamlock.net/italia2/italia2/playlist.m3u8:Italia 2
+#SERVICE 4097:0:1:79:4b0:110:cccc0000:0:0:0:https%3a//n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u8:Italia 1
+#DESCRIPTION Italia 1
+#SERVICE 4097:0:1:1366:33f4:13e:cccc0000:0:0:0:https%3a//59d7d6f47d7fc.streamlock.net/italia2/italia2/playlist.m3u8:Italia 2
 #DESCRIPTION Italia 2
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//wms.shared.streamshow.it/italia2/mp4%3aitalia2/playlist.m3u8:Italia 2 News
 #DESCRIPTION Italia 2 News
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//5f11919dca3bd.streamlock.net/italia7/italia7/playlist.m3u8:Italia 7
 #DESCRIPTION Italia 7
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d1chghleocc9sm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-evfku205gqrtf/Live.m3u8:La7
+#SERVICE 4097:0:1:4f:1770:be:cccc0000:0:0:0:https%3a//d1chghleocc9sm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-evfku205gqrtf/Live.m3u8:La7
 #DESCRIPTION La7
+#SERVICE 4097:0:1:1390:2710:13e:cccc0000:0:0:0:https%3a//d3k8wzt41aflvx.cloudfront.net/MediasetEU/Live.m3u8:Mediaset Italia
+#DESCRIPTION Mediaset Italia
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d3k8wzt41aflvx.cloudfront.net/MediasetUSA/Live.m3u8:Mediaset Italia America
 #DESCRIPTION Mediaset Italia America
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d3k8wzt41aflvx.cloudfront.net/Mediaset_AU/Live.m3u8:Mediaset Italia Australia e Asia
 #DESCRIPTION Mediaset Italia Australia e Asia
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d3k8wzt41aflvx.cloudfront.net/MediasetEU/Live.m3u8:Mediaset Italia Europa e Africa
 #DESCRIPTION Mediaset Italia Europa e Africa
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8:NOVE
+#SERVICE 4097:0:1:10e3:3e8:13e:cccc0000:0:0:0:https%3a//streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8:NOVE
 #DESCRIPTION NOVE
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream4.xdevel.com/video0s975955-782/stream/playlist.m3u8:NTN
 #DESCRIPTION NTN
@@ -55,17 +63,23 @@
 #DESCRIPTION Nuova TV Nazionale
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8:Real Time
 #DESCRIPTION Real Time
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.ets-sistemi.it%3a2020/hls/rete7-live/rete7-live.m3u8:Rete 7
+#SERVICE 4097:0:1:7b:4b0:110:cccc0000:0:0:0:https%3a//n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rete_4/live.livx/playlist.m3u8:Rete 4
+#DESCRIPTION Rete 4
+#SERVICE 4097:0:1:0:0:0:cccc0000:0:0:0:https%3a//stream.ets-sistemi.it%3a2020/hls/rete7-live/rete7-live.m3u8:Rete 7
 #DESCRIPTION Rete 7
+#SERVICE 4097:0:1:207:3070:13e:820000:0:0:0:https%3a//video-ar.radioradicale.it/diretta/camera2/playlist.m3u8:Camera dei Deputati
+#DESCRIPTION Camera dei Deputati
 #SERVICE 4097:0:1:d50:1450:13e:820000:0:0:0:https%3a//senato-live.morescreens.com/SENATO_1_001/playlist.m3u8:Senato TV 
 #DESCRIPTION Senato TV 
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//5f22d76e220e1.streamlock.net/supersixnew/supersixnew/manifest.mpd:SuperSix
 #DESCRIPTION SuperSix
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//57068da1deb21.streamlock.net/teletv8/teletv8/playlist.m3u8:Tele8
 #DESCRIPTION Tele8
+#SERVICE 4097:0:1:101:2c24:13e:cccc0000:0:0:0:http%3a//102.129.186.182%3a81/tv8/index.m3u8:TV8
+#DESCRIPTION TV8
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//5db313b643fd8.streamlock.net/WLTV/WLTV/playlist.m3u8:WLTV
 #DESCRIPTION WLTV
-#SERVICE 1:64:609:0:0:0:0:0:0:0:
+#SERVICE 1:64:69d:0:0:0:0:0:0:0:
 #DESCRIPTION ++films + series++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//8f92dff9c2ef4f9fa309ee99b74cd61e.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Vidaa-it_80Anni2aGuerraMondiale/playlist.m3u8?ads.wurl_channel=1993&ads.wurl_name=80Anni2aGuerraMondiale&ads.coppa=0&ads.ifa=&ads.dnt=&ads.us_privacy=&ads.gdpr=&ads.gdpr_consent=&ads.app_name=&ads.app_bundle=&ads.app_store_url=&ads.ifa_type=&ads.custom=&ads.device_make=&ads.device_model=&ads.vidaa_ads_param=1190406319&ads.vauth=&ads.device_type=&ads.brand_name=&ads.device_osv=&ads.device_language=&ads.w=&ads.h=&ads.language=&ads.rating=&ads.ic=&ads.channel_name=&ads.content_producer_name=&ads.content_genre=&ads.client_section=&ads.vidaa_ads_contentType=600007&ads.vidaa_ads_contentId=9312:80 Anni - 2a Guerra Mondiale
 #DESCRIPTION 80 Anni - 2a Guerra Mondiale
@@ -97,7 +111,7 @@
 #DESCRIPTION Trailers-IT
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//37e8b8edf51745af842777d61ba032d6.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Vidaa-it_Velvet/playlist.m3u8?ads.wurl_channel=1144&ads.wurl_name=Velvet&ads.coppa=0&ads.ifa=&ads.dnt=&ads.us_privacy=&ads.gdpr=&ads.gdpr_consent=&ads.app_name=&ads.app_bundle=&ads.app_store_url=&ads.ifa_type=&ads.custom=&ads.device_make=&ads.device_model=&ads.vidaa_ads_param=1190406319&ads.vauth=&ads.device_type=&ads.brand_name=&ads.device_osv=&ads.device_language=&ads.vidaa_ads_contentType=600007&ads.vidaa_ads_contentId=8668:Velvet
 #DESCRIPTION Velvet
-#SERVICE 1:64:60a:0:0:0:0:0:0:0:
+#SERVICE 1:64:69e:0:0:0:0:0:0:0:
 #DESCRIPTION ++muziek++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streamsrv2.nets-sr.com%3a19360/4youtv/4youtv.m3u8:4 You Tv
 #DESCRIPTION 4 You Tv
@@ -115,16 +129,20 @@
 #DESCRIPTION Jonica Radio TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//58f12ffd2447a.streamlock.net/KKTV01/livestream/playlist.m3u8:Kiss Kiss Italia
 #DESCRIPTION Kiss Kiss Italia
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//58f12ffd2447a.streamlock.net/KKTVNapoli/livestream/playlist.m3u8:Kiss Kiss Napoli TV
-#DESCRIPTION Kiss Kiss Napoli TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//58f12ffd2447a.streamlock.net/KKMulti/livestream/playlist.m3u8:Kiss Kiss TV
 #DESCRIPTION Kiss Kiss TV
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//58f12ffd2447a.streamlock.net/KKTVNapoli/livestream/playlist.m3u8:Kiss Kiss Napoli TV
+#DESCRIPTION Kiss Kiss Napoli TV
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//5a1178b42cc03.streamlock.net/MATCHMUSIC/MATCHMUSIC/chunklist_w1724200542.m3u8:Match Music
+#DESCRIPTION Match Music
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//178.33.224.197%3a1935/ondaradioweb/ondaradioweb/playlist.m3u8:Onda Web Radio
 #DESCRIPTION Onda Web Radio
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live02-col.msr.cdn.mediaset.net/live/ch-er/er-clr.isml/index.m3u8:R101 TV
 #DESCRIPTION R101 TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.mariatvcdn.com/telemistrettaradio/900bfcc0f9012ea272584fd5ff5281b8.sdp/playlist.m3u8:Radio 3M InBlu
 #DESCRIPTION Radio 3M InBlu
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master-3500.m3u8:Radio 24
+#DESCRIPTION Radio 24
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//59d7d6f47d7fc.streamlock.net/canale51/canale51/chunklist_w1193883900.m3u8:Radio 51 TV
 #DESCRIPTION Radio 51 TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live02-col.msr.cdn.mediaset.net/live/ch-ec/ec-clr.isml/index.m3u8:Radio 105 TV
@@ -157,6 +175,8 @@
 #DESCRIPTION Radio Italia TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//585b674743bbb.streamlock.net/9054/9054/playlist.m3u8:Radio Italia Cina TV (Chinees-Italiaans)
 #DESCRIPTION Radio Italia Cina TV (Chinees-Italiaans)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00745-radioitailaspa-radioitalia-rakuten-sucsc.amagi.tv/hls/amagi_hls_data_rakutenAA-radioitalia-rakuten/CDN/master.m3u8:Radio Italia Trend
+#DESCRIPTION Radio Italia Trend
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//5926fc9c7c5b2.streamlock.net/9108/9108/playlist.m3u8:Radio Juke Box TV
 #DESCRIPTION Radio Juke Box TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//router.xdevel.com/video0s975360-67/stream/playlist_dvr.m3u8:Radio Libertà
@@ -175,6 +195,8 @@
 #DESCRIPTION Radio Norba TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream12.xdevel.com/video0s975885-2349/stream/playlist_dvr.m3u8:Radio Norba TV (#)
 #DESCRIPTION Radio Norba TV (#)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//primaset.servizistreaming.it/hls/streamingcanale2.m3u8:Radio NTR 264
+#DESCRIPTION Radio NTR 264
 #SERVICE 4097:0:1:41:0:0:0:0:0:0:https%3a//56b50ada2d659.streamlock.net/RN1TV/livestream/playlist.m3u8:Radio Number One TV
 #DESCRIPTION Radio Number One TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//58d921499d3d3.streamlock.net/RadioPadova/livestream/playlist.m3u8:Radio Padova TV
@@ -233,6 +255,8 @@
 #DESCRIPTION RTL 102.5 Zeta
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streamcdng14-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S82929343/cAcsSu4Wecc5/chunklist_b5256000.m3u8:RTL 102.5 + Plus
 #DESCRIPTION RTL 102.5 + Plus
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S73981353/4CHSxGkb6LG4/playlist.m3u8:RTL 102.5 Very normal christmas
+#DESCRIPTION RTL 102.5 Very normal christmas
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//host1.momentotv.live%3a29443/sexfactor/sexfactor/manifest.mpd:Sex Factor TV
 #DESCRIPTION Sex Factor TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream1.aswifi.it/stereo5/live/index.m3u8:Stereo 5 TV
@@ -249,30 +273,44 @@
 #DESCRIPTION Studio 100
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8:TMW Radio + Travel TV
 #DESCRIPTION TMW Radio + Travel TV
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c12-rakuten-it-3240.playouts.now.amagi.tv/playlist.m3u8:Vevo '90s & '00s Italy
+#DESCRIPTION Vevo '90s & '00s Italy
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00056-amg00056c8-rakuten-it-3239.playouts.now.amagi.tv/playlist.m3u8:Vevo Pop Italy
+#DESCRIPTION Vevo Pop Italy
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//5f22d76e220e1.streamlock.net/vintageradiotv/vintageradiotv/playlist.m3u8:Vintage Radio TV
 #DESCRIPTION Vintage Radio TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live02-col.msr.cdn.mediaset.net/live/ch-ew/ew-clr.isml/index.m3u8:Virgin Radio TV
 #DESCRIPTION Virgin Radio TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//wms.shared.streamshow.it%3a1935/visualradio/visualradio/live.m3u8:Visual Radio
 #DESCRIPTION Visual Radio
-#SERVICE 1:64:60b:0:0:0:0:0:0:0:
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//64b16f23efbee.streamlock.net/zerounotvmusic/zerounotvmusic/playlist.m3u8:Zerouno TV Music
+#DESCRIPTION Zerouno TV Music
+#SERVICE 1:64:69f:0:0:0:0:0:0:0:
 #DESCRIPTION ++sport++
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//sportitaliaamd.akamaized.net/live/Cittaceleste/hls/A990687F506536598442FC5CD12C97CB78873FBA/index.m3u8:Cittaceleste TV
-#DESCRIPTION Cittaceleste TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8:ACI Sport TV
 #DESCRIPTION ACI Sport TV
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streamcdnp9-018e1901ad234f04ae16388eda6778e5.msvdn.net/live/S94763187/reFXDHQfBndw/chunklist.m3u8:Bike Channel
+#DESCRIPTION Bike Channel
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//sportitaliaamd.akamaized.net/live/Cittaceleste/hls/A990687F506536598442FC5CD12C97CB78873FBA/index.m3u8:Cittaceleste TV
+#DESCRIPTION Cittaceleste TV
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8:Lazio Style Channel 
+#DESCRIPTION Lazio Style Channel 
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//64b16f23efbee.streamlock.net/servizio01/servizio01/playlist.m3u8:Motori TV
 #DESCRIPTION Motori TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=685261937e37dc17f70497e0&AV_CONTENT_LANGUAGE=ita&AV_CONTENT_GENRE=lifestyle&AV_CONTENT_CAT=IAB1-2&AV_CONTENT_RATING=TV-G&AV_CLIENT_SECTION=Pubbliteam_moveTV&content_channel_name=Move TV&content_livestrea:Move - Sportivi in Viaggio
 #DESCRIPTION Move - Sportivi in Viaggio
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//origin-004.b-cdn.net/sportitalia/silive24_abr/origin/silive24_1080p/chunks.m3u8:Primavera TV
+#DESCRIPTION Primavera TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//legaseriea-live-prd.cdn.netrw.it/out/v1/s-prd/ch-01-prd-s-v2/hls-ch-01-prd-s-hd/index%252Em3u8:Radio TV Serie A
 #DESCRIPTION Radio TV Serie A
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//64b16f23efbee.streamlock.net/rete8sport/rete8sport/chunklist_w.m3u8:Rete 8 Sport
 #DESCRIPTION Rete 8 Sport
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream9.xdevel.com/video0s976916-1685/stream/playlist_dvr.m3u8:Sport2U
 #DESCRIPTION Sport2U
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg01370-italiansportcom-sportitalia-rakuten-3hmdb.amagi.tv/hls/amagi_hls_data_rakutenAA-sportitalia-rakuten/CDN/master.m3u8:Sportitalia
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//origin-004.b-cdn.net/sportitalia/sihd_abr2/origin/sihd_1080p/chunks.m3u8:Sportitalia
 #DESCRIPTION Sportitalia
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg01370-italiansportcom-sportitalia-rakuten-3hmdb.amagi.tv/hls/amagi_hls_data_rakutenAA-sportitalia-rakuten/CDN/master.m3u8:Sportitalia (#)
+#DESCRIPTION Sportitalia (#)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/aa3673f1-e178-44a9-a947-ef41db73211a/manifest.m3u8:SuperTennis
 #DESCRIPTION SuperTennis
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//421b2081187a40368f24e4fb496bfc26.msvdn.net/channel1/manifest.mpd:SuperTennis Plus - Feed 1
@@ -287,7 +325,7 @@
 #DESCRIPTION TR Sport
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8:Turbo
 #DESCRIPTION Turbo
-#SERVICE 1:64:60c:0:0:0:0:0:0:0:
+#SERVICE 1:64:6a0:0:0:0:0:0:0:0:
 #DESCRIPTION ++documentaires++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//5a1178b42cc03.streamlock.net/chiossone/chiossone/chunklist_.m3u8:Arte Investimenti
 #DESCRIPTION Arte Investimenti
@@ -309,7 +347,7 @@
 #DESCRIPTION UniNettuno University TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_CONTENT_RATING=R&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=67cedc1d52e5ee3c040730f7&AV_CONTENT_LANGUAGE=it&AV_CONTENT_GENERE=Entertainment&AV_CONTENT_CAT=IAB1&AV_CONTENT_RATING=TV-G&AV_CLIENT_SECTION=viaggiesapori_lovetv&content_channel_name=Vi:Viaggi&sapori 
 #DESCRIPTION Viaggi&sapori 
-#SERVICE 1:64:60d:0:0:0:0:0:0:0:
+#SERVICE 1:64:6a1:0:0:0:0:0:0:0:
 #DESCRIPTION ++jeugd++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.paroledivita.org/bejoy.m3u8:BeJoy.kids
 #DESCRIPTION BeJoy.kids
@@ -329,7 +367,7 @@
 #DESCRIPTION Super!
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=68c1219348e888d63807d9f6&AV_CONTENT_LANGUAGE=it&AV_CONTENT_GENRE=entertainment&AV_CONTENT_CAT=IAB1&AV_CONTENT_RATING=G&AV_CLIENT_SECTION=FAST_Media_GmbH_Yu-Gi-Oh&content_channel_name=Yu-Gi-Oh! Italy:YuGiOh
 #DESCRIPTION YuGiOh
-#SERVICE 1:64:60e:0:0:0:0:0:0:0:
+#SERVICE 1:64:6a2:0:0:0:0:0:0:0:
 #DESCRIPTION ++nieuws++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream2.xdevel.com/video1s975363-2103/stream/chunks.m3u8:Cusano News 7
 #DESCRIPTION Cusano News 7
@@ -355,7 +393,7 @@
 #DESCRIPTION Value 24 TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//5f22d76e220e1.streamlock.net/01news/01news/playlist.m3u8:Zerouno TV News
 #DESCRIPTION Zerouno TV News
-#SERVICE 1:64:60f:0:0:0:0:0:0:0:
+#SERVICE 1:64:6a3:0:0:0:0:0:0:0:
 #DESCRIPTION ++lifestyle++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8:Food Network
 #DESCRIPTION Food Network
@@ -363,7 +401,7 @@
 #DESCRIPTION Gambero Rosso
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//proxy.media.convergenze.it/stiletv/streams/oQOFd7JglHjO1631525551097.m3u8:Stiletv
 #DESCRIPTION Stiletv
-#SERVICE 1:64:610:0:0:0:0:0:0:0:
+#SERVICE 1:64:6a4:0:0:0:0:0:0:0:
 #DESCRIPTION ++religie++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//diretta.arcapuglia.it%3a8080/live/fanotv/index.m3u8:Fano TV
 #DESCRIPTION Fano TV
@@ -395,11 +433,11 @@
 #DESCRIPTION TRSP (Televisione Radio San Pietro)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.mariatvcdn.com/tsd/7c59373bfdb38201b9215ff86f0ce6af.sdp/playlist.m3u8:TSD TV Arezzo (Toscane)
 #DESCRIPTION TSD TV Arezzo (Toscane)
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//hls.live2.meride.tv/hls/live/2028947/pu934tjb/hls_1_3000/chunklist.m3u8:TV2000
+#SERVICE 4097:0:1:5b:1770:be:cccc0000:0:0:0:https%3a//hls.live2.meride.tv/hls/live/2028947/pu934tjb/hls_1_3000/chunklist.m3u8:TV2000
 #DESCRIPTION TV2000
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//hls.live2.meride.tv/hls/live/2028947/pu934tjb/playlist.m3u8#Referer=https%3a//diretta.tv2000.it/:TV2000 (#)
+#SERVICE 4097:0:1:5b:1770:be:cccc0000:0:0:0:https%3a//hls.live2.meride.tv/hls/live/2028947/pu934tjb/playlist.m3u8#Referer=https%3a//diretta.tv2000.it/:TV2000 (#)
 #DESCRIPTION TV2000 (#)
-#SERVICE 1:64:611:0:0:0:0:0:0:0:
+#SERVICE 1:64:6a5:0:0:0:0:0:0:0:
 #DESCRIPTION ++overige (vaak regionale)++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream10.xdevel.com/video1s976543-1932/stream/playlist.m3u8:7 RadioVisione
 #DESCRIPTION 7 RadioVisione
@@ -501,6 +539,8 @@
 #DESCRIPTION Digital TV 7 Benevento 
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//host1.momentotv.live%3a29443/divafutura/divafutura/manifest.mpd:Divafutura
 #DESCRIPTION Divafutura
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//5f11919dca3bd.streamlock.net/donnatv/donnatv/playlist.m3u8:Donna TV
+#DESCRIPTION Donna TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//diretta.arcapuglia.it%3a8080/live/easytv/index.m3u8:Easy TV Canale 190
 #DESCRIPTION Easy TV Canale 190
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//59d7d6f47d7fc.streamlock.net/elivebresciatv/elivebresciatv/playlist.m3u8:E'live Brescia Tv
@@ -741,8 +781,10 @@
 #DESCRIPTION Telecolor Sicilia
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream10.xdevel.com/video14s975955-1911/stream/playlist.m3u8:Telecolore Salerno
 #DESCRIPTION Telecolore Salerno
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//load-balancer.azotosolutions.com/cdnedge40/telecupole/playlist.m3u8:Tele Cupole
-#DESCRIPTION Tele Cupole
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn78-at.azotosolutions.com/cdnedge40/telecupole/playlist.m3u8:Telecupole
+#DESCRIPTION Telecupole
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//load-balancer.azotosolutions.com/cdnedge40/telecupole/playlist.m3u8:Telecupole
+#DESCRIPTION Telecupole
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//59d7d6f47d7fc.streamlock.net/telefoggia/telefoggia/playlist.m3u:TeleFoggia
 #DESCRIPTION TeleFoggia
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//5757bf2aa08e42248fb9b9d620f5d900.msvdn.net/live/S11646715/pE3ax0lT0rBd/playlist.m3u8:Tele Friuli

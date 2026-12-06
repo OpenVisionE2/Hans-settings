@@ -1,17 +1,29 @@
 #NAME Stream Aruba (AW), Bonaire en Sint Maarten
-#SERVICE 1:64:419:0:0:0:0:0:0:0:
+#SERVICE 1:64:48f:0:0:0:0:0:0:0:
 #DESCRIPTION ++Aruba++
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn01.setar.aw/Canal49/canal49/playlist.m3u8:Aruba TV
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn01.setar.aw/Canal49/canal49/playlist.m3u8:Aruba TV
 #DESCRIPTION Aruba TV
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//rtmpcontrol.com%3a1936/balchitv-1/ngrp%3abalchitv-1_all/playlist.m3u8:Balchi TV
+#DESCRIPTION Balchi TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live2.tensila.com/cool-v-1.arubara/hls/master.m3u8:Cool FM 98.9
 #DESCRIPTION Cool FM 98.9
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live2.tensila.com/cool-v-1.arubara/hls/live/mystream.m3u8:Cool FM 98.9 (#)
 #DESCRIPTION Cool FM 98.9 (#)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live2.tensila.com/heart-v-1.heartar/hls/live/mystream.m3u8:Heart Radio Aruba
 #DESCRIPTION Heart Radio Aruba
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn01.setar.aw/Canal23/canal23/playlist.m3u8:Nos Isla TV
+#DESCRIPTION Nos Isla TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//vcp11.myplaytv.com/powerfm/powerfm/playlist.m3u8:Power 101.7 FM
 #DESCRIPTION Power 101.7 FM
-#SERVICE 1:64:41a:0:0:0:0:0:0:0:
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn01.setar.aw/Telearuba/telearuba/playlist.m3u8:Telearuba
+#DESCRIPTION Telearuba
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//vs20.live.opencaster.com/viptvaruba_01e417ae/index.m3u8:VIP TV
+#DESCRIPTION VIP TV
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//media.streambrothers.com%3a1936/uszqnhpjpa/uszqnhpjpa/playlist.m3u8:Wavez FM
+#DESCRIPTION Wavez FM
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live2.tensila.com/onair-v-1.xfm1027/hls/master.m3u8:X TV
+#DESCRIPTION X TV
+#SERVICE 1:64:490:0:0:0:0:0:0:0:
 #DESCRIPTION ++Bonaire++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//media.streambrothers.com%3a1936/8506/8506/playlist.m3u8:Bonaire TV
 #DESCRIPTION Bonaire TV
@@ -21,13 +33,21 @@
 #DESCRIPTION Energia TV (#)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//media.streambrothers.com%3a1936/8014/8014/playlist.m3u8:Live 99 FM
 #DESCRIPTION Live 99 FM
-#SERVICE 1:64:41b:0:0:0:0:0:0:0:
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream1.nostvbonaire.com/hls/0/stream.m3u8:Nos TV Bonaire
+#DESCRIPTION Nos TV Bonaire
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream2.nostvbonaire.com/hls/0/stream.m3u8:Nos TV Bonaire 2
+#DESCRIPTION Nos TV Bonaire 2
+#SERVICE 1:64:491:0:0:0:0:0:0:0:
 #DESCRIPTION -- Sint Maarten --
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live2.tensila.com/ch1-v-1.philbro/hls/master.m3u8:Laser 101
+#DESCRIPTION Laser 101
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live2.tensila.com/pearl-v-1.pearlfm/hls/live/mystream.m3u8:Pearl FM
 #DESCRIPTION Pearl FM
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn.mycloudstream.io/hls/live/broadcast/tbyxmtx5/index.m3u8:PJD2 - the Voice of St Maarten
 #DESCRIPTION PJD2 - the Voice of St Maarten
-#SERVICE 1:64:41c:0:0:0:0:0:0:0:
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live2.tensila.com/ch3-a-1.philbro/hls/master.m3u8:Tropixx 105.5 FM
+#DESCRIPTION Tropixx 105.5 FM
+#SERVICE 1:64:492:0:0:0:0:0:0:0:
 #DESCRIPTION ++Antillen algemeen++
 #SERVICE 4097:0:1:131:2:4:0:0:0:0:http%3a//hls.tmacaraibes.com/live/index.m3u8:TMA - Television Musicale Antillaise
 #DESCRIPTION TMA - Television Musicale Antillaise

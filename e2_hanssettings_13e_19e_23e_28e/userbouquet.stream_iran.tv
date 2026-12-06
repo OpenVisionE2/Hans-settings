@@ -1,13 +1,15 @@
 #NAME Stream Iran (IR)
-#SERVICE 1:64:603:0:0:0:0:0:0:0:
+#SERVICE 1:64:680:0:0:0:0:0:0:0:
 #DESCRIPTION ++hoofdzenders buiten Iran aangeboden++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//hls.irannrtv.live/hls/stream.m3u8:Iran National Revolution TV
 #DESCRIPTION Iran National Revolution TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//185.9.2.18/chid_926/index.m3u8:IRINN
 #DESCRIPTION IRINN
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live4.presstv.ir/live/mp4%3apresstvfr/playlist.m3u8:Press TV
+#DESCRIPTION Press TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//pleonhls.wns.live/hls/stream.m3u8:Project Leon
 #DESCRIPTION Project Leon
-#SERVICE 1:64:604:0:0:0:0:0:0:0:
+#SERVICE 1:64:681:0:0:0:0:0:0:0:
 #DESCRIPTION ++hoofdzenders++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ncdn.telewebion.ir/tv1/live/playlist.m3u8:IRIB 1
 #DESCRIPTION IRIB 1
@@ -19,6 +21,10 @@
 #DESCRIPTION IRIB 3
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ncdn.telewebion.ir/tv4/live/playlist.m3u8:IRIB 4
 #DESCRIPTION IRIB 4
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ncdn.telewebion.ir/omid/live/playlist.m3u8:IRIB Monid
+#DESCRIPTION IRIB Monid
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ncdn.telewebion.ir/mostanad/live/playlist.m3u8:IRIB Mostanad
+#DESCRIPTION IRIB Mostanad
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dev-live.livetvstream.co.uk/LS-63503-4/index.m3u8:Iran International (#)
 #DESCRIPTION Iran International (#)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//itnhls.wns.live/hls/stream.m3u8:Iran TV Network
@@ -39,11 +45,17 @@
 #DESCRIPTION Tehran
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//itnhls.wns.live/hls/stream.m3u8:TV ITN
 #DESCRIPTION TV ITN
-#SERVICE 1:64:605:0:0:0:0:0:0:0:
+#SERVICE 1:64:682:0:0:0:0:0:0:0:
 #DESCRIPTION ++Koerdisch++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8:Sterk TV (Stêrk TV, Koerdisch, vanuit BE)
 #DESCRIPTION Sterk TV (Stêrk TV, Koerdisch, vanuit BE)
-#SERVICE 1:64:606:0:0:0:0:0:0:0:
+#SERVICE 1:64:683:0:0:0:0:0:0:0:
+#DESCRIPTION ++nieuws - spaanstalig vanuit Iran++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//hugh.cdn.rumble.cloud/video/s8/2/2/9/n/S/29nSr.caa.rec.mp4?u=3&b=0:HispanTV
+#DESCRIPTION HispanTV
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//live.presstv.ir/hls/hispantv.m3u8:HispanTV (#)
+#DESCRIPTION HispanTV (#)
+#SERVICE 1:64:684:0:0:0:0:0:0:0:
 #DESCRIPTION ++overige++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//hls.4utv.live/hls/stream.m3u8:4U TV
 #DESCRIPTION 4U TV
@@ -249,10 +261,10 @@
 #DESCRIPTION Payvand TV (#)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//iptv.tapesh.tv/tapesh/playlist.m3u8:PBC Tapesh TV
 #DESCRIPTION PBC Tapesh TV
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//euhls.persiana.live/hls/stream.m3u8:Persiana+
-#DESCRIPTION Persiana+
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//4kuhls.persiana.live/hls/stream.m3u8:Persiana 4 Kurd
 #DESCRIPTION Persiana 4 Kurd
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//chinahls.persiana.live/hls/stream.m3u8:Persiana China
+#DESCRIPTION Persiana China
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cinehls.persiana.live/hls/stream.m3u8:Persiana Cinema
 #DESCRIPTION Persiana Cinema
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//comedyhls.persiana.live/hls/stream.m3u8:Persiana Comedy
@@ -263,8 +275,6 @@
 #DESCRIPTION Persiana Family
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//fighthls.persiana.live/hls/stream.m3u8:Persiana Fight
 #DESCRIPTION Persiana Fight
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//sonhls.persiana.live/hls/stream.m3u8:Persiana Folk
-#DESCRIPTION Persiana Folk
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//irhls.persiana.live/hls/stream.m3u8:Persiana Iranian
 #DESCRIPTION Persiana Iranian
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//junhls.persiana.live/hls/stream.m3u8:Persiana Junior
@@ -277,12 +287,26 @@
 #DESCRIPTION Persiana Music
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//noshls.persiana.live/hls/stream.m3u8:Persiana Nostalgia
 #DESCRIPTION Persiana Nostalgia
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//podhls.persiana.live/hls/stream.m3u8:Persiana Podcast
+#DESCRIPTION Persiana Podcast
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//raphls.persiana.live/hls/stream.m3u8:Persiana Rap
+#DESCRIPTION Persiana Rap
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//realhls.persiana.live/hls/stream.m3u8:Persiana Reality
+#DESCRIPTION Persiana Reality
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//onehls.persiana.live/hls/stream.m3u8:Persiana Series
 #DESCRIPTION Persiana Series
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//setmixhls.persiana.live/hls/stream.m3u8:Persiana SetMix
+#DESCRIPTION Persiana SetMix
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//sonhls.persiana.live/hls/stream.m3u8:Persiana Sonnati
 #DESCRIPTION Persiana Sonnati
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ptravelhls.persiana.live/hls/stream.m3u8:Persiana Travel
+#DESCRIPTION Persiana Travel
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//turkhls.persiana.live/hls/stream.m3u8:Persiana Turkiye
 #DESCRIPTION Persiana Turkiye
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//voyhls.persiana.live/hls/stream.m3u8:Persiana Voyage
+#DESCRIPTION Persiana Voyage
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//euhls.persiana.live/hls/stream.m3u8:Persiana+
+#DESCRIPTION Persiana+
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//pmchls.wns.live/hls/stream.m3u8:PMC
 #DESCRIPTION PMC
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//pmcrohls.wns.live/hls/stream.m3u8:PMC Royale

@@ -1,8 +1,16 @@
 #NAME Stream Tsjechië (CZ)
-#SERVICE 1:64:61d:0:0:0:0:0:0:0:
+#SERVICE 1:64:698:0:0:0:0:0:0:0:
 #DESCRIPTION ++hoofdzenders++
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dash2.antik.sk/live/ct24_avc_25p/playlist.m3u8:CT 24
-#DESCRIPTION CT 24
+#SERVICE 4097:0:1:1f41:ca1:3:c00000:0:0:0:http%3a//88.212.15.50/live/test_ct1_25p/playlist.m3u8:ČT1
+#DESCRIPTION ČT1
+#SERVICE 4097:0:1:1f43:c97:3:c00000:0:0:0:http%3a//88.212.15.50/live/test_ct2_25p/playlist.m3u8:ČT2
+#DESCRIPTION ČT2
+#SERVICE 4097:0:1:1f45:ca1:3:c00000:0:0:0:http%3a//88.212.15.50/live/ct_art_avc_25p/playlist.m3u8:ČT Déčko
+#DESCRIPTION ČT Déčko
+#SERVICE 4097:0:1:1f44:ca1:3:c00000:0:0:0:http%3a//88.212.15.50/live/test_ctsport_25p/playlist.m3u8:ČT Sport
+#DESCRIPTION ČT Sport
+#SERVICE 4097:0:1:fb8:af4:bb:c00000:0:0:0:https%3a//dash2.antik.sk/live/ct24_avc_25p/playlist.m3u8:ČT24
+#DESCRIPTION ČT24
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//antik.streaming.tivio.studio/channels/IxLi19VRasgu94bIaXbH/index.m3u8:DV TV Extra
 #DESCRIPTION DV TV Extra
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//sktv.mxnticek.eu/new/stream.php?ch=JOJ Family:JOJ Family
@@ -11,7 +19,7 @@
 #DESCRIPTION Kanal1
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko.stream.1.smil/playlist.m3u8:Óčko
 #DESCRIPTION Óčko
-#SERVICE 1:64:61e:0:0:0:0:0:0:0:
+#SERVICE 1:64:699:0:0:0:0:0:0:0:
 #DESCRIPTION ++regionaal++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.jc1.cz/hls/jc1.m3u8:JČ1
 #DESCRIPTION JČ1
@@ -29,13 +37,13 @@
 #DESCRIPTION ÚTV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.polar.cz/vctv/vctvlive-1/playlist.m3u8:Východočeská TV
 #DESCRIPTION Východočeská TV
-#SERVICE 1:64:61f:0:0:0:0:0:0:0:
+#SERVICE 1:64:69a:0:0:0:0:0:0:0:
 #DESCRIPTION ++films en series++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dash4.antik.sk/live/test_barrandov_plus_atk_1200/playlist.m3u8:Barrandov Krimi
 #DESCRIPTION Barrandov Krimi
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//5ca49f2417d90.streamlock.net/mnau/livestream/playlist.m3u8:Mňau TV
 #DESCRIPTION Mňau TV
-#SERVICE 1:64:620:0:0:0:0:0:0:0:
+#SERVICE 1:64:69b:0:0:0:0:0:0:0:
 #DESCRIPTION ++sport++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//antik.streaming.tivio.studio/channels/yXDwkH0CbFfkhU7ZnHlT/index.m3u8:Ball Casterz
 #DESCRIPTION Ball Casterz
@@ -45,10 +53,16 @@
 #DESCRIPTION Sporty TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streams2.sofast.tv/vglive-sk-461164/index.m3u8:Yachting TV
 #DESCRIPTION Yachting TV
-#SERVICE 1:64:621:0:0:0:0:0:0:0:
+#SERVICE 1:64:69c:0:0:0:0:0:0:0:
 #DESCRIPTION ++muziek++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//sktv.mxnticek.eu/new/stream.php?ch=CS Film:CS Film
 #DESCRIPTION CS Film
+#SERVICE 4097:0:1:0:0:0:eb0000:0:0:0:http%3a//88.212.15.50/live/mb_dance/index.m3u8:Music Box Dance
+#DESCRIPTION Music Box Dance
+#SERVICE 4097:0:1:0:0:0:eb0000:0:0:0:http%3a//88.212.15.50/live/mb_hits/index.m3u8:Music Box Hits
+#DESCRIPTION Music Box Hits
+#SERVICE 4097:0:1:0:0:0:eb0000:0:0:0:http%3a//88.212.15.50/live/mb_sexy/index.m3u8:Music Box Sexy
+#DESCRIPTION Music Box Sexy
 #SERVICE 4097:0:1:1451:c98:3:eb0000:0:0:0:https%3a//ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko.stream.1.smil/master.m3u8:Ocko TV
 #DESCRIPTION Ocko TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dash2.antik.sk/live/test_ocko_black/playlist.m3u8:Ocko Black
@@ -65,7 +79,13 @@
 #DESCRIPTION Ocko Star
 #SERVICE 4097:0:1:456:0:0:0:0:0:0:http%3a//stream.mediawork.cz/retrotv/smil%3aretrotv2.smil/playlist.m3u8:Retro Music Television
 #DESCRIPTION Retro Music Television
-#SERVICE 1:64:622:0:0:0:0:0:0:0:
+#SERVICE 4097:0:1:456:0:0:0:0:0:0:https%3a//stream-13.mazana.tv/slagroriginal.m3u8s:Šlágr 1
+#DESCRIPTION Šlágr 1
+#SERVICE 4097:0:1:456:0:0:0:0:0:0:https%3a//stream-23.mazana.tv/slagrmuzika.m3u8s:Šlágr 2
+#DESCRIPTION Šlágr 2
+#SERVICE 4097:0:1:456:0:0:0:0:0:0:https%3a//stream-17.mazana.tv/slagrpremium.m3u8s:Šlágr Premium
+#DESCRIPTION Šlágr Premium
+#SERVICE 1:64:69d:0:0:0:0:0:0:0:
 #DESCRIPTION ++documentaires++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//88.212.15.29/live/test_bbc_eartch_hevc/playlist.m3u8:BBC Earth Czechia
 #DESCRIPTION BBC Earth Czechia
@@ -73,7 +93,7 @@
 #DESCRIPTION CS Mystery
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8:Elektrika TV
 #DESCRIPTION Elektrika TV
-#SERVICE 1:64:623:0:0:0:0:0:0:0:
+#SERVICE 1:64:69e:0:0:0:0:0:0:0:
 #DESCRIPTION ++religie++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//n105.quickmedia.tv/noetv/live/noetv/Ifd4_1_4/chunks_dvr_timeshift-0-7200.m3u8:TV Noe
 #DESCRIPTION TV Noe

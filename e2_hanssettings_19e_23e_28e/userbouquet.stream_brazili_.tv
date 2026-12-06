@@ -1,6 +1,8 @@
 #NAME Stream Brazilië (BR)
-#SERVICE 1:64:541:0:0:0:0:0:0:0:
+#SERVICE 1:64:5b7:0:0:0:0:0:0:0:
 #DESCRIPTION ++hoofdzenders++
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn.live.br1.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8:Record
+#DESCRIPTION Record
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//redebrasil.nuvemplay.live/hls/stream.m3u8:Rede Brasil
 #DESCRIPTION Rede Brasil
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8:Rede Gospel
@@ -15,7 +17,21 @@
 #DESCRIPTION Rede SPTV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tv01.zas.media%3a1936/redetvparana/redetvparana/playlist.m3u8:Rede TV! Parana
 #DESCRIPTION Rede TV! Parana
-#SERVICE 1:64:542:0:0:0:0:0:0:0:
+#SERVICE 1:64:5b8:0:0:0:0:0:0:0:
+#DESCRIPTION ++muziek++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//170.83.49.66%3a8083/MUSICBOXBRASILHD/index.m3u8:Music Box
+#DESCRIPTION Music Box
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//5cf4a2c2512a2.streamlock.net/tvmax/tvmax/playlist.m3u8:TV MAX
+#DESCRIPTION TV MAX
+#SERVICE 1:64:5b9:0:0:0:0:0:0:0:
+#DESCRIPTION ++nieuws++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d25usgadhphvwi.cloudfront.net/hls/main.m3u8:CNN Brasil
+#DESCRIPTION CNN Brasil
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//79.127.238.228%3a14093/:GloboNews
+#DESCRIPTION GloboNews
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//186.219.52.187/record_news/index.m3u8:RecordNews
+#DESCRIPTION RecordNews
+#SERVICE 1:64:5ba:0:0:0:0:0:0:0:
 #DESCRIPTION ++overige++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8:Adesso TV
 #DESCRIPTION Adesso TV

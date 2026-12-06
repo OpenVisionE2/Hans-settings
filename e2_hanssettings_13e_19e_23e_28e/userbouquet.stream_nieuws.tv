@@ -1,5 +1,5 @@
 #NAME Stream Nieuws
-#SERVICE 1:64:2ce:0:0:0:0:0:0:0:
+#SERVICE 1:64:304:0:0:0:0:0:0:0:
 #DESCRIPTION ++Nederland++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live-streaming.dpgmedia.net/aldag-clipstream-srt-zk7kiq36v0lq88zpv1p064/index_720.m3u8:AD.nl - Nieuwsupdate
 #DESCRIPTION AD.nl - Nieuwsupdate
@@ -9,7 +9,7 @@
 #DESCRIPTION Bright TV
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//telegraaftv-nl-nl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-yourchannels-1-restreaming/bitok/eyJzdGlkIjoiMzMxMjA3ODYtMzA0NC00ODkzLWE2ZjItOGI0YmVlMGJlOTA4IiwibWt0IjoibmwiLCJjaCI6IjEiLCJwdGYiOjV9/mpgmedia/TelegraafTV/TelegraafTV_NL/TelegraafTV_NL.m3u8:TelegraafTV
 #DESCRIPTION TelegraafTV
-#SERVICE 1:64:2cf:0:0:0:0:0:0:0:
+#SERVICE 1:64:305:0:0:0:0:0:0:0:
 #DESCRIPTION ++België++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live-streaming.dpgmedia.net/hln-live-srt-mdai62ncqonw1qi0ec81tgeti80mtf/index_720.m3u8:HLN Live
 #DESCRIPTION HLN Live
@@ -17,14 +17,14 @@
 #DESCRIPTION Trends Z Vlaanderen
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZFR-LIVE/index.m3u8:Trends Z Wallonië
 #DESCRIPTION Trends Z Wallonië
-#SERVICE 1:64:2d0:0:0:0:0:0:0:0:
+#SERVICE 1:64:306:0:0:0:0:0:0:0:
 #DESCRIPTION ++Ebs = Europe by satellite++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streams.prd.commavservices.eu/live/ebs/index.m3u8:EbS
 #DESCRIPTION EbS
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streams.prd.commavservices.eu/live/ebsplus/index.m3u8:EbS+
 #DESCRIPTION EbS+
-#SERVICE 1:64:2d1:0:0:0:0:0:0:0:
-#DESCRIPTION ++algemeen Engels++
+#SERVICE 1:64:307:0:0:0:0:0:0:0:
+#DESCRIPTION ++algemeen Engelstalig++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil%3aarirang_1ch.smil/playlist.m3u8:Arirang Korea
 #DESCRIPTION Arirang Korea
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//vs-hls-push-ww-live.akamaized.net/x=4/i=urn%3abbc%3apips%3aservice%3abbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8:BBC News
@@ -33,6 +33,8 @@
 #DESCRIPTION Bloomberg Originals
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//bloomberg.com/media-manifest/streams/us.m3u8:Bloomberg TV
 #DESCRIPTION Bloomberg TV
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//86ebec83.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0Jsb29tYmVyZ1RWUGx1c19ITFM/playlist.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_categories=IAB12&ads.content_genre=news%252Cbusiness&ads.content_livestream=0&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_type=web&ads.device_year&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=193.29.139.147&ads.market=nl&ads.network_name=RakutenTV&ads.nonce&ads.os_language&ads.placement=1&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=12&ads.rtv_channel_name=bloomberg-tv-plus_nl&ads.rtv_content_id=6943&ads.rtv_content_language=en&ads.rtvid=271863&ads.streaming_id=e34282ad-d896-463a-8377-05983be668b5&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.user_type:Bloomberg TV+
+#DESCRIPTION Bloomberg TV+
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//bloomberg.com/media-manifest/streams/asia.m3u8:Bloomberg TV Asia
 #DESCRIPTION Bloomberg TV Asia
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//www.bloomberg.com/media-manifest/streams/us-event.m3u8:Bloomberg TV USA Live Event
@@ -45,18 +47,26 @@
 #DESCRIPTION CBS News
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8:Channel News Asia
 #DESCRIPTION Channel News Asia
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8?ads_amagi_channel_id=852&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB12&ads_content_genre=news&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=193.29.139.147&ads_market=nl&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=6&ads_rtv_channel_name=cgtn_nl&ads_rtv_content_id=5023&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=32314ecc-0171-447f-9c6c-d719b3f0139b&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor:CGTN
+#DESCRIPTION CGTN
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg01314-cgtn-amg01314c6-rakuten-gb-10205.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01314-cgtn-cgtnglobalbiz-rakutengb/playlist.m3u8?ads_amagi_channel_id=1066&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1%252CIAB12&ads_content_genre=documentary%252Cnews%252Cbusiness&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=193.29.139.147&ads_market=nl&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=cgtn-global-biz_nl&ads_rtv_content_id=7341&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=84de174d-2239-4619-a066-02edb459e6c3&ads_tivo_devcountry&ads_tivo_devmakedate:CGTN Global Biz
+#DESCRIPTION CGTN Global Biz
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8:CNN
 #DESCRIPTION CNN
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream03/streamPlaylist.m3u8:DW News
 #DESCRIPTION DW News
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//euronews-live-eng-nl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6503-restreaming/bitok/eyJzdGlkIjoiNTFlMjFmNWYtYjdjYi00YWNhLWI1OTUtOTRlMTE2YzBkNWRiIiwibWt0IjoibmwiLCJjaCI6NjUzNywicHRmIjo1fQ%253D%253D/live/eds/euronews-en/26031/euronews-en.m3u8?ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version=&ads.brand_name=&ads.content_livestream=1&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make=&ads.device_model=&ads.device_year=&ads.did=&ads.env=prod&ads.extra_eids=&ads.gam_correlator=&ads.gdpr_consent=&ads.google_ad_manager_nonce=&ads.ifa_type=&ads.inv_partner_domain=rakuten.tv&ads.ip=172.71.102.95&ads.market=nl&ads.network_name=RakutenTV&ads.os_language=&ads.placement=1&ads.platform=web&ads.player_height=&ads.player_width=&ads.pod_type=playerpage_midroll&ads.ppid=&ads.prodq=1&ads.rating=12&ads.rtv_channel_id=6537&ads.rtv_channel_name=euronews-live-eng_nl&ads.rtv_content_id=65:Euronews LIVE
 #DESCRIPTION Euronews LIVE
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tinyurl.com/3382f9k2:Euronews Duits
+#DESCRIPTION Euronews Duits
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//a-cdn.klowdtv.com/live3/euronews_720p/playlist.m3u8:Euronews English
 #DESCRIPTION Euronews English
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//2e0d18116bec40e088c0723dc56accf5.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_EuronewsSpanish/playlist.m3u8?ads.wurl_channel=671&ads.wurl_name=EuronewsSpanish&ads.coppa=0&ads.us_privacy=1---&ads.psid=62274240-07e7-5d94-8dc8-ef68cf19e175&ads.targetopt=0&ads.plex_token=HJNpAsLWteW2_Q7vbySW&ads.plex_id=60089d97f682a3002c34829d&ads.ua=okhttp%252F4.9.0&ads.app_bundle=com.plexapp.android&ads.app_store_url=https%253A%252F%252Fplay.google.com%252Fstore%252Fapps%252Fdetails%253Fid%253Dcom.plexapp.android&ads.gdpr=0&ads.consent=0&ads.device_type=handset&ads.device_id_type=:Euronews Espanol
 #DESCRIPTION Euronews Espanol
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn-euronews.akamaized.net/live/eds/euronews-fr/25081/euronews-fr.m3u8:Euronews Francais
 #DESCRIPTION Euronews Francais
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//euronews-live-fra-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6564-restreaming/bitok/eyJzdGlkIjoiN2Q3ZDBlNmYtYTNlNy00NTU1LWJkODgtNGRhZDVhMDUyN2EwIiwibWt0IjoiZnIiLCJjaCI6NjU2NCwicHRmIjo1fQ%253D%253D/live/eds/euronews-fr/26032/euronews-fr.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_livestream=1&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_year&ads.did&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.google_ad_manager_nonce&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=152.228.139.33&ads.market=fr&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.platform=web&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=12&ads.rtv_channel_id=6564&ads.rtv_channel_name=euronews-live-fra_fr&ads.rtv_content_id=6564&ads.rtv_conten:Euronews FR
+#DESCRIPTION Euronews FR
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//fox-foxnewsnow-samsungus.amagi.tv/playlist.m3u8:Fox News Now
 #DESCRIPTION Fox News Now
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//247wlive.foxweather.com/stream/index.m3u8:Fox Weather
@@ -71,23 +81,31 @@
 #DESCRIPTION France 24 Spanish
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/manifest.m3u8:GB News
 #DESCRIPTION GB News
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//lightning-gbnews-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-gbnews-rakuten/CDN/master.m3u8?ads_amagi_channel_id=868&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB12&ads_content_genre=news&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.89.194.151&ads_market=uk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=gb-news_uk&ads_rtv_content_id=5244&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=85cb7a67-7fb3-4a78-93eb-4e0e0fc7907a&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type:GB News (#)
+#DESCRIPTION GB News (#)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//bcovlive-a.akamaihd.net/773a2fa387914315ad11e6957cd54f6e/eu-central-1/5377161796001/playlist-all_dvr.m3u8:I24 News
 #DESCRIPTION I24 News
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//www.ms.now/wp-content/plugins/msnbc-livevideo/assets/intro.mp4:MSNOW
 #DESCRIPTION MSNOW
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-reuters-hls/playlist.m3u8:Reuters Now (Reuters 60)
 #DESCRIPTION Reuters Now (Reuters 60)
+#SERVICE 5001:0:1:5793:130:0:0:0:0:0:https%3a//amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8?ads_amagi_channel=887&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_version=&ads_brand_name=&ads_content_classification=12&ads_device_lmt=0&ads_device_make=firefox&ads_device_model=GENERIC&ads_device_type=web&ads_device_year=1970&ads_env=prod&ads_gam_correlator=&ads_gdpr_consent=&ads_market=de&ads_os_language=&ads_player_height=1080&ads_player_width=1920&ads_pod_type=playerpage_midroll&ads_ppid=09bef241-987c-45b2-b024-acc61a336afa&ads_rtv_content_id=5793&ads_rtv_content_language=deu&ads_rtvid=271862&ads_streaming_id=0ffaacc2-d432-46e5-8f63-994266506362&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor:Reuters Now
+#DESCRIPTION Reuters Now
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp%3aweather_loop.stream_all/playlist.m3u8:Sky News Weather
 #DESCRIPTION Sky News Weather
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//78.129.193.20/tsstreamer/TVP_SD.ts:TVP World
 #DESCRIPTION TVP World
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8:UN Web TV
 #DESCRIPTION UN Web TV
-#SERVICE 1:64:2d2:0:0:0:0:0:0:0:
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//voa-ingest.akamaized.net/hls/live/2037660/tvmc13/playlist_1080.m3u8:VOA special events
+#DESCRIPTION VOA special events
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//voa-ingest.akamaized.net/hls/live/2033886/tvmc12/playlist_1080.m3u8:VOA Washington events
+#DESCRIPTION VOA Washington events
+#SERVICE 1:64:308:0:0:0:0:0:0:0:
 #DESCRIPTION ++algemeen Afrika++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//africanews-eng-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6576-restreaming/bitok/eyJzdGlkIjoiNjdkNzUyNzQtNzI0Ni00MjI2LWI4MDUtZWQ0YTgzZTAwOGU4IiwibWt0IjoidWsiLCJjaCI6NjU3NiwicHRmIjo1fQ%253D%253D/live/eds/africanews-en/26036/africanews-en.m3u8?ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.app_bundle=com.rakutentv.web&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version=&ads.brand_name=&ads.content_livestream=1&ads.content_url=rakuten.tv&ads.device_lmt=0&ads.device_make=chrome&ads.device_model=GENERIC&ads.device_year=1970&ads.did=e3dd2658-e93a-4cee-9d4b-27200826a904&ads.env=prod&ads.extra_eids=&ads.gam_correlator=283910008697892&ads.gdpr_consent=&ads.google_ad_manager_nonce=&ads.ifa_type=ppid&ads.inv_partner_domain=rakuten.tv&ads.ip=185.164.139.44&ads.market=uk&ads.network_name=RakutenTV&ads.os_language=&ads.placement=1&ads.platform=web&ads.player_height=1080&ads.player_width=1920&ads.pod_type=playerpage_midroll&ads.ppid=e3dd2658-e93a-4cee:Africanews
 #DESCRIPTION Africanews
-#SERVICE 1:64:2d3:0:0:0:0:0:0:0:
+#SERVICE 1:64:309:0:0:0:0:0:0:0:
 #DESCRIPTION ++algemeen Arabisch++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8:Al Arabiya Business
 #DESCRIPTION Al Arabiya Business
@@ -95,15 +113,17 @@
 #DESCRIPTION CNBC Arabia
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.skynewsarabia.com/hls/sna.m3u8:Sky News Arabia
 #DESCRIPTION Sky News Arabia
-#SERVICE 1:64:2d4:0:0:0:0:0:0:0:
+#SERVICE 1:64:30a:0:0:0:0:0:0:0:
 #DESCRIPTION ++algemeen Aziatisch++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg01082-cna-amg01082c1-rakuten-us-8337.playouts.now.amagi.tv/playlist/amg01082-cnafast-cnanews-rakutenus/playlist.m3u8?ads_amagi_channel_id=1029&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB1%252CIAB12&ads_content_genre=documentary%252Cnews&ads_content_livestream=0&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_extra_eids=&ads_gam_correlator=&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=&ads_inv_partner_domain=rakuten.tv&ads_ip=172.71.102.42&ads_market=nl&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_prodq=1&ads_rating=16&ads_rtv_channel_name=cna_nl&ads_rtv_content_id=6935&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=1bb6eaf9-7015-4085-bb96-a9b8dea01360&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_t:CNA Originals
 #DESCRIPTION CNA Originals
-#SERVICE 1:64:2d5:0:0:0:0:0:0:0:
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg17596-ntdtv-amg17596c1-rakuten-gb-6741.playouts.now.amagi.tv/playlist/amg17596-newtangdynastytelevision-ntdtv-rakutengb/playlist.m3u8:NTD
+#DESCRIPTION NTD
+#SERVICE 1:64:30b:0:0:0:0:0:0:0:
 #DESCRIPTION ++Afghanistan++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d10rltuy0iweup.cloudfront.net/ATNNEWS/myStream/playlist.m3u8:ATN News
 #DESCRIPTION ATN News
-#SERVICE 1:64:2d6:0:0:0:0:0:0:0:
+#SERVICE 1:64:30c:0:0:0:0:0:0:0:
 #DESCRIPTION ++Albanië++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//manifest.googlevideo.com/api/manifest/hls_variant/expire/1711180959/ei/Pzj-ZfndA8S36dsPifyJkAM/ip/2001%253A1c05%253A378f%253A7100%253A3893%253A6917%253Afef9%253A2482/id/otASfZX-Z4o.1/source/yt_live_broadcast/requiressl/yes/xpc/EgVo2aDSNQ%253D%253D/tx/51123453/txs/51123452%252C51123453%252C51123454%252C51123455%252C51123456%252C51123457/hfr/1/playlist_duration/30/manifest_duration/30/maudio/1/spc/UWF9fzA5E2-plindvRxlLjxbZLcSi0y4FswmRl-QfetE53w/vprv/1/go/1/pacing/0/nvgoi/1/keepalive/yes/dover/11/itag/0/playlist_type/DVR/sparams/expire%252Cei%252Cip%252Cid%252Csource%252Crequiressl%252Cxpc%252Ctx%252Ctxs%252Chfr%252Cplaylist_duration%252Cmanifest_duration%252Cmaudio%252Cspc%252Cvprv%252Cgo%252Citag%252Cplaylist_type/sig/AJfQdSswRQIgdpfaPPjgJNlE131sgTnk_rj9BIsTRy9pG9nASUYyrmQCIQCL7WQwktLdmU_1BduidbXYOSUHefLYvDZzV6ETr3GGaw%253D%253D/file/index.m3u8:Euronews Albania
 #DESCRIPTION Euronews Albania
@@ -111,13 +131,13 @@
 #DESCRIPTION A2 CNN Albania
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tv.balkanweb.com/news24/livestream/playlist.m3u8:News 24
 #DESCRIPTION News 24
-#SERVICE 1:64:2d7:0:0:0:0:0:0:0:
+#SERVICE 1:64:30d:0:0:0:0:0:0:0:
 #DESCRIPTION ++Argentinië++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//iptv.ixfo.com.ar%3a30443/live/c6digital/chunks.m3u8:Canal 6 Noticias
 #DESCRIPTION Canal 6 Noticias
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//45.226.28.9%3a8085/Live/18e292ea93b66c65c76707f07c489d61/local-canal9.playlist.m3u8:El Nueve
 #DESCRIPTION El Nueve
-#SERVICE 1:64:2d8:0:0:0:0:0:0:0:
+#SERVICE 1:64:30e:0:0:0:0:0:0:0:
 #DESCRIPTION ++Australië++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d2glaw7ih6ssjl.cloudfront.net/livea.m3u8:9 News feed
 #DESCRIPTION 9 News feed
@@ -137,19 +157,19 @@
 #DESCRIPTION Sky News Australia Extra 2
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8:Sky News Australia Extra 3
 #DESCRIPTION Sky News Australia Extra 3
-#SERVICE 1:64:2d9:0:0:0:0:0:0:0:
+#SERVICE 1:64:30f:0:0:0:0:0:0:0:
 #DESCRIPTION ++Belarus++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ngtrk.dc.beltelecom.by/ngtrk/smil%3abelarus24.smil/playlist.m3u8:Belarus 24
 #DESCRIPTION Belarus 24
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8:CTV Belarus
 #DESCRIPTION CTV Belarus
-#SERVICE 1:64:2da:0:0:0:0:0:0:0:
+#SERVICE 1:64:310:0:0:0:0:0:0:0:
 #DESCRIPTION ++Bosnië-Heregovina++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//best-str.umn.cdn.united.cloud/stream?channel=n1bos&p=n1Sh4redSecre7iNf0&sp=n1info&stream=sp1400&u=n1info:N1 Bosna i Hercegovina
 #DESCRIPTION N1 Bosna i Hercegovina
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//91.132.74.4%3a7374/play/a002/index.m3u8:O Kanal
 #DESCRIPTION O Kanal
-#SERVICE 1:64:2db:0:0:0:0:0:0:0:
+#SERVICE 1:64:311:0:0:0:0:0:0:0:
 #DESCRIPTION ++Brazilië++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8:COM Brasil
 #DESCRIPTION COM Brasil
@@ -157,15 +177,21 @@
 #DESCRIPTION Canal Metropolitano de Noticia
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8:Canal Metropolitano de Noticias
 #DESCRIPTION Canal Metropolitano de Noticias
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d25usgadhphvwi.cloudfront.net/hls/main.m3u8:CNN Brasil
+#DESCRIPTION CNN Brasil
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//79.127.238.228%3a14093/:GloboNews
+#DESCRIPTION GloboNews
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//186.219.52.187/record_news/index.m3u8:RecordNews
+#DESCRIPTION RecordNews
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8:TVídeoNews
 #DESCRIPTION TVídeoNews
-#SERVICE 1:64:2dc:0:0:0:0:0:0:0:
+#SERVICE 1:64:312:0:0:0:0:0:0:0:
 #DESCRIPTION ++Canada++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/.m3u8:Global News Canada
 #DESCRIPTION Global News Canada
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//rcavlive.akamaized.net/hls/live/704025/xcanrdi/master.m3u8:Ici RDI 
 #DESCRIPTION Ici RDI 
-#SERVICE 1:64:2dd:0:0:0:0:0:0:0:
+#SERVICE 1:64:313:0:0:0:0:0:0:0:
 #DESCRIPTION ++China++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8?ads_amagi_channel_id=852&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB12&ads_content_genre=news&ads_content_livestream=0&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_extra_eids=&ads_gam_correlator=&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=&ads_inv_partner_domain=rakuten.tv&ads_ip=172.71.102.42&ads_market=nl&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_prodq=1&ads_rating=6&ads_rtv_channel_name=cgtn_nl&ads_rtv_content_id=5023&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=b81931be-13e1-4326-8844-d585a3e032a0&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor:CGTN English
 #DESCRIPTION CGTN English
@@ -173,39 +199,43 @@
 #DESCRIPTION CGTN Global Biz
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//live.zohi.tv/video/s10001-fztv-1/index.m3u8:FZTV-1 News 新闻综合频道
 #DESCRIPTION FZTV-1 News 新闻综合频道
-#SERVICE 1:64:2de:0:0:0:0:0:0:0:
+#SERVICE 1:64:314:0:0:0:0:0:0:0:
 #DESCRIPTION ++Colombia++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//play.cdn.enetres.net/621B146D29C541AFB1507809F038F471021/021/playlist.m3u8:Noticiero 90 Minutos
 #DESCRIPTION Noticiero 90 Minutos
-#SERVICE 1:64:2df:0:0:0:0:0:0:0:
+#SERVICE 1:64:315:0:0:0:0:0:0:0:
 #DESCRIPTION ++Cuba++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ocb-ingest.akamaized.net/hls/live/2037032/tvmc01/playlist.m3u8:RTV Marti
 #DESCRIPTION RTV Marti
-#SERVICE 1:64:2e0:0:0:0:0:0:0:0:
+#SERVICE 1:64:316:0:0:0:0:0:0:0:
 #DESCRIPTION ++Denemarken++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//drlivedrtvahls.akamaized.net/hls/live/2113613/drlivedrtva/master.m3u8:DRTV
 #DESCRIPTION DRTV
-#SERVICE 1:64:2e1:0:0:0:0:0:0:0:
+#SERVICE 1:64:317:0:0:0:0:0:0:0:
 #DESCRIPTION ++Dominicaanse Republiek++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//edge.essastream.com/noticias16/playlist.m3u8:Noticias 16
 #DESCRIPTION Noticias 16
-#SERVICE 1:64:2e2:0:0:0:0:0:0:0:
+#SERVICE 1:64:318:0:0:0:0:0:0:0:
 #DESCRIPTION ++Duitsland++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream03/streamPlaylist.m3u8:Deutsche Welle
 #DESCRIPTION Deutsche Welle
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream05/streamPlaylist.m3u8:Deutsche Welle (Spaans)
 #DESCRIPTION Deutsche Welle (Spaans)
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=698c9d4dd71a264adc0cae20&AV_CONTENT_LANGUAGE=en&AV_CONTENT_GENRE=News&AV_CONTENT_CAT=IAB12&AV_CONTENT_RATING=TVG&AV_CLIENT_SECTION=Deutsche Welle_DW English HD&content_channel_name=DW English HD&:DW English
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8:DW English
 #DESCRIPTION DW English
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=698c9d4dd71a264adc0cae20&AV_CONTENT_LANGUAGE=en&AV_CONTENT_GENRE=News&AV_CONTENT_CAT=IAB12&AV_CONTENT_RATING=TVG&AV_CLIENT_SECTION=Deutsche Welle_DW English HD&content_channel_name=DW English HD&:DW English (#)
+#DESCRIPTION DW English (#)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//rt-ger.rttv.com/dvr/rtdeutsch/playlist.m3u8:RT DE
 #DESCRIPTION RT DE
 #SERVICE 4097:0:1:2887:40f:1:c00000:0:0:0:https%3a//tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8:Tagesschau 24
 #DESCRIPTION Tagesschau 24
-#SERVICE 1:64:2e3:0:0:0:0:0:0:0:
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//jmp2.uk/plu-69fdad036979c4ef42dd4115.m3u8:Talk?Now!
+#DESCRIPTION Talk?Now!
+#SERVICE 1:64:319:0:0:0:0:0:0:0:
 #DESCRIPTION ++Egypte++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//mn-nl.mncdn.com/elsharq_live/live/chunklist.m3u8:Elsharq TV
 #DESCRIPTION Elsharq TV
-#SERVICE 1:64:2e4:0:0:0:0:0:0:0:
+#SERVICE 1:64:31a:0:0:0:0:0:0:0:
 #DESCRIPTION ++Engeland++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//xemzi.short.gy/1000015:BBC News
 #DESCRIPTION BBC News
@@ -225,7 +255,7 @@
 #DESCRIPTION Sky News
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=68adac343d547b68be0b9a03&AV_CONTENT_LANGUAGE=en&AV_CONTENT_GENRE=News&AV_CONTENT_CAT=IAB12&AV_CONTENT_RATING=TVMA&AV_CLIENT_SECTION=Sky_SkyNews&content_channel_name=Sky News&content_livestream=1&AV_CONTE:Sky News International
 #DESCRIPTION Sky News International
-#SERVICE 1:64:2e5:0:0:0:0:0:0:0:
+#SERVICE 1:64:31b:0:0:0:0:0:0:0:
 #DESCRIPTION ++Frankrijk++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live-20minutestv.digiteka.com/1961167769/index.m3u8:20 Minutes TV Ile-de-France
 #DESCRIPTION 20 Minutes TV Ile-de-France
@@ -239,27 +269,33 @@
 #DESCRIPTION CNews
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-prime-dm.m3u8:CNEWS PRIME
 #DESCRIPTION CNEWS PRIME
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//euronews-live-fra-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6564-restreaming/bitok/eyJzdGlkIjoiN2Q3ZDBlNmYtYTNlNy00NTU1LWJkODgtNGRhZDVhMDUyN2EwIiwibWt0IjoiZnIiLCJjaCI6NjU2NCwicHRmIjo1fQ%253D%253D/live/eds/euronews-fr/26032/euronews-fr.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_livestream=1&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_year&ads.did&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.google_ad_manager_nonce&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=152.228.139.33&ads.market=fr&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.platform=web&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=12&ads.rtv_channel_id=6564&ads.rtv_channel_name=euronews-live-fra_fr&ads.rtv_content_id=6564&ads.rtv_conten:Euronews FR
+#DESCRIPTION Euronews FR
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=67f522bde68e3bcdc008c089&AV_CONTENT_LANGUAGE=en&AV_CONTENT_GENRE=news&AV_CONTENT_CAT=IAB12&AV_CONTENT_RATING=PG-13&AV_CLIENT_SECTION=france24&content_channel_name=france24&content_livestream=1&ads.vidaa_ad:France 24
 #DESCRIPTION France 24
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00106-amg00106c1-rakuten-uk-4654.playouts.now.amagi.tv/playlist/amg00106-france24fast-france24-rakutenuk/playlist.m3u8?ads_amagi_channel_id=938&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB12&ads_content_genre=news&ads_content_livestream=0&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_extra_eids=&ads_gam_correlator=&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=&ads_inv_partner_domain=rakuten.tv&ads_ip=172.71.102.42&ads_market=nl&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_prodq=1&ads_rating=6&ads_rtv_channel_name=france-24-en_nl&ads_rtv_content_id=6315&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=143d43d6-95fe-41e6-93ae-580a7dddd2e9&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform:France 24 FAST English
 #DESCRIPTION France 24 FAST English
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.m3u8:franceinfo%3a
+#DESCRIPTION franceinfo:
+#SERVICE 4097:0:1:2331:442:1:c00000:0:0:0:https%3a//r.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8:LCI
+#DESCRIPTION LCI
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//figarotv-live.freecaster.com/live/freecaster/figarotv.m3u8:Le Figaro
 #DESCRIPTION Le Figaro
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//static.lefigaro.fr/secom/tnt.m3u8:Le Figaro TV
 #DESCRIPTION Le Figaro TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ott.tv5monde.com/Content/HLS/Live/channel(info)/index.m3u8:TV5 Monde Info
 #DESCRIPTION TV5 Monde Info
-#SERVICE 1:64:2e6:0:0:0:0:0:0:0:
+#SERVICE 1:64:31c:0:0:0:0:0:0:0:
 #DESCRIPTION ++Georgië++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//livestream.palitra.ge/hls/palitratv/index.m3u8:Palitra News
 #DESCRIPTION Palitra News
-#SERVICE 1:64:2e7:0:0:0:0:0:0:0:
+#SERVICE 1:64:31d:0:0:0:0:0:0:0:
 #DESCRIPTION ++Ghana++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//59d39900ebfb8.streamlock.net/adinkratvny/adinkratvny/playlist.m3u8:Adinkra TV
 #DESCRIPTION Adinkra TV
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//youtu.be/n4ThGAoXtyE:JoyNews
 #DESCRIPTION JoyNews
-#SERVICE 1:64:2e8:0:0:0:0:0:0:0:
+#SERVICE 1:64:31e:0:0:0:0:0:0:0:
 #DESCRIPTION ++Guatemala++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8:Euronews Greek
 #DESCRIPTION Euronews Greek
@@ -267,15 +303,15 @@
 #DESCRIPTION ERT News
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//livedelta.cdn.antel.net.uy/out/u/url_canalu_2.m3u8:UCL TV
 #DESCRIPTION UCL TV
-#SERVICE 1:64:2e9:0:0:0:0:0:0:0:
+#SERVICE 1:64:31f:0:0:0:0:0:0:0:
 #DESCRIPTION ++Haïtie++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn.haititivi.com/website/haitinews/index.m3u8:Haiti News Channel
 #DESCRIPTION Haiti News Channel
-#SERVICE 1:64:2ea:0:0:0:0:0:0:0:
+#SERVICE 1:64:320:0:0:0:0:0:0:0:
 #DESCRIPTION ++Hongarije++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn-euronews.akamaized.net/live/eds/euronews-hu/25075/index.m3u8:Euronews Hungarian
 #DESCRIPTION Euronews Hungarian
-#SERVICE 1:64:2eb:0:0:0:0:0:0:0:
+#SERVICE 1:64:321:0:0:0:0:0:0:0:
 #DESCRIPTION ++India++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8:Aaj Tak
 #DESCRIPTION Aaj Tak
@@ -299,21 +335,33 @@
 #DESCRIPTION NDTV India
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//network10.livebox.co.in/network10hls/live.m3u8:Network 10
 #DESCRIPTION Network 10
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//mumbai-edge.smartplaytv.in/RTIndia/index.m3u8:RT India
+#DESCRIPTION RT India
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d7x8z4yuq42qn.cloudfront.net/index_3.m3u8:WION
 #DESCRIPTION WION
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dknttpxmr0dwf.cloudfront.net/index_2.m3u8:Zee News
 #DESCRIPTION Zee News
-#SERVICE 1:64:2ec:0:0:0:0:0:0:0:
+#SERVICE 1:64:322:0:0:0:0:0:0:0:
 #DESCRIPTION ++Indonesië++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live.i-news.tv/hls/stream.m3u8:iNEWS
 #DESCRIPTION iNEWS
-#SERVICE 1:64:2ed:0:0:0:0:0:0:0:
+#SERVICE 1:64:323:0:0:0:0:0:0:0:
+#DESCRIPTION ++Iran++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//hls.irannrtv.live/hls/stream.m3u8:Iran National Revolution TV
+#DESCRIPTION Iran National Revolution TV
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//podhls.persiana.live/hls/stream.m3u8:Persiana Podcast
+#DESCRIPTION Persiana Podcast
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live4.presstv.ir/live/mp4%3apresstvfr/playlist.m3u8:Press TV
+#DESCRIPTION Press TV
+#SERVICE 1:64:324:0:0:0:0:0:0:0:
 #DESCRIPTION ++Irak++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//imn-live.esite-lab.com/hls/iraqia-news.m3u8:Al Iraqia news 
+#DESCRIPTION Al Iraqia news 
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//5d94523502c2d.streamlock.net/alsharqiyalive/mystream/playlist.m3u8:Al-Sharqiya News
 #DESCRIPTION Al-Sharqiya News
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//5d94523502c2d.streamlock.net/home/mystream/playlist.m3u8:Al-Sharqiya
 #DESCRIPTION Al-Sharqiya
-#SERVICE 1:64:2ee:0:0:0:0:0:0:0:
+#SERVICE 1:64:325:0:0:0:0:0:0:0:
 #DESCRIPTION ++Iran++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//hls.irannrtv.live/hls/stream.m3u8:Iran National Revolution TV
 #DESCRIPTION Iran National Revolution TV
@@ -325,13 +373,19 @@
 #DESCRIPTION Project Leon
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//185.9.2.18/chid_926/index.m3u8:IRINN
 #DESCRIPTION IRINN
-#SERVICE 1:64:2ef:0:0:0:0:0:0:0:
+#SERVICE 1:64:326:0:0:0:0:0:0:0:
 #DESCRIPTION ++Israël++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//i24newsenglish-cdn.encoders.immergo.tv/master.m3u8:i24NEWS English World
 #DESCRIPTION i24NEWS English World
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//i24newsfrench-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8:i24NEWS Franstalig
+#DESCRIPTION i24NEWS Franstalig
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//i24newsarabic-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8:i24NEWS Arabisch
+#DESCRIPTION i24NEWS Arabisch
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//i24newshebrew-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8:i24NEWS Hebreeuws
+#DESCRIPTION i24NEWS Hebreeuws
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8:NOW 14
 #DESCRIPTION NOW 14
-#SERVICE 1:64:2f0:0:0:0:0:0:0:0:
+#SERVICE 1:64:327:0:0:0:0:0:0:0:
 #DESCRIPTION ++Italië++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream2.xdevel.com/video1s975363-2103/stream/chunks.m3u8:Cusano News 7
 #DESCRIPTION Cusano News 7
@@ -359,35 +413,39 @@
 #DESCRIPTION Value 24 TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//5f22d76e220e1.streamlock.net/01news/01news/playlist.m3u8:Zerouno TV News
 #DESCRIPTION Zerouno TV News
-#SERVICE 1:64:2f1:0:0:0:0:0:0:0:
+#SERVICE 1:64:328:0:0:0:0:0:0:0:
 #DESCRIPTION ++Japan++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//cdns.jp-primehome.com%3a8000/zhongying/live/playlist.m3u8?cid=gx06&isp=10&bind=0&uin=159413&playseek=0:NHK General
 #DESCRIPTION NHK General
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8:NHK World-Japan
 #DESCRIPTION NHK World-Japan
-#SERVICE 1:64:2f2:0:0:0:0:0:0:0:
+#SERVICE 1:64:329:0:0:0:0:0:0:0:
+#DESCRIPTION ++Jemen = Yemen++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//video.yementdy.tv/hls/yementoday.m3u8:Yemen Today
+#DESCRIPTION Yemen Today
+#SERVICE 1:64:32a:0:0:0:0:0:0:0:
 #DESCRIPTION ++Jordanië++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//jrtv-live.ercdn.net/jordanhd/jordanhd_1080p.m3u8:Jordan Now TV
 #DESCRIPTION Jordan Now TV
-#SERVICE 1:64:2f3:0:0:0:0:0:0:0:
+#SERVICE 1:64:32b:0:0:0:0:0:0:0:
 #DESCRIPTION ++Kazachstan++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8:Mir 24
 #DESCRIPTION Mir 24
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/playlist.m3u8:RTRK Qazaqstan TV
 #DESCRIPTION RTRK Qazaqstan TV
-#SERVICE 1:64:2f4:0:0:0:0:0:0:0:
+#SERVICE 1:64:32c:0:0:0:0:0:0:0:
 #DESCRIPTION ++Kirgizië/Kirgistan
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//st2.mediabay.tv/KG_KTRK-Ala-too/playlist.m3u8:UTRK Ala-Too 24
 #DESCRIPTION UTRK Ala-Too 24
-#SERVICE 1:64:2f5:0:0:0:0:0:0:0:
+#SERVICE 1:64:32d:0:0:0:0:0:0:0:
 #DESCRIPTION ++Koerdisch++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d1x82nydcxndze.cloudfront.net/live/index.m3u8:K24
 #DESCRIPTION K24
-#SERVICE 1:64:2f6:0:0:0:0:0:0:0:
+#SERVICE 1:64:32e:0:0:0:0:0:0:0:
 #DESCRIPTION ++Kroatië++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//best-str.umn.cdn.united.cloud/stream?channel=n1hrv&p=n1Sh4redSecre7iNf0&sp=n1info&stream=sp1400&u=n1info:N1 Hrvatska
 #DESCRIPTION N1 Hrvatska
-#SERVICE 1:64:2f7:0:0:0:0:0:0:0:
+#SERVICE 1:64:32f:0:0:0:0:0:0:0:
 #DESCRIPTION ++Libanon++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//185.105.4.151%3a8080/_defapp_/ittihad/index.m3u8:Al Ittihad
 #DESCRIPTION Al Ittihad
@@ -397,7 +455,7 @@
 #DESCRIPTION U News
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//svs.itworkscdn.net/vdltvlive/vdltv.smil/playlist.m3u8:Voice of Lebanon
 #DESCRIPTION Voice of Lebanon
-#SERVICE 1:64:2f8:0:0:0:0:0:0:0:
+#SERVICE 1:64:330:0:0:0:0:0:0:0:
 #DESCRIPTION ++Maleisië++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d2idp3hzkhjpih.cloudfront.net/out/v1/4b85d9c2bf97413eb0c9fd875599b837/index.m3u8:Astro Awani
 #DESCRIPTION Astro Awani
@@ -405,11 +463,11 @@
 #DESCRIPTION Berita RTM
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8:Channel News Asia
 #DESCRIPTION Channel News Asia
-#SERVICE 1:64:2f9:0:0:0:0:0:0:0:
+#SERVICE 1:64:331:0:0:0:0:0:0:0:
 #DESCRIPTION ++Mauritanië++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live.saharamedias.net%3a3317/live/shara24live.m3u8:Sahara 24
 #DESCRIPTION Sahara 24
-#SERVICE 1:64:2fa:0:0:0:0:0:0:0:
+#SERVICE 1:64:332:0:0:0:0:0:0:0:
 #DESCRIPTION ++Mexico++
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8:ADN Noticias
 #DESCRIPTION ADN Noticias
@@ -419,23 +477,23 @@
 #DESCRIPTION CNN Mexico
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.ontvmx.com/ontv/Wn3jgo4UYNSmwRDIev/playlist.m3u8:N 15.1 Notigram
 #DESCRIPTION N 15.1 Notigram
-#SERVICE 1:64:2fb:0:0:0:0:0:0:0:
+#SERVICE 1:64:333:0:0:0:0:0:0:0:
 #DESCRIPTION ++Moldavië++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live1.cdn.jurnaltv.md/JurnalTV_HD/tracks-v1a1/mono.m3u8?token=ae8573dd758754727451475447204193d0ecbeee:Jurnal TV
 #DESCRIPTION Jurnal TV
-#SERVICE 1:64:2fc:0:0:0:0:0:0:0:
+#SERVICE 1:64:334:0:0:0:0:0:0:0:
 #DESCRIPTION ++Mongolië++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn3.skygo.mn/live/disk1/MNB/HLS-FTA/MNB.m3u8:MNB News
 #DESCRIPTION MNB News
-#SERVICE 1:64:2fd:0:0:0:0:0:0:0:
+#SERVICE 1:64:335:0:0:0:0:0:0:0:
 #DESCRIPTION ++Mozambique++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.tvm.co.mz/hls/tvmi/playlist.m3u8:TVM Internacional
 #DESCRIPTION TVM Internacional
-#SERVICE 1:64:2fe:0:0:0:0:0:0:0:
+#SERVICE 1:64:336:0:0:0:0:0:0:0:
 #DESCRIPTION ++Nigeria++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//viewmedia7219.bozztv.com/wmedia/viewmedia100/web_029/Stream/playlist.m3u8:Silverbird News 24
 #DESCRIPTION Silverbird News 24
-#SERVICE 1:64:2ff:0:0:0:0:0:0:0:
+#SERVICE 1:64:337:0:0:0:0:0:0:0:
 #DESCRIPTION ++Oekraïne++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dash2.antik.sk/live/test_one_plus_one_int_tizen/playlist.m3u8:1+1 International HD
 #DESCRIPTION 1+1 International HD
@@ -477,7 +535,7 @@
 #DESCRIPTION TV Rivne 1
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//hls.cdn.ua/tva.ua_live/livestream/playlist.m3u8:TVA
 #DESCRIPTION TVA
-#SERVICE 1:64:300:0:0:0:0:0:0:0:
+#SERVICE 1:64:338:0:0:0:0:0:0:0:
 #DESCRIPTION ++Oostenrijk++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//96a87d28037b48dbbae535b13de2179c.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Vidaa-at_MoconomyWirtschaftundFinanzenInfotainment/playlist.m3u8?ads.wurl_channel=1253&ads.wurl_name=MoconomyWirtschaftundFinanzenInfotainment&ads.coppa=0&ads.ifa=&ads.dnt=&ads.us_privacy=&ads.gdpr=&ads.gdpr_consent=&ads.app_name=&ads.app_bundle=&ads.app_store_url=&ads.ifa_type=&ads.custom=&ads.device_make=&ads.device_model=&ads.vidaa_ads_param=1190406319&ads.vauth=&ads.device_type=&ads.brand_name=&ads.device_osv=&ads.device_language=&ads.w=&ads.h=&ads.language=&ads.rating=&ads.ic=&ads.channel_name=&ads.content_producer_name=&ads.content_genre=&ads.client_section=&ads.vidaa_ads_contentType=600007&ads.vidaa_ads_contentId=9299:Moconomy - Wirtschaft und Finanzen Infotainment
 #DESCRIPTION Moconomy - Wirtschaft und Finanzen Infotainment
@@ -485,7 +543,7 @@
 #DESCRIPTION oe24
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ms01.w24.at/W24/smil%3aliveevent.smil/chunklist.m3u8:W24
 #DESCRIPTION W24
-#SERVICE 1:64:301:0:0:0:0:0:0:0:
+#SERVICE 1:64:339:0:0:0:0:0:0:0:
 #DESCRIPTION ++Pakistan++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//92news.vdn.dstreamone.net/92newshd/92hd/playlist.m3u8:92 News
 #DESCRIPTION 92 News
@@ -493,7 +551,7 @@
 #DESCRIPTION Dunya News
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//vcdn.dunyanews.tv/lahorelive/ngrp%3alnews_1_all/playlist.m3u8:Lahore News
 #DESCRIPTION Lahore News
-#SERVICE 1:64:302:0:0:0:0:0:0:0:
+#SERVICE 1:64:33a:0:0:0:0:0:0:0:
 #DESCRIPTION ++Palestina++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//154.58.202.185%3a8000/play/a003:Musawa
 #DESCRIPTION Musawa
@@ -509,11 +567,11 @@
 #DESCRIPTION Rajeen TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//htvint.mada.ps%3a8889/orient/tracks-v1a1/mono.m3u8?v=86757236:Watar TV
 #DESCRIPTION Watar TV
-#SERVICE 1:64:303:0:0:0:0:0:0:0:
+#SERVICE 1:64:33b:0:0:0:0:0:0:0:
 #DESCRIPTION ++Panama++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn-cloudfront.us-east-1.prod.ingest.aws-infra.dacast.com/live/64917431-2f51-0a46-d4d0-04d111b2393f/master.m3u8:Vision Latina
 #DESCRIPTION Vision Latina
-#SERVICE 1:64:304:0:0:0:0:0:0:0:
+#SERVICE 1:64:33c:0:0:0:0:0:0:0:
 #DESCRIPTION ++Peru++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//45.171.108.253%3a8888/ATV/index.m3u8:ATV+ Noticias
 #DESCRIPTION ATV+ Noticias
@@ -521,7 +579,7 @@
 #DESCRIPTION ATV Sur
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//videoserver.tmcreativos.com%3a19360/cablerasvia/cablerasvia.m3u8:Vía Televisión
 #DESCRIPTION Vía Televisión
-#SERVICE 1:64:305:0:0:0:0:0:0:0:
+#SERVICE 1:64:33d:0:0:0:0:0:0:0:
 #DESCRIPTION ++Polen++
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8:Euronews
 #DESCRIPTION Euronews
@@ -537,7 +595,7 @@
 #DESCRIPTION Moconomy - Gospodarka i Finanse
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//str.onnetwork.tv/hls/onnet-358726_hi/index.m3u8:W Polsce 24
 #DESCRIPTION W Polsce 24
-#SERVICE 1:64:306:0:0:0:0:0:0:0:
+#SERVICE 1:64:33e:0:0:0:0:0:0:0:
 #DESCRIPTION ++Portugal
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//github.com/LITUATUI/M3UPT/raw/main/M3U/CNN_Portugal.m3u8:CNN Portugal
 #DESCRIPTION CNN Portugal
@@ -547,14 +605,18 @@
 #DESCRIPTION SIC Noticias
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//github.com/LITUATUI/M3UPT/raw/main/M3U/TVI_Internacional.m3u8:TVI Internacional
 #DESCRIPTION TVI Internacional
-#SERVICE 1:64:307:0:0:0:0:0:0:0:
+#SERVICE 1:64:33f:0:0:0:0:0:0:0:
 #DESCRIPTION ++Qatar++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live-hls-web-aja.getaj.net/AJA/index.m3u8:Al Jazeera Arabic
 #DESCRIPTION Al Jazeera Arabic
-#SERVICE 1:64:308:0:0:0:0:0:0:0:
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live.kwikmotion.com/qbusinesslive/qbusiness.smil/qbusinesspublish/qbusiness_source/chunks.m3u8:QBC
+#DESCRIPTION QBC
+#SERVICE 1:64:340:0:0:0:0:0:0:0:
 #DESCRIPTION ++Roemenië++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream-aleph.m.ro/Aleph/ngrp%3aAlephnewsmain.stream_all/playlist.m3u8:Aleph News
 #DESCRIPTION Aleph News
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//hls02ns.antenaplay.ro/hls/b1-tv-hd/index.m3u8:B1
+#DESCRIPTION B1
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//edge-ar.rcs-rds.ro/digi24ar/hd.m3u8:Digi 24
 #DESCRIPTION Digi 24
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live77cdn2.antenaplay.ro/live_ObservatorNews/live_ObservatorNews.m3u8:Observator News
@@ -563,7 +625,7 @@
 #DESCRIPTION Pro TV News
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.realitatea.net/realitatea/plus_md/ts%3aplaylist.m3u8:Realitatea Plus
 #DESCRIPTION Realitatea Plus
-#SERVICE 1:64:309:0:0:0:0:0:0:0:
+#SERVICE 1:64:341:0:0:0:0:0:0:0:
 #DESCRIPTION ++Rusland++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//e10-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/0.m3u8:360° Novosti
 #DESCRIPTION 360° Novosti
@@ -611,10 +673,14 @@
 #DESCRIPTION Shchelkovskoye TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//serv30.vintera.tv%3a8081/sochi/sochi24_tv/playlist.m3u8:Sochi 24 HD
 #DESCRIPTION Sochi 24 HD
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream_480p/chunklist.m3u8:TACC (TASS)
+#DESCRIPTION TACC (TASS)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streaming.televizor-24-tochka.ru/live/26.m3u8:TNR
 #DESCRIPTION TNR
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//air.tvk6.ru/tvk24/playlist.m3u8:TVK 24
 #DESCRIPTION TVK 24
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//wl.tvrain.tv/transcode/ngrp%3ases_all/chunklist_b6692000.m3u8:TV Rain
+#DESCRIPTION TV Rain
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8:Tolk
 #DESCRIPTION Tolk
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//serv24.vintera.tv%3a8081/vetta/vetta_office/playlist.m3u8:Vetta 24 Perm
@@ -623,13 +689,13 @@
 #DESCRIPTION Volgograd 24
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streaming.televizor-24-tochka.ru/live/25.m3u8:Za! TV
 #DESCRIPTION Za! TV
-#SERVICE 1:64:30a:0:0:0:0:0:0:0:
+#SERVICE 1:64:342:0:0:0:0:0:0:0:
 #DESCRIPTION ++Saoudi-Arabië (SA)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8:Al Arabiya English
 #DESCRIPTION Al Arabiya English
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//av.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8:Al Arabiya Al Hadath
 #DESCRIPTION Al Arabiya Al Hadath
-#SERVICE 1:64:30b:0:0:0:0:0:0:0:
+#SERVICE 1:64:343:0:0:0:0:0:0:0:
 #DESCRIPTION ++Servië++
 #SERVICE 4097:0:1:a195:b98e:ec:0:0:0:0:https%3a//best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=n1info&channel=n1bos&u=n1info&p=n1Sh4redSecre7iNf0:N1 B&H
 #DESCRIPTION N1 B&H
@@ -637,22 +703,26 @@
 #DESCRIPTION N1 HRV
 #SERVICE 4097:0:1:b456:6c83:ec:0:0:0:0:https%3a//best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=n1info&channel=n1srp&u=n1info&p=n1Sh4redSecre7iNf0:N1 SRB
 #DESCRIPTION N1 SRB
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//newsmaxadria.mts-si.tv/newsmaxadria/tracks-v4a1/mono.ts.m3u8:Newsmax Balkans
+#DESCRIPTION Newsmax Balkans
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//serv24.vintera.tv%3a8081/vetta/vetta_office/playlist.m3u8:Vetta 24 Perm
 #DESCRIPTION Vetta 24 Perm
-#SERVICE 1:64:30c:0:0:0:0:0:0:0:
+#SERVICE 1:64:344:0:0:0:0:0:0:0:
 #DESCRIPTION ++Slovenië++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//best-str.umn.cdn.united.cloud/stream?channel=n1slv&p=n1Sh4redSecre7iNf0&sp=n1info&stream=sp1400&u=n1info:N1 Slovenska
 #DESCRIPTION N1 Slovenska
-#SERVICE 1:64:30d:0:0:0:0:0:0:0:
+#SERVICE 1:64:345:0:0:0:0:0:0:0:
 #DESCRIPTION ++Slowakije++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//sktv.mxnticek.eu/new/stream.php?ch=JOJ 24:JOJ 24
 #DESCRIPTION JOJ 24
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//n16.stv.livebox.sk/stv-tv/07ce5c2ac967dcd16f99eb1cb8af08f4/stv3.smil/chunklist_b5251072.m3u8:STVR %3a24
 #DESCRIPTION STVR :24
-#SERVICE 1:64:30e:0:0:0:0:0:0:0:
+#SERVICE 1:64:346:0:0:0:0:0:0:0:
 #DESCRIPTION ++Spaantalig, niet uit Spanje++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dbrb49pjoymg4.cloudfront.net/10001/99991776/hls/playlist.m3u8?ads.xumo_channelId=99991776:Estrella News
 #DESCRIPTION Estrella News
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//hugh.cdn.rumble.cloud/video/s8/2/2/9/n/S/29nSr.caa.rec.mp4?u=3&b=0:Hispan TV
+#DESCRIPTION Hispan TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d4whmvwm0rdvi.cloudfront.net/10007/99951321/hls/master.m3u8?ads.xumo_channelId=99951321:Noticias Telemundo Ahora
 #DESCRIPTION Noticias Telemundo Ahora
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dbrb49pjoymg4.cloudfront.net/10001/99951562/hls/playlist.m3u8?ads.xumo_channelId=99951562:Noticias Univision 24/7
@@ -669,7 +739,7 @@
 #DESCRIPTION Telemundo Noticias Suroeste
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d4whmvwm0rdvi.cloudfront.net/10007/99951226/hls/master.m3u8?ads.xumo_channelId=99951226:Telemundo Noticias Texas
 #DESCRIPTION Telemundo Noticias Texas
-#SERVICE 1:64:30f:0:0:0:0:0:0:0:
+#SERVICE 1:64:347:0:0:0:0:0:0:0:
 #DESCRIPTION ++Spanje++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_CONTENT_RATING=R&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=67cedeed7730bab1a305492d&AV_CONTENT_LANGUAGE=sp&AV_CONTENT_GENERE=Entertainment&AV_CONTENT_CAT=IAB1&AV_CONTENT_RATING=TV-G&AV_CLIENT_SECTION=actualidad360_lovetv&content_channel_name=Ac:Actualidad360
 #DESCRIPTION Actualidad360
@@ -681,21 +751,23 @@
 #DESCRIPTION Canal Sur Noticias
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//multimedia.eitb.eus/live-content/etb2hd-hls/master.m3u8:ETB 2
 #DESCRIPTION ETB 2
-#SERVICE 1:64:310:0:0:0:0:0:0:0:
+#SERVICE 1:64:348:0:0:0:0:0:0:0:
 #DESCRIPTION ++Taiwan++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//38.64.72.148%3a80/hls/modn/list/4005/chunklist0.m3u8:TVBS
 #DESCRIPTION TVBS
-#SERVICE 1:64:311:0:0:0:0:0:0:0:
+#SERVICE 1:64:349:0:0:0:0:0:0:0:
 #DESCRIPTION ++Thailand++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//news1.live14.com/stream/news1_hi.m3u8:News 1
 #DESCRIPTION News 1
-#SERVICE 1:64:312:0:0:0:0:0:0:0:
+#SERVICE 1:64:34a:0:0:0:0:0:0:0:
 #DESCRIPTION ++Tsjechië++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.polar.cz/polar/polarlive-1/playlist.m3u8:Polar TV HD
 #DESCRIPTION Polar TV HD
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dash2.antik.sk/live/ct24_avc_25p/playlist.m3u8:ČT24
+#DESCRIPTION ČT24
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.polar.cz/vctv/vctvlive-1/playlist.m3u8:Východočeská TV
 #DESCRIPTION Východočeská TV
-#SERVICE 1:64:313:0:0:0:0:0:0:0:
+#SERVICE 1:64:34b:0:0:0:0:0:0:0:
 #DESCRIPTION ++Turkije++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8:A Haber
 #DESCRIPTION A Haber
@@ -719,7 +791,7 @@
 #DESCRIPTION TV Net HD
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tv.ensonhaber.com/tv24/tv24.m3u8:TR24 TV
 #DESCRIPTION TR24 TV
-#SERVICE 1:64:314:0:0:0:0:0:0:0:
+#SERVICE 1:64:34c:0:0:0:0:0:0:0:
 #DESCRIPTION ++USA landelijke nieuwszenders++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8:AccuWeather Now
 #DESCRIPTION AccuWeather Now
@@ -801,7 +873,7 @@
 #DESCRIPTION WeatherSpy
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//yahoo-vizio.amagi.tv/playlist.m3u8:Yahoo! Finance
 #DESCRIPTION Yahoo! Finance
-#SERVICE 1:64:315:0:0:0:0:0:0:0:
+#SERVICE 1:64:34d:0:0:0:0:0:0:0:
 #DESCRIPTION ++USA algemeen nieuws, themakanaal++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//blacknewschannel-vizio.amagi.tv/playlist.m3u8:Black News Channel
 #DESCRIPTION Black News Channel
@@ -811,7 +883,7 @@
 #DESCRIPTION Estrella News
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dbrb49pjoymg4.cloudfront.net/10001/99991147/hls/playlist.m3u8?ads.xumo_channelId=99991147&ads._fw_ifa_type=&ads._fw_did=a2bcd943-b369-4488-99f3-94477594f6bb&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=TYT&ads.csid=xumo_web_TYT_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=News,N,DN,Local,LocalNews,News-Local&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=News,N,DN,Local,LocalNews,News-Local&ads._fw_content_rating=&ads.xumo_contentId=16&ads.xumo_contentName=TYT&ads.xumo_providerId=16&ads.xumo_providerName=TYT&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991147&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=:TYT
 #DESCRIPTION TYT
-#SERVICE 1:64:316:0:0:0:0:0:0:0:
+#SERVICE 1:64:34e:0:0:0:0:0:0:0:
 #DESCRIPTION ++USA regionale nieuwsuitzendingen++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//livevideo01.whas11.com/hls/live/2016284/elvs/live.m3u8:ABC 11 Louisville
 #DESCRIPTION ABC 11 Louisville
@@ -925,7 +997,7 @@
 #DESCRIPTION NBC 5 West Palm Beach
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dbrb49pjoymg4.cloudfront.net/10001/99951222/hls/index.m3u8?ads.xumo_channelId=99951222:News 12 New York
 #DESCRIPTION News 12 New York
-#SERVICE 1:64:317:0:0:0:0:0:0:0:
+#SERVICE 1:64:34f:0:0:0:0:0:0:0:
 #DESCRIPTION ++USA lokale nieuwsuitzendingen++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//30a-tv.com/feeds/mwaretv/answers.m3u8:30ATV Answers That Count 
 #DESCRIPTION 30ATV Answers That Count 
@@ -1149,33 +1221,41 @@
 #DESCRIPTION Yuma Arizona Channel 72
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//livestream.telvue.com/yumaaz2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8:Yuma Arizona Channel 73
 #DESCRIPTION Yuma Arizona Channel 73
-#SERVICE 1:64:318:0:0:0:0:0:0:0:
+#SERVICE 1:64:350:0:0:0:0:0:0:0:
+#DESCRIPTION ++USA Latin++
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//n1ottesorkatv.akamaized.net/hls/live/2113795/Live_1/index.m3u8:Newsmax en espanol 
+#DESCRIPTION Newsmax en espanol 
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//45.173.231.22%3a8000/play/a01h/index.m3u8:Telemundo internacional 
+#DESCRIPTION Telemundo internacional 
+#SERVICE 1:64:351:0:0:0:0:0:0:0:
 #DESCRIPTION ++VAE (Verenigde Araboische Emiraten)++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8:Al Arabiya Business
 #DESCRIPTION Al Arabiya Business
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//5d94523502c2d.streamlock.net/home/mystream/playlist.m3u8:Al Sharqiya
 #DESCRIPTION Al Sharqiya
-#SERVICE 1:64:319:0:0:0:0:0:0:0:
+#SERVICE 1:64:352:0:0:0:0:0:0:0:
 #DESCRIPTION ++Venezuela++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//master.myplaytv.com%3a2020/hls/canaldiplomatico/canaldiplomatico.m3u8:Canal Diplomatico
 #DESCRIPTION Canal Diplomatico
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//181.78.8.199%3a8000/play/a09k/index.m3u8:Globovision
 #DESCRIPTION Globovision
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dai.google.com/linear/hls/pa/event/q2LqrJ2ZRP6UuyzA6X0VsA/stream/9b769a77-7758-4d53-a4a3-98e9ccb35973%3aBRU/variant/10a24c9b52f16a10ad42aa0e2f2c6f3d/bandwidth/5160000.m3u8:Noticias
+#DESCRIPTION Noticias
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8:TeleSUR
 #DESCRIPTION TeleSUR
-#SERVICE 1:64:31a:0:0:0:0:0:0:0:
+#SERVICE 1:64:353:0:0:0:0:0:0:0:
 #DESCRIPTION ++Zuid-Afrika++
 #SERVICE 4097:0:1:404:1:27:abcd0000:0:0:0:https%3a//sabconetanw.cdn.mangomolo.com/news/smil%3anews.stream.smil/master.m3u8:SABC News
 #DESCRIPTION SABC News
-#SERVICE 1:64:31b:0:0:0:0:0:0:0:
+#SERVICE 1:64:354:0:0:0:0:0:0:0:
 #DESCRIPTION ++Zuid-Korea++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//media.joycorp.co.kr%3a4443/live/live_360p/chunklist.m3u8:NBS
 #DESCRIPTION NBS
-#SERVICE 1:64:31c:0:0:0:0:0:0:0:
+#SERVICE 1:64:355:0:0:0:0:0:0:0:
 #DESCRIPTION ++Zweden++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil%3a03837-tx2/playlist.m3u8:Expressen TV
 #DESCRIPTION Expressen TV
-#SERVICE 1:64:31d:0:0:0:0:0:0:0:
+#SERVICE 1:64:356:0:0:0:0:0:0:0:
 #DESCRIPTION ++Zwitserland++
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//livesd2.vedge.infomaniak.com/livecast/livehd/master.m3u8:Canal 9
 #DESCRIPTION Canal 9
